@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="503" viewBox="0 0 1080 503" role="img"><title>Transition temperatures from the experiments and the frozen GP on refined structures</title><rect width="1080" height="503" fill="#fcfcf8"/>
+<text x="48" y="46" fill="#006958" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">01    /    FAMILY TEST</text>
+<text x="48" y="92" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start">Can the model rank the next three compounds?</text>
+<circle cx="56" cy="130" r="7" fill="#006958"/>
+<text x="73" y="137" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Experiment</text>
+<text x="285" y="137" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">GP reconstruction</text>
+<rect x="263" y="123" width="14" height="14" fill="#b7401c"/>
+<line x1="538" y1="130" x2="580" y2="130" stroke="#405c66" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="593" y="137" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Fitted constant mean</text>
+<line x1="228.0" y1="164" x2="228.0" y2="415" stroke="#e5ecea" stroke-width="2" />
+<text x="228.0" y="449" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">2.5</text>
+<line x1="370.5" y1="164" x2="370.5" y2="415" stroke="#e5ecea" stroke-width="2" />
+<text x="370.5" y="449" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">3.0</text>
+<line x1="513.0" y1="164" x2="513.0" y2="415" stroke="#e5ecea" stroke-width="2" />
+<text x="513.0" y="449" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">3.5</text>
+<line x1="655.5" y1="164" x2="655.5" y2="415" stroke="#e5ecea" stroke-width="2" />
+<text x="655.5" y="449" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">4.0</text>
+<line x1="798.0" y1="164" x2="798.0" y2="415" stroke="#e5ecea" stroke-width="2" />
+<text x="798.0" y="449" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">4.5</text>
+<line x1="940.5" y1="164" x2="940.5" y2="415" stroke="#e5ecea" stroke-width="2" />
+<text x="940.5" y="449" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">5.0</text>
+<line x1="360.56608486175537" y1="161" x2="360.56608486175537" y2="415" stroke="#405c66" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="991" y="450" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">K</text>
+<text x="48" y="203" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Pt</text>
+<text x="101" y="202" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">parent</text>
+<line x1="351.659536944744" y1="195" x2="364.79999999999995" y2="195" stroke="#96b7b2" stroke-width="3" />
+<circle cx="364.79999999999995" cy="195" r="8" fill="#006958"/>
+<rect x="344.659536944744" y="188" width="14" height="14" fill="#b7401c"/>
+<text x="335.659536944744" y="201" fill="#b7401c" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end">2.934</text>
+<text x="380.79999999999995" y="201" fill="#006958" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">2.98</text>
+<text x="48" y="264" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Au</text>
+<text x="101" y="263" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">follow-up</text>
+<line x1="352.1173136868457" y1="256" x2="912.0000000000001" y2="256" stroke="#96b7b2" stroke-width="3" />
+<circle cx="912.0000000000001" cy="256" r="8" fill="#006958"/>
+<rect x="345.1173136868457" y="249" width="14" height="14" fill="#b7401c"/>
+<text x="336.1173136868457" y="262" fill="#b7401c" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end">2.935</text>
+<text x="928.0000000000001" y="262" fill="#006958" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">4.9</text>
+<text x="48" y="325" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Pd</text>
+<text x="101" y="324" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">follow-up</text>
+<line x1="327.0749908935782" y1="317" x2="712.5" y2="317" stroke="#96b7b2" stroke-width="3" />
+<circle cx="712.5" cy="317" r="8" fill="#006958"/>
+<rect x="320.0749908935782" y="310" width="14" height="14" fill="#b7401c"/>
+<text x="311.0749908935782" y="323" fill="#b7401c" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end">2.848</text>
+<text x="728.5" y="323" fill="#006958" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">4.2</text>
+<text x="48" y="386" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Rh</text>
+<text x="101" y="385" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">follow-up</text>
+<line x1="357.170173449195" y1="378" x2="484.5" y2="378" stroke="#96b7b2" stroke-width="3" />
+<circle cx="484.5" cy="378" r="8" fill="#006958"/>
+<rect x="350.170173449195" y="371" width="14" height="14" fill="#b7401c"/>
+<text x="341.170173449195" y="384" fill="#b7401c" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="end">2.953</text>
+<text x="500.5" y="384" fill="#006958" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">3.4</text>
+<line x1="48" y1="468" x2="1032" y2="468" stroke="#e5ecea" stroke-width="1" />
+<text x="48" y="491" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Point estimates only. Post-synthesis structures, fixed parameters. See the report for uncertainty.</text>
+</svg>

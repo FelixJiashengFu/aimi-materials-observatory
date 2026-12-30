@@ -1,0 +1,83 @@
+{
+  "checked_utc": "2026-12-30T07:44:35+00:00",
+  "checks": [
+    {
+      "source": "ai-materials-institute/sci-llm",
+      "status": "same",
+      "baseline": "main 588d6e931cd9c68e58fdf4f0e311b3c25c948ef4",
+      "current": "main 588d6e931cd9c68e58fdf4f0e311b3c25c948ef4"
+    },
+    {
+      "source": "ai-materials-institute/GraphletDatabase",
+      "status": "same",
+      "baseline": "Cleaned 53a0e72d4ae65cbda0a311804c7c6b46d4dd4623",
+      "current": "Cleaned 53a0e72d4ae65cbda0a311804c7c6b46d4dd4623"
+    },
+    {
+      "source": "ai-materials-institute/GP-Tc",
+      "status": "same",
+      "baseline": "main a71e4b9427f6cdd09b70925c89420c6be538b9fa",
+      "current": "main a71e4b9427f6cdd09b70925c89420c6be538b9fa"
+    },
+    {
+      "source": "ai-materials-institute/nequix",
+      "status": "same",
+      "baseline": "main e997361234f7707e316904057fa1f77a36d2a4fa",
+      "current": "main e997361234f7707e316904057fa1f77a36d2a4fa"
+    },
+    {
+      "source": "atomicarchitects/nequix",
+      "status": "same",
+      "baseline": "main df1c5888cd30d6aab057ffd2d862a4728d3353df",
+      "current": "main df1c5888cd30d6aab057ffd2d862a4728d3353df"
+    },
+    {
+      "source": "AI-MI public repositories",
+      "status": "same",
+      "baseline": "GP-Tc,GraphletDatabase,nequix,sci-llm",
+      "current": "GP-Tc,GraphletDatabase,nequix,sci-llm"
+    },
+    {
+      "source": "Graphlet-MP latest Zenodo",
+      "status": "same",
+      "baseline": "20532978",
+      "current": "20532978"
+    },
+    {
+      "source": "SuperCon extraction main",
+      "status": "same",
+      "baseline": "b5e3e12d2354540dfc88d859c2cf105afcfb53f7",
+      "current": "b5e3e12d2354540dfc88d859c2cf105afcfb53f7"
+    },
+    {
+      "source": "arXiv 2510.07373",
+      "status": "same",
+      "baseline": "v3",
+      "current": "v3"
+    },
+    {
+      "source": "arXiv 2606.10195",
+      "status": "same",
+      "baseline": "v1",
+      "current": "v1"
+    },
+    {
+      "source": "arXiv 2606.26258",
+      "status": "same",
+      "baseline": "v1",
+      "current": "v1"
+    },
+    {
+      "source": "arXiv 2508.16067",
+      "status": "same",
+      "baseline": "v2",
+      "current": "v2"
+    },
+    {
+      "source": "arXiv 2601.07742",
+      "status": "same",
+      "baseline": "v4",
+      "current": "v4"
+    }
+  ]
+}

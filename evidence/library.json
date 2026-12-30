@@ -1,0 +1,152 @@
+{
+  "aimi": [
+    "Cornell AI-MI",
+    "Research themes",
+    "https://aimi.cornell.edu/research/",
+    "Institute"
+  ],
+  "org": [
+    "Cornell AI-MI",
+    "Public code",
+    "https://github.com/ai-materials-institute",
+    "GitHub"
+  ],
+  "sci": [
+    "Gong et al.",
+    "The Reliability Gap in Agentic Evidence Verification for Materials Science",
+    "https://openreview.net/forum?id=zs4ToEn38m",
+    "OpenReview · 2026"
+  ],
+  "hf": [
+    "kilian-group",
+    "SuperCon extraction, v0.2.1",
+    "https://huggingface.co/datasets/kilian-group/supercon-extraction/tree/b5e3e12d2354540dfc88d859c2cf105afcfb53f7",
+    "Hugging Face · 2026"
+  ],
+  "expert": [
+    "Guo et al.",
+    "Expert evaluation of LLM world models: A high-Tc superconductivity case study",
+    "https://doi.org/10.1073/pnas.2533676123",
+    "PNAS · 2026"
+  ],
+  "auto": [
+    "Manium et al.",
+    "Machine-accelerated extraction of experimental superconducting parameters for physical insight and prediction across thousands of materials",
+    "https://arxiv.org/abs/2611.15627",
+    "arXiv · 2026"
+  ],
+  "graph": [
+    "Panigrahi et al.",
+    "Graphlet Histogram Representation Database of Inorganic Crystals",
+    "https://arxiv.org/abs/2606.10195v1",
+    "arXiv · 2026"
+  ],
+  "zen": [
+    "Panigrahi et al.",
+    "Graphlet-MP, v1.0.0",
+    "https://doi.org/10.5281/zenodo.20532978",
+    "Zenodo · 2026"
+  ],
+  "manifest": [
+    "Panigrahi et al.",
+    "Graphlet-MP file manifest",
+    "https://zenodo.org/records/20532978/files/MANIFEST.tsv?download=1",
+    "Zenodo · 2026"
+  ],
+  "zenread": [
+    "Panigrahi et al.",
+    "Graphlet-MP dataset readme",
+    "https://zenodo.org/records/20532978/files/README_DATASET.md?download=1",
+    "Zenodo · 2026"
+  ],
+  "sc3": [
+    "Sommer et al.",
+    "3DSC – a dataset of superconductors including crystal structures",
+    "https://doi.org/10.1038/s41597-023-02721-y",
+    "Scientific Data · 2023"
+  ],
+  "gp": [
+    "Lesser et al.",
+    "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb₃Bi",
+    "https://doi.org/10.1038/s41563-026-02819-9",
+    "Nature Materials · 2026"
+  ],
+  "arx": [
+    "Lesser et al.",
+    "GP-Tc and PtPb₃Bi, preprint v3",
+    "https://arxiv.org/abs/2510.07373v3",
+    "arXiv · 2026"
+  ],
+  "si": [
+    "Lesser et al.",
+    "Supplementary information, `` I–VII, Tables S6–S9",
+    "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM1_ESM.pdf",
+    "Nature Materials · 2026"
+  ],
+  "peer": [
+    "Lesser et al.",
+    "Peer review file, response 5",
+    "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM2_ESM.pdf",
+    "Nature Materials · 2026"
+  ],
+  "family": [
+    "Verbitsky et al.",
+    "Superconductors in the PtPb₃Bi Structure Type",
+    "https://doi.org/10.1021/acs.chemmater.6c01826",
+    "Chemistry of Materials · 2026"
+  ],
+  "series": [
+    "Verbitsky et al.",
+    "New Superconductors in the PtPb₃Bi Structure Type, Tables S1–S2",
+    "https://arxiv.org/abs/2606.26258v1",
+    "arXiv · 2026"
+  ],
+  "sr": [
+    "Pausch & Müller-Buschbaum",
+    "Präparation von SrNiO₂-Einkristallen mit eben koordiniertem Nickel",
+    "https://doi.org/10.1002/zaac.19764260207",
+    "Z. Anorg. Allg. Chem. · 1976"
+  ],
+  "sg": [
+    "IUCr",
+    "International Tables for Crystallography, A, space group 63",
+    "https://it.iucr.org/A/ch2o3v0001/sgtable2o3o063/",
+    "IUCr"
+  ],
+  "cal": [
+    "Angelopoulos & Bates",
+    "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+    "https://arxiv.org/abs/2107.07511",
+    "arXiv · 2021"
+  ],
+  "nqx": [
+    "Koker et al.",
+    "Training a Foundation Model for Materials on a Budget",
+    "https://arxiv.org/abs/2508.16067v2",
+    "arXiv · 2025"
+  ],
+  "pft": [
+    "Koker et al.",
+    "PFT: Phonon Fine-tuning for Machine Learned Interatomic Potentials",
+    "https://proceedings.mlr.press/v306/koker26a.html",
+    "ICML · PMLR 306 · 2026"
+  ],
+  "pftpre": [
+    "Koker et al.",
+    "PFT, preprint v4",
+    "https://arxiv.org/abs/2601.07742v4",
+    "arXiv · 2026"
+  ],
+  "linear": [
+    "da Silva et al.",
+    "Linear response for machine-learned interatomic potentials: phonons at arbitrary wave vectors from the primitive cell",
+    "https://arxiv.org/abs/2610.23545",
+    "arXiv · 2026"
+  ],
+  "epc": [
+    "Zhang et al.",
+    "Screening phonon-mediated superconductors from static orbital Hamiltonians",
+    "https://arxiv.org/abs/2608.02426",
+    "arXiv · 2026"
+  ]
+}

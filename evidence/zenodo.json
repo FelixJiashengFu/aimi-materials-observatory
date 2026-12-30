@@ -1,0 +1,23 @@
+{
+  "doi": "10.5281/zenodo.20532978",
+  "manifest_sha256": "647e1ff949194f3a369267f18fe9360bd493dad3f9850452eeb52b13d6e017cd",
+  "counts": {
+    "graphlet": 149082,
+    "histogram": 149082
+  },
+  "unique": {
+    "graphlet": 149082,
+    "histogram": 149082
+  },
+  "uncompressed_bytes": {
+    "graphlet": 21384369480,
+    "histogram": 41057460400
+  },
+  "matched": 149082,
+  "unpaired": 0,
+  "support": [
+    "bin_centers.json",
+    "config/atomic_radii.json",
+    "config/Filtered_atomic_features.json"
+  ]
+}

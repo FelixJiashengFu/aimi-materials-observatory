@@ -1,0 +1,458 @@
+{
+  "resolution": {
+    "10": {
+      "Si": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_shift": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_2x": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_5.45": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_5.65": {
+        "bond_length_W1_A": 0.12544036096933198,
+        "changed": 2,
+        "edge_fraction": 0.0
+      },
+      "Ge": {
+        "bond_length_W1_A": 0.12544036096933198,
+        "changed": 19,
+        "edge_fraction": 0.0
+      },
+      "NaCl": {
+        "bond_length_W1_A": 0.5017614438773279,
+        "changed": 66,
+        "edge_fraction": 0.0
+      },
+      "MgO": {
+        "bond_length_W1_A": 0.25088072193866395,
+        "changed": 58,
+        "edge_fraction": 0.0
+      }
+    },
+    "20": {
+      "Si": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_shift": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_2x": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_5.45": {
+        "bond_length_W1_A": 0.0,
+        "changed": 1,
+        "edge_fraction": 0.0
+      },
+      "Si_5.65": {
+        "bond_length_W1_A": 0.06272018048466599,
+        "changed": 3,
+        "edge_fraction": 0.0
+      },
+      "Ge": {
+        "bond_length_W1_A": 0.06272018048466599,
+        "changed": 22,
+        "edge_fraction": 0.0
+      },
+      "NaCl": {
+        "bond_length_W1_A": 0.4390412633926619,
+        "changed": 68,
+        "edge_fraction": 0.0
+      },
+      "MgO": {
+        "bond_length_W1_A": 0.25088072193866395,
+        "changed": 59,
+        "edge_fraction": 0.0
+      }
+    },
+    "40": {
+      "Si": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_shift": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_2x": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_5.45": {
+        "bond_length_W1_A": 0.0,
+        "changed": 0,
+        "edge_fraction": 0.0
+      },
+      "Si_5.65": {
+        "bond_length_W1_A": 0.09408027072699898,
+        "changed": 3,
+        "edge_fraction": 0.0
+      },
+      "Ge": {
+        "bond_length_W1_A": 0.09408027072699898,
+        "changed": 26,
+        "edge_fraction": 0.0
+      },
+      "NaCl": {
+        "bond_length_W1_A": 0.4704013536349949,
+        "changed": 70,
+        "edge_fraction": 0.0
+      },
+      "MgO": {
+        "bond_length_W1_A": 0.25088072193866395,
+        "changed": 60,
+        "edge_fraction": 0.0
+      }
+    }
+  },
+  "cells": [
+    "Si",
+    "Si_shift",
+    "Si_2x",
+    "Si_5.45",
+    "Si_5.65",
+    "Ge",
+    "NaCl",
+    "MgO"
+  ],
+  "reference": [
+    "Si",
+    "Ge",
+    "NaCl",
+    "MgO"
+  ],
+  "shape": [
+    8,
+    79,
+    20,
+    2
+  ],
+  "channels": [
+    "AtomicWeight_1_ord",
+    "AtomicWeight_abs_2_ord",
+    "AtomicWeight_kurt_3_ord",
+    "AtomicWeight_mean_2_ord",
+    "AtomicWeight_mean_3_ord",
+    "AtomicWeight_skew_3_ord",
+    "AtomicWeight_std_3_ord",
+    "Column_1_ord",
+    "Column_abs_2_ord",
+    "Column_kurt_3_ord",
+    "Column_mean_2_ord",
+    "Column_mean_3_ord",
+    "Column_skew_3_ord",
+    "Column_std_3_ord",
+    "EA_1_ord",
+    "EA_abs_2_ord",
+    "EA_kurt_3_ord",
+    "EA_mean_2_ord",
+    "EA_mean_3_ord",
+    "EA_skew_3_ord",
+    "EA_std_3_ord",
+    "IP_1_ord",
+    "IP_abs_2_ord",
+    "IP_kurt_3_ord",
+    "IP_mean_2_ord",
+    "IP_mean_3_ord",
+    "IP_skew_3_ord",
+    "IP_std_3_ord",
+    "NValence_1_ord",
+    "NValence_abs_2_ord",
+    "NValence_kurt_3_ord",
+    "NValence_mean_2_ord",
+    "NValence_mean_3_ord",
+    "NValence_skew_3_ord",
+    "NValence_std_3_ord",
+    "NdValence_1_ord",
+    "NdValence_abs_2_ord",
+    "NdValence_kurt_3_ord",
+    "NdValence_mean_2_ord",
+    "NdValence_mean_3_ord",
+    "NdValence_skew_3_ord",
+    "NdValence_std_3_ord",
+    "NpValence_1_ord",
+    "NpValence_abs_2_ord",
+    "NpValence_kurt_3_ord",
+    "NpValence_mean_2_ord",
+    "NpValence_mean_3_ord",
+    "NpValence_skew_3_ord",
+    "NpValence_std_3_ord",
+    "NsValence_1_ord",
+    "NsValence_abs_2_ord",
+    "NsValence_kurt_3_ord",
+    "NsValence_mean_2_ord",
+    "NsValence_mean_3_ord",
+    "NsValence_skew_3_ord",
+    "NsValence_std_3_ord",
+    "Pauling_EN_1_ord",
+    "Pauling_EN_abs_2_ord",
+    "Pauling_EN_kurt_3_ord",
+    "Pauling_EN_mean_2_ord",
+    "Pauling_EN_mean_3_ord",
+    "Pauling_EN_skew_3_ord",
+    "Pauling_EN_std_3_ord",
+    "R_cov_1_ord",
+    "R_cov_abs_2_ord",
+    "R_cov_kurt_3_ord",
+    "R_cov_mean_2_ord",
+    "R_cov_mean_3_ord",
+    "R_cov_skew_3_ord",
+    "R_cov_std_3_ord",
+    "angle_kurt_3_ord",
+    "angle_mean_3_ord",
+    "angle_skew_3_ord",
+    "angle_std_3_ord",
+    "bond_len_2_ord",
+    "bond_len_kurt_3_ord",
+    "bond_len_mean_3_ord",
+    "bond_len_skew_3_ord",
+    "bond_len_std_3_ord"
+  ],
+  "extra": [
+    "AtomicWeight_skew_3_ord",
+    "Column_skew_3_ord",
+    "EA_skew_3_ord",
+    "IP_skew_3_ord",
+    "NValence_skew_3_ord",
+    "NdValence_skew_3_ord",
+    "NpValence_skew_3_ord",
+    "NsValence_skew_3_ord",
+    "Pauling_EN_skew_3_ord",
+    "R_cov_skew_3_ord",
+    "angle_skew_3_ord",
+    "bond_len_skew_3_ord"
+  ],
+  "gp_indices": [
+    13,
+    18,
+    26,
+    30
+  ],
+  "selected": [
+    "EA_abs_2_ord",
+    "AtomicWeight_mean_2_ord",
+    "Column_mean_2_ord",
+    "bond_len_2_ord"
+  ],
+  "local_indices": [
+    15,
+    3,
+    10,
+    74
+  ],
+  "collision_at_numeric_indices": [
+    "Column_std_3_ord",
+    "EA_mean_3_ord",
+    "IP_skew_3_ord",
+    "NValence_kurt_3_ord"
+  ],
+  "lengthscales": [
+    1.0,
+    10.0,
+    5.0,
+    0.25
+  ],
+  "weights": [
+    1.0,
+    0.5,
+    0.25,
+    0.75
+  ],
+  "symmetry_kernel": false,
+  "cdf_max_abs": 7.105427357601002e-15,
+  "kernel_max_abs": 2.220446049250313e-16,
+  "kernel": [
+    [
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.333586383570421,
+      1.8398770230604249,
+      0.6502363383139699,
+      0.7778744811297198
+    ],
+    [
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.333586383570421,
+      1.8398770230604249,
+      0.6502363383139699,
+      0.7778744811297198
+    ],
+    [
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.333586383570421,
+      1.8398770230604249,
+      0.6502363383139699,
+      0.7778744811297198
+    ],
+    [
+      2.5,
+      2.5,
+      2.5,
+      2.5,
+      2.333586383570421,
+      1.8398770230604249,
+      0.6502363383139699,
+      0.7778744811297198
+    ],
+    [
+      2.333586383570421,
+      2.333586383570421,
+      2.333586383570421,
+      2.333586383570421,
+      2.5,
+      2.006290639490004,
+      0.6871725354680517,
+      0.7168696251768749
+    ],
+    [
+      1.8398770230604249,
+      1.8398770230604249,
+      1.8398770230604249,
+      1.8398770230604249,
+      2.006290639490004,
+      2.5,
+      0.32209867800393877,
+      0.5110833909727655
+    ],
+    [
+      0.6502363383139699,
+      0.6502363383139699,
+      0.6502363383139699,
+      0.6502363383139699,
+      0.6871725354680517,
+      0.32209867800393877,
+      2.5,
+      0.713903388283241
+    ],
+    [
+      0.7778744811297198,
+      0.7778744811297198,
+      0.7778744811297198,
+      0.7778744811297198,
+      0.7168696251768749,
+      0.5110833909727655,
+      0.713903388283241,
+      2.5
+    ]
+  ],
+  "by_crystal": {
+    "Si": {
+      "changed_vs_Si": 0,
+      "max_channel_W1": 0.0,
+      "W1_selected": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kernel_vs_Si": 2.5
+    },
+    "Si_shift": {
+      "changed_vs_Si": 0,
+      "max_channel_W1": 0.0,
+      "W1_selected": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kernel_vs_Si": 2.5
+    },
+    "Si_2x": {
+      "changed_vs_Si": 0,
+      "max_channel_W1": 0.0,
+      "W1_selected": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kernel_vs_Si": 2.5
+    },
+    "Si_5.45": {
+      "changed_vs_Si": 1,
+      "max_channel_W1": 0.009999999999999898,
+      "W1_selected": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kernel_vs_Si": 2.5
+    },
+    "Si_5.65": {
+      "changed_vs_Si": 3,
+      "max_channel_W1": 0.18580142546267808,
+      "W1_selected": [
+        0.0,
+        0.0,
+        0.0,
+        0.06272018048466599
+      ],
+      "kernel_vs_Si": 2.333586383570421
+    },
+    "Ge": {
+      "changed_vs_Si": 22,
+      "max_channel_W1": 44.86763059200001,
+      "W1_selected": [
+        0.0,
+        43.75545365150466,
+        0.0,
+        0.06272018048466599
+      ],
+      "kernel_vs_Si": 1.8398770230604249
+    },
+    "NaCl": {
+      "changed_vs_Si": 68,
+      "max_channel_W1": 60.000843988128,
+      "W1_selected": [
+        2.9573028262929744,
+        2.9170302434336435,
+        4.824629268051231,
+        0.4390412633926619
+      ],
+      "kernel_vs_Si": 0.6502363383139699
+    },
+    "MgO": {
+      "changed_vs_Si": 59,
+      "max_channel_W1": 73.33436487437868,
+      "W1_selected": [
+        1.6130742688870772,
+        8.75109073030093,
+        4.824629268051231,
+        0.25088072193866395
+      ],
+      "kernel_vs_Si": 0.7778744811297198
+    }
+  }
+}

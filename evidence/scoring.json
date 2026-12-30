@@ -1,0 +1,112 @@
+{
+  "sha256": "01a426e75c4f4e5056d615030f6282bb6b1988190777aada78ec6368f6edb7c0",
+  "split": "full",
+  "rows": 1329,
+  "distinct_refno": 1329,
+  "properties": 31761,
+  "populated_nonblank": {
+    "material_or_system": 31761,
+    "property_name": 31761,
+    "value_string": 31755,
+    "value_unit": 17411,
+    "method": 2291,
+    "conditions.field": 20,
+    "conditions.temperature": 101,
+    "location.figure_or_table": 174,
+    "category": 0,
+    "sample_label": 0
+  },
+  "synthetic_csv_no_sources": [
+    {
+      "id": "A",
+      "truth": "Yes",
+      "target_K": 10,
+      "answer": "Yes",
+      "values_K": [
+        10
+      ],
+      "score": 2,
+      "reason": "2 - Perfect"
+    },
+    {
+      "id": "B",
+      "truth": "Yes",
+      "target_K": 10,
+      "answer": "Yes",
+      "values_K": [
+        10.009
+      ],
+      "score": 2,
+      "reason": "2 - Perfect"
+    },
+    {
+      "id": "C",
+      "truth": "Yes",
+      "target_K": 10,
+      "answer": "Yes",
+      "values_K": [
+        10.011
+      ],
+      "score": 1,
+      "reason": "1 - Right Class, Wrong Value"
+    },
+    {
+      "id": "D",
+      "truth": "No",
+      "target_K": 2,
+      "answer": "No",
+      "values_K": [
+        2
+      ],
+      "score": 2,
+      "reason": "2 - Perfect"
+    },
+    {
+      "id": "E",
+      "truth": "No",
+      "target_K": 2,
+      "answer": "Unknown",
+      "values_K": [],
+      "score": 0,
+      "reason": "0 - Unknown"
+    },
+    {
+      "id": "F",
+      "truth": "No",
+      "target_K": 2,
+      "answer": "Yes",
+      "values_K": [
+        2
+      ],
+      "score": 0,
+      "reason": "0 - Wrong Class"
+    },
+    {
+      "id": "G",
+      "truth": "Yes",
+      "target_K": 10,
+      "answer": "Yes",
+      "values_K": [
+        10,
+        99
+      ],
+      "score": 2,
+      "reason": "2 - Perfect"
+    },
+    {
+      "id": "H",
+      "truth": "No",
+      "target_K": 2,
+      "answer": "No",
+      "values_K": [],
+      "score": 1,
+      "reason": "1 - Right Class, Wrong Value"
+    }
+  ],
+  "synthetic_doi": {
+    "reference": "10.0000/synthetic-aa",
+    "test": "10.0000/synthetic-aab",
+    "substring": true,
+    "strict": false
+  }
+}

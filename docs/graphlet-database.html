@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把晶体局域环境变成可比较的分布 | Lattice &amp; Evidence</title>
+<meta name="description" content="两份直方图都叫“键长”仍然可能无法直接比较。先核对邻居、计数、箱中心和通道顺序，再谈模型。本次从八份自建 CIF 生成张量，按名称选出四个通道后，用两套独立代码计算相同的核矩阵。">
+<meta name="theme-color" content="#102c36">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css"><link rel="alternate" hreflang="en" href="en/graphlet-database.html">
+<script id="evidence" type="application/json">{"resolution":{"10":{"Si":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_shift":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_2x":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_5.45":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_5.65":{"bond_length_W1_A":0.12544036096933198,"changed":2,"edge_fraction":0.0},"Ge":{"bond_length_W1_A":0.12544036096933198,"changed":19,"edge_fraction":0.0},"NaCl":{"bond_length_W1_A":0.5017614438773279,"changed":66,"edge_fraction":0.0},"MgO":{"bond_length_W1_A":0.25088072193866395,"changed":58,"edge_fraction":0.0}},"20":{"Si":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_shift":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_2x":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_5.45":{"bond_length_W1_A":0.0,"changed":1,"edge_fraction":0.0},"Si_5.65":{"bond_length_W1_A":0.06272018048466599,"changed":3,"edge_fraction":0.0},"Ge":{"bond_length_W1_A":0.06272018048466599,"changed":22,"edge_fraction":0.0},"NaCl":{"bond_length_W1_A":0.4390412633926619,"changed":68,"edge_fraction":0.0},"MgO":{"bond_length_W1_A":0.25088072193866395,"changed":59,"edge_fraction":0.0}},"40":{"Si":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_shift":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_2x":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_5.45":{"bond_length_W1_A":0.0,"changed":0,"edge_fraction":0.0},"Si_5.65":{"bond_length_W1_A":0.09408027072699898,"changed":3,"edge_fraction":0.0},"Ge":{"bond_length_W1_A":0.09408027072699898,"changed":26,"edge_fraction":0.0},"NaCl":{"bond_length_W1_A":0.4704013536349949,"changed":70,"edge_fraction":0.0},"MgO":{"bond_length_W1_A":0.25088072193866395,"changed":60,"edge_fraction":0.0}}},"names":["AtomicWeight_1_ord","AtomicWeight_abs_2_ord","AtomicWeight_kurt_3_ord","AtomicWeight_mean_2_ord","AtomicWeight_mean_3_ord","AtomicWeight_skew_3_ord","AtomicWeight_std_3_ord","Column_1_ord","Column_abs_2_ord","Column_kurt_3_ord","Column_mean_2_ord","Column_mean_3_ord","Column_skew_3_ord","Column_std_3_ord","EA_1_ord","EA_abs_2_ord","EA_kurt_3_ord","EA_mean_2_ord","EA_mean_3_ord","EA_skew_3_ord","EA_std_3_ord","IP_1_ord","IP_abs_2_ord","IP_kurt_3_ord","IP_mean_2_ord","IP_mean_3_ord","IP_skew_3_ord","IP_std_3_ord","NValence_1_ord","NValence_abs_2_ord","NValence_kurt_3_ord","NValence_mean_2_ord","NValence_mean_3_ord","NValence_skew_3_ord","NValence_std_3_ord","NdValence_1_ord","NdValence_abs_2_ord","NdValence_kurt_3_ord","NdValence_mean_2_ord","NdValence_mean_3_ord","NdValence_skew_3_ord","NdValence_std_3_ord","NpValence_1_ord","NpValence_abs_2_ord","NpValence_kurt_3_ord","NpValence_mean_2_ord","NpValence_mean_3_ord","NpValence_skew_3_ord","NpValence_std_3_ord","NsValence_1_ord","NsValence_abs_2_ord","NsValence_kurt_3_ord","NsValence_mean_2_ord","NsValence_mean_3_ord","NsValence_skew_3_ord","NsValence_std_3_ord","Pauling_EN_1_ord","Pauling_EN_abs_2_ord","Pauling_EN_kurt_3_ord","Pauling_EN_mean_2_ord","Pauling_EN_mean_3_ord","Pauling_EN_skew_3_ord","Pauling_EN_std_3_ord","R_cov_1_ord","R_cov_abs_2_ord","R_cov_kurt_3_ord","R_cov_mean_2_ord","R_cov_mean_3_ord","R_cov_skew_3_ord","R_cov_std_3_ord","angle_kurt_3_ord","angle_mean_3_ord","angle_skew_3_ord","angle_std_3_ord","bond_len_2_ord","bond_len_kurt_3_ord","bond_len_mean_3_ord","bond_len_skew_3_ord","bond_len_std_3_ord"],"fields":["EA_abs_2_ord","AtomicWeight_mean_2_ord","Column_mean_2_ord","bond_len_2_ord"],"indices":[13,18,26,30]}</script>
+<script defer src="assets/site.js"></script>
+</head><body data-page="graphlet-database"><a href="#content" class="skip">跳到正文</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" width="36" height="36"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 3 35 11v18l-15 8-15-8V11Z M5 11l30 18M5 29l30-18M20 3v34"/></g><g fill="currentColor"><circle cx="20" cy="3" r="3"/><circle cx="35" cy="29" r="3"/><circle cx="5" cy="29" r="3"/></g><circle cx="20" cy="20" r="5" fill="#db6842"/></svg><span>晶格与证据<small>LATTICE &amp; EVIDENCE</small></span></a>
+<nav aria-label="主要导航"><a href="index.html">首页</a><a href="overview.html">总报告</a><a href="index.html#projects" aria-current="page">四个项目</a><a href="tracking.html">跟进与文献</a></nav>
+<div class="tools"><a class="language" lang="en" href="en/graphlet-database.html">English</a><a class="repo" href="https://github.com/FelixJiashengFu/aimi-materials-observatory">GitHub ↗</a></div></div></header>
+<main id="content"><div class="wrap article-grid"><aside><div class="stick"><div class="eyebrow">本页目录</div><nav aria-label="目录"><a class="" href="#s01"><i>01</i> 为什么保留分布</a><a class="" href="#s02"><i>02</i> 一条 CIF 如何变成 79 条曲线</a><a class="" href="#s03"><i>03</i> 两个可用纸笔检查的冗余</a><a class="" href="#s04"><i>04</i> 共享分箱与一维最优传输</a><a class="" href="#s05"><i>05</i> 79、67 和 4 分别出现在哪里</a><a class="" href="#s06"><i>06</i> 八个输入，三种实现</a><a class="" href="#s07"><i>07</i> 从数据发布到下一轮验证</a></nav><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/reports/zh/graphlet-database.md">阅读 Markdown ↗</a></div></aside>
+    <article><div class="article-top"><div class="tag">02　/　GraphletDatabase</div><span>2026 / 12 / 30</span></div><h1>把晶体局域环境变成可比较的分布</h1><div class="summary"><p>两份直方图都叫“键长”仍然可能无法直接比较。先核对邻居、计数、箱中心和通道顺序，再谈模型。本次从八份自建 CIF 生成张量，按名称选出四个通道后，用两套独立代码计算相同的核矩阵。</p>
+</div>
+    <details class="mobiletoc"><summary>展开目录</summary><a class="" href="#s01"><i>01</i> 为什么保留分布</a><a class="" href="#s02"><i>02</i> 一条 CIF 如何变成 79 条曲线</a><a class="" href="#s03"><i>03</i> 两个可用纸笔检查的冗余</a><a class="" href="#s04"><i>04</i> 共享分箱与一维最优传输</a><a class="" href="#s05"><i>05</i> 79、67 和 4 分别出现在哪里</a><a class="" href="#s06"><i>06</i> 八个输入，三种实现</a><a class="" href="#s07"><i>07</i> 从数据发布到下一轮验证</a></details>
+    <section class="lab enhanced" aria-label="交互计算"><div class="labtop"><span class="tag">计算实录</span><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/graphlets.json">查看数据 ↗</a></div><h2>下标会选中什么？</h2><p>分箱实验以 Si（5.43 Å）为参照。W₁ 表示二阶键长分布的距离。</p><div class="controls"><label>回归下标<select id="channel"><option value="0">13</option><option value="1">18</option><option value="2">26</option><option value="3">30</option></select></label>
+<label>比较晶体<select id="crystal"><option value="Si_5.65">Si 5.65</option><option value="Si_5.45">Si 5.45</option><option value="Ge">Ge</option><option value="NaCl">NaCl</option><option value="MgO">MgO</option><option value="Si_shift">Si shift</option><option value="Si_2x">Si 2x</option><option value="Si">Si</option></select></label>
+<label>箱数<select id="bins"><option value="20">20</option><option value="10">10</option><option value="40">40</option></select></label></div><div id="numbers" aria-live="polite"></div></section><div class="prose"><h2 id="s01">01 为什么保留分布</h2>
+<p>想象两种假想材料。甲有一半 2 Å 的短键和一半 4 Å 的长键，乙的键长全是 3 Å。均值都是 3 Å，局域环境却不同。把甲的概率质量搬到乙，两个方向各移动一半质量、各走 1 Å，总成本为 1 Å。这是保留完整分布最直观的理由。</p>
+<p><a href="https://arxiv.org/abs/2606.10195v1">Panigrahi 等的预印本</a> 把这种表示推广到无机晶体。代码 <a href="https://github.com/ai-materials-institute/GraphletDatabase/tree/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623">GraphletDatabase</a> 负责从 CIF 生成局域描述符与距离，<a href="https://doi.org/10.5281/zenodo.20532978">Graphlet‑MP</a> 则是预先算好的数据。材料来自 Materials Project 的计算结构。实验样品结构、部分占位和测量条件仍要从各自来源补齐。</p>
+<h2 id="s02">02 一条 CIF 如何变成 79 条曲线</h2>
+<p><a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlet_core.py#L888-L925">构造函数</a> 用 pymatgen 读入结构并约化到原胞，依次构造单位点、相邻对、中心与两个邻居，然后用元素表生成带重数的特征值。周期边界外的相邻原子可以是相邻晶胞中的像。</p>
+<p><a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlets.py#L207-L248">邻接筛选</a> 先保留 Voronoi 权重至少 0.01 的接触，再要求距离小于 1.5 倍两原子半径之和。通过权重筛选后若出现小于 1 Å 的距离，该实现抛出异常。不同半径表、占位和阈值都会改变图。靠近界限的微小形变可能改变边数。</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="数据表，可横向滚动"><table>
+
+<thead>
+<tr>
+<th>阶数</th>
+<th>局部对象</th>
+<th>表示</th>
+<th style="text-align: right;">通道数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一阶</td>
+<td>位点</td>
+<td>10 种元素属性</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>二阶</td>
+<td>邻接对</td>
+<td>每种属性的均值、绝对差，另加距离</td>
+<td style="text-align: right;">2 × 10 + 1 = 21</td>
+</tr>
+<tr>
+<td>三阶</td>
+<td>中心与两邻居</td>
+<td>元素属性、三条边和三个内角各自的均值、标准差、偏度及峰度</td>
+<td style="text-align: right;">4 × (10 + 2) = 48</td>
+</tr>
+</tbody>
+</table></div>
+<p>总计 79。三阶每个中心贡献 d(d−1)/2 对邻居。四配位中心给出 6 个组合；若高配位中心由 12 邻居减到 11，组合数从 66 跌至 55。这里的三元组只要求两条中心边成立。</p>
+<p><a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlets.py#L439-L469">分组键</a> 对两条中心边取到 0.1 Å，对顶角取到 10°。这一步决定哪些几何对象按重数合并。随后用参考集定义的直方图箱中心离散化，是另一步。不能把“分组精度”当成最终箱宽。</p>
+<h2 id="s03">03 两个可用纸笔检查的冗余</h2>
+<p>三角形三个内角的平均值固定为 60°，这条均值通道不能单独区分通常的非退化三角形。角度标准差仍能区分 60°、60°、60° 与 30°、60°、90°。因此要先看特征的定义和方差，再解释长度尺度。</p>
+<p>另一个例子涉及峰度。对三个数减去均值后得 a、b、c，满足 a+b+c=0。由 c=−a−b 展开可知</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>a</mi><mn>4</mn></msup><mo>+</mo><msup><mi>b</mi><mn>4</mn></msup><mo>+</mo><msup><mi>c</mi><mn>4</mn></msup><mo>=</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo stretchy="false" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mfrac><msub><mi>m</mi><mn>4</mn></msub><msubsup><mi>m</mi><mn>2</mn><mn>2</mn></msubsup></mfrac><mo>−</mo><mn>3</mn><mo>=</mo><mi>−</mi><mn>1.5</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+a^4+b^4+c^4=\tfrac12(a^2+b^2+c^2)^2,\qquad
+\frac{m_4}{m_2^2}-3=-1.5.
+</annotation></semantics></math></p>
+<p>这里的中心矩按样本个数 3 取平均，且方差非零。<a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlets.py#L613-L647">实现</a> 在三值标准差大于 10⁻⁶ 时使用 SciPy 默认超额峰度，否则填 0。由此，单个三元组的峰度主要区分近似常量与非常量。按晶体汇总后，两类组合的比例仍可能有用。不能只凭 79 这个数字推断有 79 个独立信息来源。</p>
+<h2 id="s04">04 共享分箱与一维最优传输</h2>
+<p><a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlet_core.py#L1062-L1136">参考集构箱函数</a> 汇总各通道的值和重数并排序键名，默认 20 箱。<a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlet_core.py#L1257-L1336">编码函数</a> 把各值分配到最近的中心。新材料超出参考范围时应记录触边计数。多个远端值都可能进入最后一箱。仅保存直方图无法还原它们之间的真实差距。</p>
+<p>张量维度为材料数 × 通道数 × 箱数 × 2，最后一维是中心和高度。先去掉填充位，再将每个非空通道归一化到总质量 1。对共享递增网格 x，一维 Wasserstein‑1 距离可用累计分布手算。</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>B</mi><mo>−</mo><mn>1</mn></mrow></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">|</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>i</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">|</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+W_1(p,q)=\sum_{i=1}^{B-1}(x_{i+1}-x_i)\left|\sum_{j=1}^{i}(p_j-q_j)\right|.
+</annotation></semantics></math></p>
+<p>以 0、1、2 为箱中心，p=(1/2,1/2,0)，q=(0,1/2,1/2)。两个区间的累积差都是 1/2，距离为 1。若箱宽翻倍，物理距离变成 2。把距离除以箱宽会还原为一个箱的平均搬运量。形状相同并不保证单位相同。</p>
+<p>论文定义了按箱宽归一的比较方式。代码 <a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlet_emd.py#L579-L613">pairwise_material_emd_vectors</a> 的 <code>bin_widths</code> 可以为空。下节报告原始坐标下的逐通道距离。跨单位的通道不能不加说明地直接相加。GP‑Tc 还要按训练集统计量标准化坐标。</p>
+<h2 id="s05">05 79、67 和 4 分别出现在哪里</h2>
+<p><a href="https://github.com/ai-materials-institute/GP-Tc/blob/a71e4b9427f6cdd09b70925c89420c6be538b9fa/FEATURE_INDEX_MAPPING.md">GP‑Tc 特征表</a> 给出 10+21+36=67 条直方图。三阶只含均值、标准差、峰度。与本次 79 通道名单取差，恰好多出 12 条三阶偏度。11 个位点对称性指标另存。不同任务还会挑选通道子集。</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="数据表，可横向滚动"><table>
+
+<thead>
+<tr>
+<th>回归特征</th>
+<th style="text-align: right;">GP‑Tc 零基编号</th>
+<th style="text-align: right;">本次 79 通道零基编号</th>
+<th>直接沿用原编号会取到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EA_abs_2_ord</code></td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">15</td>
+<td><code>Column_std_3_ord</code></td>
+</tr>
+<tr>
+<td><code>AtomicWeight_mean_2_ord</code></td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">3</td>
+<td><code>EA_mean_3_ord</code></td>
+</tr>
+<tr>
+<td><code>Column_mean_2_ord</code></td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">10</td>
+<td><code>IP_skew_3_ord</code></td>
+</tr>
+<tr>
+<td><code>bond_len_2_ord</code></td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">74</td>
+<td><code>NValence_kurt_3_ord</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>本次编号来自实际返回的 <code>hist_names</code>。改变参考集合后应重新查名。生成生产输入时，还要继承原模型的原子属性表、邻居定义、分类和回归各自的箱中心、训练缩放以及位点对称性。下面的测试只验证直方图核。</p>
+<h2 id="s06">06 八个输入，三种实现</h2>
+<p><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/crystals.py">实验脚本</a> 构造金刚石型 Si 和 Ge、岩盐型 NaCl 和 MgO，晶格常数分别是 5.43、5.66、5.64、4.21 Å。这四份结构定义参考箱。额外输入为 Si 整体平移、沿一个晶轴扩成两倍超胞，以及 5.45 和 5.65 Å 的 Si。它们属于几何对照。结果见 <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/graphlets.json">原始矩阵</a>。</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="数据表，可横向滚动"><table>
+
+<thead>
+<tr>
+<th>相对原始 Si</th>
+<th style="text-align: right;">79 通道中 W₁ 大于 10⁻⁷ 的个数</th>
+<th style="text-align: right;">二阶键长 W₁ / Å</th>
+<th style="text-align: right;">四通道核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始、平移、两倍超胞</td>
+<td style="text-align: right;">各 0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2.5000</td>
+</tr>
+<tr>
+<td>Si，5.45 Å</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2.5000</td>
+</tr>
+<tr>
+<td>Si，5.65 Å</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.06272</td>
+<td style="text-align: right;">2.3336</td>
+</tr>
+<tr>
+<td>Ge</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0.06272</td>
+<td style="text-align: right;">1.8399</td>
+</tr>
+<tr>
+<td>NaCl</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">0.43904</td>
+<td style="text-align: right;">0.6502</td>
+</tr>
+<tr>
+<td>MgO</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">0.25088</td>
+<td style="text-align: right;">0.7779</td>
+</tr>
+</tbody>
+</table></div>
+<p>张量为 8 × 79 × 20 × 2。手写累计分布公式与 <a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlet_emd.py#L281-L368">POT 距离路径</a> 在 5,056 个有序材料对与通道组合上的最大绝对差为 7.11 × 10⁻¹⁵。对上表四通道指定权重 (1, 0.5, 0.25, 0.75) 和尺度 (1, 10, 5, 0.25)，禁用对称性项。<a href="https://github.com/ai-materials-institute/GraphletDatabase/blob/53a0e72d4ae65cbda0a311804c7c6b46d4dd4623/src/graphlet_emd.py#L657-L721">数据库核</a> 与 <a href="https://github.com/ai-materials-institute/GP-Tc/blob/a71e4b9427f6cdd09b70925c89420c6be538b9fa/src/GP_Models/sc_train_gp-main/kernels/new_sg_featurization_sg_emd_kernel.py#L144-L184">GP‑Tc 核</a> 的 8 × 8 矩阵最大差为 2.22 × 10⁻¹⁶。对角线 2.5 是权重和。</p>
+<p>5.45 Å 例子尤其重要。结构发生了形变，四个通道没有分辨出来。分箱与通道选择都可能隐藏变化。这个数值对照不能证明两个仓库从任意 CIF 出发可无损互换。</p>
+<h2 id="s07">07 从数据发布到下一轮验证</h2>
+<p><a href="https://zenodo.org/records/20532978/files/README_DATASET.md?download=1">数据说明</a> 记录 154,879 个初始 CIF。5,621 个近接触、170 个属性缺失及 2 个无邻居导致 5,793 个失败，再去掉 4 条旧标识，剩下 149,082。发布记录指向 <code>2d5d8e1</code>；本次检查的是默认分支 <code>Cleaned</code> 上晚四次提交的 <code>53a0e72</code>。</p>
+<p>我们读取 <a href="https://zenodo.org/records/20532978/files/MANIFEST.tsv?download=1">Zenodo 文件清单</a>，逐个核对条目名、大小字段、校验值格式和材料 ID。图文件与直方图各 149,082 份，交集 149,082，未配对 0，另有三份共享配置。<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/zenodo.json">清单审计结果</a> 不能替代解压并核对每个文件的字节，也没有验证每个结构的物理正确性。</p>
+<p>我们把同一参考集改用 10、20、40 箱。5.65 Å 的 Si 相对基准的二阶键长 W₁ 依次为 0.12544、0.06272、0.09408 Å；该通道在八个结构中均无端箱计数。5.45 Å 的 Si 在三种分箱下该距离都为零。下一轮应以更多材料考察近邻排序是否改变。以 <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/ptpb3bi.json">PtPb₃Bi 的周期近邻</a> 为几何基准时，要注明 3.10 Å 的径向枚举与 Voronoi 筛选是两种定义。复算入口见 <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/README.md">手册</a>。</p>
+</div>
+    <div class="next"><a class="" href="index.html#projects">← 四个项目</a><a class="" href="gp-tc.html">下一篇　GP-Tc →</a></div></article></div></main>
+<footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>独立研究，非 Cornell 官方出版物。</p></div>
+<div><a class="" href="tracking.html">资料与版本</a><a class="" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/tree/main/experiments">复算手册 ↗</a><a href="#content">回到顶部 ↑</a></div>
+<small>JIASHENG FU　 /　 2026-12-30</small></div></footer></body></html>

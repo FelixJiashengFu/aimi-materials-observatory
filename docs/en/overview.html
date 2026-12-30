@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lattice &amp; Evidence | From a superconducting transition to a structural family | Lattice &amp; Evidence</title>
+<meta name="description" content="30 December 2026, issue 01. An independent study of the public Cornell AI‑MI projects(https://github.com/ai-materials-institute). A model predicted the tra">
+<meta name="theme-color" content="#102c36">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css"><link rel="alternate" hreflang="zh-Hans" href="../overview.html">
+<script id="evidence" type="application/json">{}</script>
+<script defer src="../assets/site.js"></script>
+</head><body data-page="overview"><a href="#content" class="skip">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" width="36" height="36"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 3 35 11v18l-15 8-15-8V11Z M5 11l30 18M5 29l30-18M20 3v34"/></g><g fill="currentColor"><circle cx="20" cy="3" r="3"/><circle cx="35" cy="29" r="3"/><circle cx="5" cy="29" r="3"/></g><circle cx="20" cy="20" r="5" fill="#db6842"/></svg><span>Lattice &amp; Evidence<small>MATERIALS RESEARCH</small></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="overview.html" aria-current="page">Study</a><a href="index.html#projects">Projects</a><a href="tracking.html">Updates & sources</a></nav>
+<div class="tools"><a class="language" lang="zh" href="../overview.html">中文</a><a class="repo" href="https://github.com/FelixJiashengFu/aimi-materials-observatory">GitHub ↗</a></div></div></header>
+<main id="content"><div class="wrap article-grid"><aside><div class="stick"><div class="eyebrow">ON THIS PAGE</div><nav aria-label="Contents"><a class="" href="#s01"><i>01</i> The experimental starting point</a><a class="" href="#s02"><i>02</i> What the projects establish</a><a class="" href="#s03"><i>03</i> Expanding four sites into twenty atoms</a><a class="" href="#s04"><i>04</i> What changes between 79 and 67 channels?</a><a class="" href="#s05"><i>05</i> Class scores, means and predictive widths</a><a class="" href="#s06"><i>06</i> After Pt, which member has the highest transition?</a><a class="" href="#s07"><i>07</i> Uncertainty where ranking matters most</a><a class="" href="#s08"><i>08</i> One number can support opposite claims</a><a class="" href="#s09"><i>09</i> Curvature as a separate physical test</a><a class="" href="#s10"><i>10</i> What would change this assessment?</a><a class="" href="#s11"><i>11</i> Reproduction and tracking</a></nav><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/README.en.md">View Markdown ↗</a></div></aside>
+    <article><div class="article-top"><div class="tag">FULL STUDY</div><span>2026 / 12 / 30</span></div><h1>Lattice &amp; Evidence | From a superconducting transition to a structural family</h1><div class="summary"><p><strong>30 December 2026, issue 01.</strong> An independent study of the <a href="https://github.com/ai-materials-institute">public Cornell AI‑MI projects</a>. A model predicted the transition temperature of PtPb₃Bi within 0.05 K of experiment. Can it tell us which related compound will superconduct at the highest temperature?</p>
+</div>
+    <details class="mobiletoc"><summary>Contents</summary><a class="" href="#s01"><i>01</i> The experimental starting point</a><a class="" href="#s02"><i>02</i> What the projects establish</a><a class="" href="#s03"><i>03</i> Expanding four sites into twenty atoms</a><a class="" href="#s04"><i>04</i> What changes between 79 and 67 channels?</a><a class="" href="#s05"><i>05</i> Class scores, means and predictive widths</a><a class="" href="#s06"><i>06</i> After Pt, which member has the highest transition?</a><a class="" href="#s07"><i>07</i> Uncertainty where ranking matters most</a><a class="" href="#s08"><i>08</i> One number can support opposite claims</a><a class="" href="#s09"><i>09</i> Curvature as a separate physical test</a><a class="" href="#s10"><i>10</i> What would change this assessment?</a><a class="" href="#s11"><i>11</i> Reproduction and tracking</a></details>
+    <img class="wide-figure" src="../assets/cover.svg" alt="PtPb₃Bi · 2.93 / 2.98 / 2.934 K"><p><strong>Our assessment.</strong> PtPb₃Bi proved to be a productive lead. The released checkpoint applied to its refined structure gives 2.9339 K, close to the published 2.93 K. Yet the constant mean learned by that regressor was already 2.9651 K. Across the subsequently reported Au, Pd and Rh members the experimental range is <strong>1.50 K</strong>, the reconstructed range is <strong>0.106 K</strong>, and the orders differ. This small study separates the value of identifying a productive motif from discrimination within a family.</p>
+<div class="prose"><h2 id="s01">01 The experimental starting point</h2>
+<p><a href="https://doi.org/10.1038/s41563-026-02819-9">Lesser et al. in Nature Materials</a> used GP‑Tc to screen local crystal environments. They chose PtPb₃Bi with a classification score of 0.756 and predicted a transition at 2.93 K. Their specimen underwent a transition around <strong>2.98 K</strong>. Figure 4c shows susceptibility and Figure 4d adds transport. Together they help distinguish a bulk transition from a narrow conducting path. See <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM1_ESM.pdf">Supplement VI.D</a> for demagnetization and field dependence.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Date</th>
+<th>Public evidence</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>From October 2025</td>
+<td><a href="https://arxiv.org/abs/2510.07373v3">GP‑Tc preprint history</a></td>
+<td>Structural encoding, probabilistic screening and the Pt result</td>
+</tr>
+<tr>
+<td>24 June and 19 August 2026</td>
+<td><a href="https://arxiv.org/abs/2606.26258v1">Family preprint</a> and <a href="https://doi.org/10.1021/acs.chemmater.6c01826">Chemistry of Materials paper</a></td>
+<td>Chemical substitution extended the lead to Au, Pd and Rh</td>
+</tr>
+<tr>
+<td>16 December 2026</td>
+<td><a href="https://doi.org/10.1038/s41563-026-02819-9">GP‑Tc journal paper</a> and <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM2_ESM.pdf">peer review</a></td>
+<td>The authors explain the link between ranking and chemical exploration</td>
+</tr>
+</tbody>
+</table></div>
+<p>The family study appeared online before the journal version of GP‑Tc. Response 5 clarifies the chronology. The three uncatalogued compositions could not have been named hits on the original ICSD ranking.</p>
+<h2 id="s02">02 What the projects establish</h2>
+<p><a href="https://aimi.cornell.edu/research/">Cornell's research program</a> extends to soft materials, synthesis and infrastructure. Here we focus on four repositories. The sequence below is an independent validation design. The repositories do not ship as an integrated end-to-end program.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Source</th>
+<th>What it establishes</th>
+<th>What remains to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Papers, figures and conditions</td>
+<td>A prior measurement</td>
+<td>Phase, criterion, measurement floor</td>
+</tr>
+<tr>
+<td>CIFs, occupancies and attributes</td>
+<td>Similar local environments</td>
+<td>Shared grids, periodic images, bounds</td>
+</tr>
+<tr>
+<td>Histogram and symmetry GPs</td>
+<td>Classification and Tc distributions</td>
+<td>Calibration, holdouts, prevalence</td>
+</tr>
+<tr>
+<td>Equivariant potential</td>
+<td>Mechanical response at one geometry</td>
+<td>Relaxation, supercells, first principles</td>
+</tr>
+<tr>
+<td>Magnetism, transport, heat capacity</td>
+<td>Evidence for a bulk transition</td>
+<td>Replicates, phase identity and impurities</td>
+</tr>
+</tbody>
+</table></div>
+<p>The GP‑Tc paper describes Edison for precedent search. See its own <a href="https://github.com/ai-materials-institute/GP-Tc/blob/a71e4b9427f6cdd09b70925c89420c6be538b9fa/src/precendent_search/README.md">precendent_search directory</a>. The <code>sci-llm</code> scorers help evaluate that kind of task without establishing that those exact scripts were used. Nequix has separate authors and training data and supplies a mechanical check here.</p>
+<h2 id="s03">03 Expanding four sites into twenty atoms</h2>
+<p>The room-temperature PtPb₃Bi refinement is tetragonal P4₂/mnm, group 136. With a=b=11.4557 Å and c=4.0836 Å, expansion of 4f, 4f, 8i and 4g gives 4 Pt, 12 Pb and 4 Bi atoms. The cell contains four formula units and has volume 535.9033 Å³, consistent with 535.90(6) Å³ in Table S6.</p>
+<p>Our <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/structure.py">reconstruction</a> uses Table S7 coordinates, pymatgen and a separate 3 × 3 × 3 image enumeration. A 3.10 Å sphere around the first Pt yields four distance shells. Rotate the <a href="index.html#crystal-view">interactive shell</a> or inspect <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/ptpb3bi.json">its displacement vectors</a>.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+<thead>
+<tr>
+<th>Contact</th>
+<th style="text-align: right;">Distance / Å</th>
+<th style="text-align: right;">Enumeration</th>
+<th style="text-align: right;">Table S9</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pt–Pt1</td>
+<td style="text-align: right;">2.81084</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Pt–Bi1</td>
+<td style="text-align: right;">2.82523</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Pt–Pb2</td>
+<td style="text-align: right;">2.94884</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Pt–Pb1</td>
+<td style="text-align: right;">2.98195</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table></div>
+<p>All distances agree with the tabulated refinement. At 2.94884 Å the displacements exchange their x and y components. The table of selected distances gives multiplicity one. We preserve the difference pending clarification of the counting convention. The radial enumeration only checks coordinates. The GP code still uses its Voronoi definition.</p>
+<h2 id="s04">04 What changes between 79 and 67 channels?</h2>
+<p>Site graphlets encode single atoms, pairs encode neighboring contacts and triplets contain a center and two neighbors. For example, changing where elements sit can alter the distribution of absolute electron-affinity differences at fixed composition. A histogram can preserve multiple peaks hidden by the mean. This descriptor cannot establish a microscopic pairing mechanism.</p>
+<p><a href="https://doi.org/10.5281/zenodo.20532978">Graphlet‑MP</a> encodes ten elemental attributes in 10+21+48=79 channels. The <a href="https://github.com/ai-materials-institute/GP-Tc/blob/a71e4b9427f6cdd09b70925c89420c6be538b9fa/FEATURE_INDEX_MAPPING.md">GP‑Tc table</a> lists 10+21+36=67. The extra 12 channels are third-order skewness statistics. Each histogram stores 20 centers and heights. The 11 site-symmetry features are separate.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+<thead>
+<tr>
+<th>Selected pair channel</th>
+<th style="text-align: right;">GP‑Tc index</th>
+<th style="text-align: right;">Index in our 79-channel run</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Absolute electron-affinity difference</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Mean atomic weight</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Mean periodic-table column</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Distance</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">74</td>
+</tr>
+</tbody>
+</table></div>
+<p>Map by feature name and verify the centers. On a shared increasing grid x with normalized masses p and q, the mass crossing each boundary equals the cumulative imbalance.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>B</mi><mo>−</mo><mn>1</mn></mrow></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">|</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>i</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">|</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+W_1(p,q)=\sum_{i=1}^{B-1}(x_{i+1}-x_i)\left|\sum_{j=1}^{i}(p_j-q_j)\right|.
+</annotation></semantics></math></p>
+<p>Eight inputs based on Si, Ge, NaCl and MgO gave a tensor of shape 8 × 79 × 20 × 2. Independent CDF sums differed from the transport library by at most 7.11 × 10⁻¹⁵. Matching channels and test parameters with the symmetry factor disabled gave a maximum kernel discrepancy of 2.22 × 10⁻¹⁶. Translation and supercell expansion leave Si unchanged. The selected channels also miss a genuine deformation from 5.43 to 5.45 Å. One observation checks invariance and the other reveals finite resolution. See the <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/graphlets.json">matrices and bin experiment</a>.</p>
+<p>The <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/zenodo.json">Zenodo manifest audit</a> matched 149,082 graphlet files to 149,082 histograms with no unpaired identifiers. It verifies the listing and its checksum. The roughly 62 GB of expanded JSON were not individually validated.</p>
+<h2 id="s05">05 Class scores, means and predictive widths</h2>
+<p>The <a href="https://doi.org/10.1038/s41597-023-02721-y">3DSC paper</a> explains the difficulties of pairing measured temperatures with structures. Artificial doping can change occupancies without relaxing neighboring coordinates. GP‑Tc filters inconsistent proxies. Classification uses 5,733 labels while regression uses 4,325 positive transitions. The regression mean does not by itself estimate the probability of superconductivity.</p>
+<p>The GP adds weighted exponentials of per-channel W₁ distances and multiplies by a radial basis kernel for site symmetry. Let k denote covariance with the training structures, m the constant mean, K the training covariance and η² the observation noise variance.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mo>=</mo><mi>K</mi><mo>+</mo><msup><mi>η</mi><mn>2</mn></msup><mi>I</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>μ</mi><mo>*</mo></msub><mo>=</mo><mi>m</mi><mo>+</mo><msup><mi>k</mi><mi>⊤</mi></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>−</mo><mi>m</mi><mn mathvariant="bold">𝟏</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msubsup><mi>s</mi><mi>y</mi><mn>2</mn></msubsup><mo>=</mo><msub><mi>k</mi><mrow><mi>*</mi><mo>*</mo></mrow></msub><mo>−</mo><msup><mi>k</mi><mi>⊤</mi></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>k</mi><mo>+</mo><msup><mi>η</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+A=K+\eta^2 I,\qquad \mu_*=m+k^\top A^{-1}(y-m\mathbf1),\qquad
+s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
+</annotation></semantics></math></p>
+<p>Small cross-covariances imply little correction to m and little variance contraction. An accurate-looking number can therefore carry little structure-specific information.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Source</th>
+<th>Result</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1038/s41563-026-02819-9">Published Figure 2</a></td>
+<td>Full model R² ≈ 0.93, pruned four 0.922</td>
+<td>Model and feature selection study</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ai-materials-institute/GP-Tc/blob/a71e4b9427f6cdd09b70925c89420c6be538b9fa/src/GP_Models/Trained%20Models/Regressor_4-2odr_all-sym/performance_stats.json">Archived metrics</a></td>
+<td>R² 0.90826, MAE 3.95338 K</td>
+<td>Four histograms plus all symmetry features</td>
+</tr>
+<tr>
+<td><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/gp.json">Our posterior</a></td>
+<td>R² 0.90841, MAE 3.93917 K</td>
+<td>3,460 training and 865 test rows, seed 2</td>
+</tr>
+<tr>
+<td><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/classification.json">Our classifier</a></td>
+<td>AUROC 0.8197, Brier 0.1433</td>
+<td>4,586 training and 1,147 test rows, frozen inducing locations</td>
+</tr>
+</tbody>
+</table></div>
+<p>On reduced problems the double-precision calculation agrees with upstream GPyTorch to about 10⁻¹² K in mean and below 10⁻¹⁵ in class probability. Small full-size differences from archived statistics remain unexplained. See the <a href="gp-tc.html">derivation and numerical checks</a>.</p>
+<h2 id="s06">06 After Pt, which member has the highest transition?</h2>
+<p><img src="../assets/family.svg" alt="Four experiments and retrospective reconstructions with a constant reference" /></p>
+<p>Green dots are <a href="https://doi.org/10.1038/s41563-026-02819-9">Pt measurements</a> and the <a href="https://doi.org/10.1021/acs.chemmater.6c01826">Au, Pd and Rh results</a>. Orange squares are retrospective calculations using the <a href="https://arxiv.org/abs/2606.26258v1">refined coordinates and occupancies</a>. The measured temperatures of the three follow-ups were withheld from the prediction calculations.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Refined composition</th>
+<th style="text-align: right;">Class score</th>
+<th style="text-align: right;">Mean / K</th>
+<th style="text-align: right;">Predictive SD / K</th>
+<th style="text-align: right;">Measured / K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PtPb₃Bi</td>
+<td style="text-align: right;">0.7597</td>
+<td style="text-align: right;">2.934</td>
+<td style="text-align: right;">5.026</td>
+<td style="text-align: right;">2.98</td>
+</tr>
+<tr>
+<td>AuPb₂.₆₈Bi₁.₃₂</td>
+<td style="text-align: right;">0.7547</td>
+<td style="text-align: right;">2.935</td>
+<td style="text-align: right;">5.026</td>
+<td style="text-align: right;">4.9</td>
+</tr>
+<tr>
+<td>PdPb₂Bi₂</td>
+<td style="text-align: right;">0.7548</td>
+<td style="text-align: right;">2.848</td>
+<td style="text-align: right;">5.000</td>
+<td style="text-align: right;">4.2</td>
+</tr>
+<tr>
+<td>RhPb₁.₄₈Bi₂.₅₂</td>
+<td style="text-align: right;">0.6923</td>
+<td style="text-align: right;">2.953</td>
+<td style="text-align: right;">5.015</td>
+<td style="text-align: right;">3.4</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Compare the constant.</strong> For Pt, m=2.96514 K and the posterior correction is −0.03125 K. The latent variance is still 99.76% of its prior value. The original experimental lead is valuable, but a single close result cannot establish precise temperature prediction.</p>
+<p><strong>Compare rankings.</strong> The three follow-ups rank Au &gt; Pd &gt; Rh by experiment and Rh &gt; Au &gt; Pd in the model. The MAE is 1.255 K for the regressor and 1.202 K for its constant mean. Three known positives cannot estimate the discovery rate or invalidate the motif as a chemical lead.</p>
+<p><strong>Change the occupancy representation.</strong> Holding PdPb₂Bi₂ positions fixed, we assigned 16 mixed sites to eight Pb and eight Bi atoms. Twelve random ordered configurations gave 2.883–3.361 K. Seven exceeded 0.75 in classification. Chemistry and symmetry both changed. There was no relaxation or Boltzmann weighting. This is a sensitivity range. The Ni derivative formed a different Pnma structure, which cannot serve as a negative superconductivity label on that basis.</p>
+<h2 id="s07">07 Uncertainty where ranking matters most</h2>
+<p><img src="../assets/coverage.svg" alt="Empirical versus nominal coverage by predicted temperature" /></p>
+<p>We compared noisy Gaussian predictive intervals with observed values. At nominal 95%, only <strong>621 of 865, or 71.8%</strong>, were covered. A 4,000-replicate bootstrap over the 557 element sets in the test sample gave the 2.5th and 97.5th percentiles of coverage as 67.6% and 76.0%.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Predicted mean</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">MAE / K</th>
+<th style="text-align: right;">Mean predicted SD / K</th>
+<th style="text-align: right;">Actual coverage at 95%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>≤10 K</td>
+<td style="text-align: right;">485</td>
+<td style="text-align: right;">1.78</td>
+<td style="text-align: right;">2.80</td>
+<td style="text-align: right;">447 / 485, 92.2%</td>
+</tr>
+<tr>
+<td>&gt;10 K</td>
+<td style="text-align: right;">380</td>
+<td style="text-align: right;">6.70</td>
+<td style="text-align: right;">1.88</td>
+<td style="text-align: right;">174 / 380, 45.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The higher prediction band has smaller average uncertainty and larger actual error. This describes the specific checkpoint and split. It cannot estimate a success rate for high-temperature candidates in ICSD. The 10 K boundary is one of the paper's screening thresholds.</p>
+<p>In <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/calibration.py">100 exploratory calibration splits</a>, we divided the original test set into disjoint calibration and evaluation groups by element set. We used residual quantiles inspired by <a href="https://arxiv.org/abs/2107.07511">split conformal prediction</a>. Columns below are medians across splits. Width is the full distance between endpoints.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align: right;">Coverage</th>
+<th style="text-align: right;">Mean full width / K</th>
+<th style="text-align: right;">Coverage above 10 K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original Gaussian</td>
+<td style="text-align: right;">71.90%</td>
+<td style="text-align: right;">9.38</td>
+<td style="text-align: right;">45.19%</td>
+</tr>
+<tr>
+<td>Common half-width</td>
+<td style="text-align: right;">95.08%</td>
+<td style="text-align: right;">32.77</td>
+<td style="text-align: right;">89.55%</td>
+</tr>
+<tr>
+<td>Scaled by predicted SD</td>
+<td style="text-align: right;">95.01%</td>
+<td style="text-align: right;">40.05</td>
+<td style="text-align: right;">88.74%</td>
+</tr>
+<tr>
+<td>Predicted-temperature bands</td>
+<td style="text-align: right;">95.30%</td>
+<td style="text-align: right;">26.37</td>
+<td style="text-align: right;">95.71%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The band method merits a blinded evaluation. Its cost is concrete, with the mean width increasing from roughly 9 K to 26 K. We proposed it after inspecting this population. The splits reuse historical data and cannot guarantee coverage after a distribution change.</p>
+<h2 id="s08">08 One number can support opposite claims</h2>
+<p>A specimen that showed no transition down to 2 K cannot be assigned a transition at 2 K. If a search returned no article, even the measurement floor is unknown. Store Tc, Tcn and unknown separately with phase, field, criterion and source.</p>
+<p>We ran eight synthetic cases through the <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/score_web_search_csv_format.py#L193-L267">sci-llm scorer</a>. For a reference of 10 K, guessing 10.009 K earned two points and 10.011 K earned one. Returning 10 and 99 together still earned two. No row supplied citations. This score measures class and value. Source support requires another test.</p>
+<p>The <a href="https://huggingface.co/datasets/kilian-group/supercon-extraction/tree/b5e3e12d2354540dfc88d859c2cf105afcfb53f7">SuperCon extraction snapshot</a> yielded 31,761 properties across 1,329 identifiers, including 2,291 nonblank methods and 174 figure or table locations. Chemical formulas need no units and text claims need no figure numbers. Field coverage is distinct from correctness. See <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/scoring.json">all eight cases and counts</a>.</p>
+<p>For SrNiO₂, <strong>51.5 ± 4.16 K is a prediction</strong>. The article's tetragonal descriptor sits uneasily beside CmCm. The <a href="https://doi.org/10.1002/zaac.19764260207">1976 structure record</a> gives Cmcm, <a href="https://it.iucr.org/A/ch2o3v0001/sgtable2o3o063/">International Tables</a> number 63, orthorhombic. Verify the actual phase and coordinates before comparing against P4/mmm.</p>
+<h2 id="s09">09 Curvature as a separate physical test</h2>
+<p><a href="https://arxiv.org/abs/2508.16067v2">Nequix</a> models atomic energy contributions with equivariant operations. Forces are negative energy gradients and the Hessian is the negative force derivative. <a href="https://proceedings.mlr.press/v306/koker26a.html">PFT at ICML</a> samples Hessian columns for supervision. Table 1 shows co-training reduces maximum phonon frequency MAE from 24 to 12 K in temperature-equivalent units. Table 4 shows that removing co-training lowers a separate stability-classification F1 from 0.751 to 0.301.</p>
+<p>Displacing the first Si atom in a 5.43 Å diamond lattice by ±0.005 Å lets us check automatic differentiation against the force difference divided by 0.010 Å. We separately evaluated the fixed PtPb₃Bi refinement.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Weights</th>
+<th style="text-align: right;">Si autodiff / eV Å⁻²</th>
+<th style="text-align: right;">Force difference / eV Å⁻²</th>
+<th style="text-align: right;">PtPb₃Bi max force / eV Å⁻¹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MP‑1</td>
+<td style="text-align: right;">11.62322</td>
+<td style="text-align: right;">11.62387</td>
+<td style="text-align: right;">0.32684</td>
+</tr>
+<tr>
+<td>MP‑1 PFT</td>
+<td style="text-align: right;">13.06272</td>
+<td style="text-align: right;">13.06285</td>
+<td style="text-align: right;">0.29521</td>
+</tr>
+<tr>
+<td>PFT without co-training</td>
+<td style="text-align: right;">13.22390</td>
+<td style="text-align: right;">13.22417</td>
+<td style="text-align: right;">0.16057</td>
+</tr>
+</tbody>
+</table></div>
+<p>All three maxima occur on Pb. We have no matched DFT reference. A lower residual alone cannot prove stability, and one curvature cannot yield a phonon dispersion or electron–phonon coupling. See <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/nequix.json">fork results</a>, <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/nequix-parent.json">parent results</a> and <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/forces.json">Pt forces</a>.</p>
+<h2 id="s10">10 What would change this assessment?</h2>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Question</th>
+<th>Controls</th>
+<th>Decision rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Can we rank related compounds?</td>
+<td>Constant, neighbors, composition, four-channel and full GP</td>
+<td>Hold out by prototype and publication date, compare order and errors</td>
+</tr>
+<tr>
+<td>Can intervals guide experiments?</td>
+<td>Gaussian, pooled, scaled and band calibration</td>
+<td>Require conditional coverage and useful width before prioritizing by mean</td>
+</tr>
+<tr>
+<td>Are citations faithful?</td>
+<td>Blind dual review of 60 positives, floors and unresolved cases in total</td>
+<td>Require specimen, condition, value and source jointly</td>
+</tr>
+<tr>
+<td>Why does mixing matter?</td>
+<td>Average occupancies, ordered cells, relaxed cells, fixed symmetry factor</td>
+<td>Separate geometry from symmetry and retain alternatives when rankings change</td>
+</tr>
+<tr>
+<td>Can phonons screen independently?</td>
+<td>Matched DFT forces, step sizes and supercells</td>
+<td>Defer exclusion if a soft mode depends strongly on settings</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://arxiv.org/abs/2611.15627">AutoSuperCon</a> could extend the evidence pool, <a href="https://arxiv.org/abs/2610.23545">primitive-cell response</a> can probe supercell error, and <a href="https://arxiv.org/abs/2608.02426">orbital screening</a> provides a comparator for conventional coupling. These external preprints have not been integrated into our calculations. The agenda is independent of the institute.</p>
+<h2 id="s11">11 Reproduction and tracking</h2>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/FelixJiashengFu/aimi-materials-observatory.git</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> aimi-materials-observatory</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/verify.py</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/check_updates.py</span></code></pre></div>
+<p>The first Python command checks the evidence, parallel reports, links and pages offline. The second reads public sources and lists changes against the pinned snapshot. The site can also compare the five upstream repositories on demand. New commits require scientific review before any conclusion changes.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Material</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Computational environments, input files and tolerances</td>
+<td><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/README.md">Reproduction guide</a></td>
+</tr>
+<tr>
+<td>Dates, full SHAs and evidence</td>
+<td><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/sources.json">Version lock</a> · <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/REFERENCES.md">References</a> · <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/tree/main/evidence/">Results</a></td>
+</tr>
+<tr>
+<td>Review questions and dated records</td>
+<td><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/TRACKING.md">Research log</a> · <a href="tracking.html">Live check</a></td>
+</tr>
+<tr>
+<td>Rebuilding and offline reading</td>
+<td><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/site/README.md">Build notes</a> · <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/docs/index.html">中文</a> · <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/docs/en/index.html">English</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Credit remains with the <a href="https://github.com/ai-materials-institute">upstream projects</a> and authors. This repository distributes independent analysis, scripts, derived statistics and geometry reconstructed from published tables. Restricted ICSD files, articles, checkpoints and API credentials are excluded. Cite original measurements at source and include the revision and date when citing these analyses.</p>
+</div>
+    <div class="next"><a class="" href="index.html#projects">← Projects</a><a class="" href="sci-llm.html">Next　sci-llm →</a></div></article></div></main>
+<footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>Independent research. Unaffiliated with Cornell.</p></div>
+<div><a class="" href="tracking.html">Sources & versions</a><a class="" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/tree/main/experiments">Reproduce ↗</a><a href="#content">Back to top ↑</a></div>
+<small>JIASHENG FU　 /　 2026-12-30</small></div></footer></body></html>

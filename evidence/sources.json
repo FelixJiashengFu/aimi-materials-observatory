@@ -1,0 +1,32 @@
+{
+  "sci-llm": {
+    "repo": "ai-materials-institute/sci-llm",
+    "branch": "main",
+    "sha": "588d6e931cd9c68e58fdf4f0e311b3c25c948ef4",
+    "date": "2026-05-11T10:28:12-04:00"
+  },
+  "GraphletDatabase": {
+    "repo": "ai-materials-institute/GraphletDatabase",
+    "branch": "Cleaned",
+    "sha": "53a0e72d4ae65cbda0a311804c7c6b46d4dd4623",
+    "date": "2026-09-28T18:22:26-04:00"
+  },
+  "GP-Tc": {
+    "repo": "ai-materials-institute/GP-Tc",
+    "branch": "main",
+    "sha": "a71e4b9427f6cdd09b70925c89420c6be538b9fa",
+    "date": "2026-10-09T11:15:23-04:00"
+  },
+  "nequix": {
+    "repo": "ai-materials-institute/nequix",
+    "branch": "main",
+    "sha": "e997361234f7707e316904057fa1f77a36d2a4fa",
+    "date": "2026-02-24T18:39:53-05:00"
+  },
+  "nequix-parent": {
+    "repo": "atomicarchitects/nequix",
+    "branch": "main",
+    "sha": "df1c5888cd30d6aab057ffd2d862a4728d3353df",
+    "date": "2026-11-18T19:34:20-05:00"
+  }
+}

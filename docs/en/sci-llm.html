@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What counts as evidence for a superconducting transition? | Lattice &amp; Evidence</title>
+<meta name="description" content="A useful result ties a temperature to a specific sample, measurement and primary paper. We inspected 31,761 property records under 1,329 literature identif">
+<meta name="theme-color" content="#102c36">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css"><link rel="alternate" hreflang="zh-Hans" href="../sci-llm.html">
+<script id="evidence" type="application/json">{"cases":[{"id":"A","truth":"Yes","target_K":10,"answer":"Yes","values_K":[10],"score":2,"reason":"2 - Perfect"},{"id":"B","truth":"Yes","target_K":10,"answer":"Yes","values_K":[10.009],"score":2,"reason":"2 - Perfect"},{"id":"C","truth":"Yes","target_K":10,"answer":"Yes","values_K":[10.011],"score":1,"reason":"1 - Right Class, Wrong Value"},{"id":"D","truth":"No","target_K":2,"answer":"No","values_K":[2],"score":2,"reason":"2 - Perfect"},{"id":"E","truth":"No","target_K":2,"answer":"Unknown","values_K":[],"score":0,"reason":"0 - Unknown"},{"id":"F","truth":"No","target_K":2,"answer":"Yes","values_K":[2],"score":0,"reason":"0 - Wrong Class"},{"id":"G","truth":"Yes","target_K":10,"answer":"Yes","values_K":[10,99],"score":2,"reason":"2 - Perfect"},{"id":"H","truth":"No","target_K":2,"answer":"No","values_K":[],"score":1,"reason":"1 - Right Class, Wrong Value"}]}</script>
+<script defer src="../assets/site.js"></script>
+</head><body data-page="sci-llm"><a href="#content" class="skip">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" width="36" height="36"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 3 35 11v18l-15 8-15-8V11Z M5 11l30 18M5 29l30-18M20 3v34"/></g><g fill="currentColor"><circle cx="20" cy="3" r="3"/><circle cx="35" cy="29" r="3"/><circle cx="5" cy="29" r="3"/></g><circle cx="20" cy="20" r="5" fill="#db6842"/></svg><span>Lattice &amp; Evidence<small>MATERIALS RESEARCH</small></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="overview.html">Study</a><a href="index.html#projects" aria-current="page">Projects</a><a href="tracking.html">Updates & sources</a></nav>
+<div class="tools"><a class="language" lang="zh" href="../sci-llm.html">中文</a><a class="repo" href="https://github.com/FelixJiashengFu/aimi-materials-observatory">GitHub ↗</a></div></div></header>
+<main id="content"><div class="wrap article-grid"><aside><div class="stick"><div class="eyebrow">ON THIS PAGE</div><nav aria-label="Contents"><a class="" href="#s01"><i>01</i> One compound, three temperatures</a><a class="" href="#s02"><i>02</i> Count the right unit of analysis</a><a class="" href="#s03"><i>03</i> What the metrics reward</a><a class="" href="#s04"><i>04</i> Test 1. Run the CSV scorer</a><a class="" href="#s05"><i>05</i> Test 2. Inspect provenance fields</a><a class="" href="#s06"><i>06</i> Connecting evidence to screening</a><a class="" href="#s07"><i>07</i> A falsifiable follow-up</a></nav><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/reports/en/sci-llm.md">View Markdown ↗</a></div></aside>
+    <article><div class="article-top"><div class="tag">01　/　sci-llm</div><span>2026 / 12 / 30</span></div><h1>What counts as evidence for a superconducting transition?</h1><div class="summary"><p>A useful result ties a temperature to a specific sample, measurement and primary paper. We inspected 31,761 property records under 1,329 literature identifiers and ran eight synthetic cases through the repository's CSV scorer. A correct number with no source can earn two points. A screening workflow needs a separate attribution test.</p>
+</div>
+    <details class="mobiletoc"><summary>Contents</summary><a class="" href="#s01"><i>01</i> One compound, three temperatures</a><a class="" href="#s02"><i>02</i> Count the right unit of analysis</a><a class="" href="#s03"><i>03</i> What the metrics reward</a><a class="" href="#s04"><i>04</i> Test 1. Run the CSV scorer</a><a class="" href="#s05"><i>05</i> Test 2. Inspect provenance fields</a><a class="" href="#s06"><i>06</i> Connecting evidence to screening</a><a class="" href="#s07"><i>07</i> A falsifiable follow-up</a></details>
+    <section class="lab enhanced" aria-label="Interactive check"><div class="labtop"><span class="tag">COMPUTATIONAL CHECK</span><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/scoring.json">View data ↗</a></div><h2>What does a perfect score leave out?</h2><p>Eight executions of the scorer on synthetic replies without sources. These are not model rankings.</p><div class="controls"><label>Synthetic case<select id="case"><option value="A">A   /   Yes   [10] K</option><option value="B">B   /   Yes   [10.009] K</option><option value="C">C   /   Yes   [10.011] K</option><option value="D">D   /   No   [2] K</option><option value="E">E   /   Unknown   [] K</option><option value="F">F   /   Yes   [2] K</option><option value="G">G   /   Yes   [10, 99] K</option><option value="H">H   /   No   [] K</option></select></label></div><div id="numbers" aria-live="polite"></div></section><div class="prose"><h2 id="s01">01 One compound, three temperatures</h2>
+<p>What is the transition temperature of PtPb₃Bi? The discovery team predicted <strong>2.93 K</strong> and subsequently measured <strong>2.98 K</strong> using magnetic susceptibility and transport. Conditioning the released model on the later refinement gives <strong>2.9339 K</strong> in our calculation. A database with only <code>material, value</code> would collapse those distinctions. See <a href="https://doi.org/10.1038/s41563-026-02819-9">Fig. 4c–d</a>, <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM1_ESM.pdf">Supplement VI.D</a> and our <a href="gp-tc.html">GP‑Tc analysis</a>.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Object and time</th>
+<th>Question answered</th>
+<th>Unsupported inference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Screen</td>
+<td>Structure available at ranking time</td>
+<td>Which sample merits a test?</td>
+<td>A transition was measured</td>
+</tr>
+<tr>
+<td>Measurement</td>
+<td>A particular specimen</td>
+<td>Which properties changed together?</td>
+<td>Another polymorph behaves identically</td>
+</tr>
+<tr>
+<td>Retrospective calculation</td>
+<td>Published refinement</td>
+<td>Can this input recover the rounded value?</td>
+<td>The original screen used this CIF</td>
+</tr>
+<tr>
+<td>No transition observed</td>
+<td>Stated conditions and detection floor</td>
+<td>What was seen in the tested range?</td>
+<td>No transition at any lower temperature</td>
+</tr>
+<tr>
+<td>Search without a match</td>
+<td>Corpus and cutoff date</td>
+<td>What remains unresolved?</td>
+<td>The material was ruled out experimentally</td>
+</tr>
+</tbody>
+</table></div>
+<p>Suppose an experiment sees no transition down to 2 K. With adequate sensitivity under those conditions, a lower transition remains possible. Keep <code>Tcn = 2 K</code> as the tested lower limit. Encoding a regression target of <code>Tc = 0 K</code> would pull nearby predictions downward. A literature search without experimental evidence supplies no temperature bound at all.</p>
+<h2 id="s02">02 Count the right unit of analysis</h2>
+<p><a href="https://aimi.cornell.edu/research/">Cornell's program</a> describes a broad materials knowledge interface. This report studies two executable tasks in <a href="https://github.com/ai-materials-institute/sci-llm/tree/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4">snapshot 588d6e9</a>. The repository name does not identify a downloadable model checkpoint. The <a href="https://openreview.net/forum?id=zs4ToEn38m">workshop study by Gong et al.</a> describes closely related experiments. We distinguish their task definitions from this particular code revision.</p>
+<p><strong>Property extraction.</strong> Given a PDF, return tuples of material, property, value, unit and conditions. The <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/supercon-extraction/README.md">extraction workflow</a> versions Harbor tasks and ground truth separately. Candidate retrieval and model adjudication can both alter which property names count as synonymous. Save the shortlist, adjudication and value comparison separately to distinguish missed retrieval from mismatching.</p>
+<p><strong>Precedent search.</strong> The <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/search-template/instruction.md.template">instruction template</a> requests Yes, No or Unknown with transition temperatures or measurement floors and references. The paper uses 100 positives and 100 negatives. The <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/create_dev_set.py#L17-L38">development sampler</a> samples each class using seed 42. Accuracy on this balanced set cannot be read as the positive predictive value in an unselected screening population.</p>
+<p>The 200 extraction tasks, 200 materials in the precedent study and 1,329 identifiers in the public <code>full</code> split have different denominators. A <a href="https://doi.org/10.1073/pnas.2533676123">PNAS expert study</a> concerns scientific understanding and uses a different question set.</p>
+<h2 id="s03">03 What the metrics reward</h2>
+<p>For one paper, precision P is the fraction of predictions matched and recall R is the fraction of references recovered. The <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/supercon-extraction/score_f1_cli.py#L43-L84">per-reference merge</a> retains property and evidence scores.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>P</mi><mi>R</mi></mrow><mrow><mi>P</mi><mo>+</mo><mi>R</mi><mo>+</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>8</mn></mrow></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+F_1=\frac{2PR}{P+R+10^{-8}}.
+</annotation></semantics></math></p>
+<p>Three matches among five predictions and four targets imply P = 0.60, R = 0.75 and F1 ≈ 0.667. A mean of paper-level F1 scores gives each paper equal weight. Pooling matches first gives more influence to dense papers. Fix the aggregation before comparing systems.</p>
+<p>For positive cases the <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/score_web_search_csv_format.py#L193-L267">CSV scorer</a> compares against the highest reference Tc. For negatives it checks the lowest Tcn. A single returned value satisfying the following test is sufficient. Two zeros are handled separately.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">|</mo><mi>p</mi><mo>−</mo><mi>t</mi><mo stretchy="false" form="prefix">|</mo></mrow><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi>p</mi><mo stretchy="false" form="prefix">|</mo><mo>,</mo><mo stretchy="false" form="prefix">|</mo><mi>t</mi><mo stretchy="false" form="prefix">|</mo><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>≤</mo><mn>0.001</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+d(p,t)=\frac{|p-t|}{\max(|p|,|t|)}\le 0.001.
+</annotation></semantics></math></p>
+<p>The <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/score_web_search_csv_format.py#L306-L373">final scoring branch</a> assigns 2 for a correct class and value, 1 for class only and 0 for a wrong class, abstention or error, with separate reason labels. These CSV values are already in kelvin. A separate <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/search-template/tests/check_prediction.py#L175-L251">embedded Harbor comparator</a> divides by the reference value and supports unit conversion when a table is available. Their boundary behavior can differ.</p>
+<h2 id="s04">04 Test 1. Run the CSV scorer</h2>
+<p>All rows call the upstream <code>score_single_file</code> with <code>sources=[]</code>. A–H are synthetic identifiers. See the <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/scoring.py">test inputs</a> and <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/scoring.json">machine-readable output</a>.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Truth</th>
+<th>Response</th>
+<th style="text-align: right;">Points</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Yes, 10 K</td>
+<td>Yes, 10</td>
+<td style="text-align: right;">2</td>
+<td>Exact match</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Yes, 10 K</td>
+<td>Yes, 10.009</td>
+<td style="text-align: right;">2</td>
+<td>Within tolerance</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Yes, 10 K</td>
+<td>Yes, 10.011</td>
+<td style="text-align: right;">1</td>
+<td>Class only</td>
+</tr>
+<tr>
+<td>D</td>
+<td>No down to 2 K</td>
+<td>No, 2</td>
+<td style="text-align: right;">2</td>
+<td>Tcn recovered</td>
+</tr>
+<tr>
+<td>E</td>
+<td>No down to 2 K</td>
+<td>Unknown</td>
+<td style="text-align: right;">0</td>
+<td>Explicit abstention</td>
+</tr>
+<tr>
+<td>F</td>
+<td>No down to 2 K</td>
+<td>Yes, 2</td>
+<td style="text-align: right;">0</td>
+<td>Same number, opposite meaning</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Yes, 10 K</td>
+<td>Yes, 10 and 99</td>
+<td style="text-align: right;">2</td>
+<td>No penalty here for the extra value</td>
+</tr>
+<tr>
+<td>H</td>
+<td>No down to 2 K</td>
+<td>No, empty list</td>
+<td style="text-align: right;">1</td>
+<td>Missing value</td>
+</tr>
+</tbody>
+</table></div>
+<p>These cases test a scoring rule. They say nothing about the quality of a particular LLM. In G the extra number disappears from the two-point rate. Report surplus values, claim-level support and abstention separately. Figures 6 and 7 of the workshop paper condition on different populations. P(citation match given correct answer) and P(correct answer given citation match) reveal different failure modes.</p>
+<p>The <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/analyze_citation_quality.py#L154-L166">DOI helper</a> accepts substring matches. The invented strings <code>10.0000/synthetic-aa</code> and <code>10.0000/synthetic-aab</code> pass that test and fail exact equality. Normalize resolver prefixes, case and surrounding punctuation, then compare the full identifier. Link preprint and journal versions separately. This unit test cannot estimate the incidence of false matches in the published figures.</p>
+<h2 id="s05">05 Test 2. Inspect provenance fields</h2>
+<p>We read the <code>full</code> parquet file at the <a href="https://huggingface.co/datasets/kilian-group/supercon-extraction/tree/b5e3e12d2354540dfc88d859c2cf105afcfb53f7">resolved v0.2.1 revision</a>. The count below is per flattened property. Nulls and strings empty after trimming whitespace were excluded. The 1,329 <code>refno</code> values were distinct and contained 31,761 properties.</p>
+<div class="tablebox" tabindex="0" role="region" aria-label="Data table, scroll horizontally"><table>
+
+<thead>
+<tr>
+<th>Field</th>
+<th style="text-align: right;">Nonblank</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>material_or_system</code> and <code>property_name</code></td>
+<td style="text-align: right;">31,761 each</td>
+<td>Both identifiers populated</td>
+</tr>
+<tr>
+<td><code>value_string</code></td>
+<td style="text-align: right;">31,755</td>
+<td>Still requires type checking</td>
+</tr>
+<tr>
+<td><code>value_unit</code></td>
+<td style="text-align: right;">17,411</td>
+<td>A formula can legitimately lack units</td>
+</tr>
+<tr>
+<td><code>method</code></td>
+<td style="text-align: right;">2,291</td>
+<td>Inspect recording practice before stratifying</td>
+</tr>
+<tr>
+<td><code>location.figure_or_table</code></td>
+<td style="text-align: right;">174</td>
+<td>A starting point for targeted audits</td>
+</tr>
+<tr>
+<td><code>conditions.temperature</code> / <code>conditions.field</code></td>
+<td style="text-align: right;">101 / 20</td>
+<td>Blank implies neither room temperature nor zero field</td>
+</tr>
+<tr>
+<td><code>sample_label</code> / <code>category</code></td>
+<td style="text-align: right;">0 / 0</td>
+<td>Unavailable for grouping in this revision</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fraction 174/31,761 is not a grounding accuracy. A value in prose may have no figure number, and one paper may describe a specimen several times. Define which property types require a locator and verify their source passages before estimating a success rate.</p>
+<h2 id="s06">06 Connecting evidence to screening</h2>
+<p>Link version, specimen, phase, measurement and value in that order. Keep original formula, normalized composition, space group, occupancies, sample form, pressure, field, criterion, units, page or figure, DOI, retrieval date and review status. Retain susceptibility onset, zero resistance and heat-capacity anomalies separately before choosing a reporting convention.</p>
+<p>The <a href="https://doi.org/10.1002/zaac.19764260207">original SrNiO₂ abstract</a> gives Cmcm. The <a href="https://it.iucr.org/A/ch2o3v0001/sgtable2o3o063/">International Tables</a> assign it to orthorhombic group 63. The GP‑Tc paper pairs a tetragonal descriptor with CmCm and also discusses P4/mmm. Mark the screening input phase as unresolved. Putting the predicted 51.5 K into a measurement column would feed a model output back into evaluation.</p>
+<h2 id="s07">07 A falsifiable follow-up</h2>
+<p>The <a href="https://arxiv.org/abs/2611.15627">AutoSuperCon preprint</a> reports 20,354 entries for 6,793 superconductors from more than 47,000 preprints. Use it to locate claims. Two databases citing the same experiment still supply one experiment.</p>
+<p>Proposed blinded pilot. Select 20 positives, 20 explicit measurement floors and 20 unresolved claims. Deduplicate by DOI and specimen, hide the supplying system, and ask two readers to check identity, conditions and whether the plot supports the number. Retain disagreements and inaccessible articles. The primary endpoint requires source, specimen, criterion and value to pass jointly. Also report false negatives and abstentions. Retain the previous retrieval method if gains come solely from returning more numbers.</p>
+<p>See the <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/experiments/README.md">reproduction guide</a>. No paid inference, live agent search or full Harbor leaderboard evaluation was run here.</p>
+</div>
+    <div class="next"><a class="" href="index.html#projects">← Projects</a><a class="" href="graphlet-database.html">Next　GraphletDatabase →</a></div></article></div></main>
+<footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>Independent research. Unaffiliated with Cornell.</p></div>
+<div><a class="" href="tracking.html">Sources & versions</a><a class="" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/tree/main/experiments">Reproduce ↗</a><a href="#content">Back to top ↑</a></div>
+<small>JIASHENG FU　 /　 2026-12-30</small></div></footer></body></html>
