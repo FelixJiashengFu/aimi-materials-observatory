@@ -1,0 +1,40 @@
+{
+  "material": "PtPb3Bi",
+  "unit": "K",
+  "data_origin": "transcribed literature values",
+  "records": [
+    {
+      "sample": "Lesser et al., single crystal",
+      "url": "https://doi.org/10.1038/s41563-026-02819-9",
+      "location": "Fig. 4c–d and Supplement VI.D",
+      "criterion": "reported transition, susceptibility and transport",
+      "K": 2.98
+    },
+    {
+      "sample": "Srivastava et al., polycrystalline",
+      "url": "https://arxiv.org/abs/2604.04653v1",
+      "location": "Fig. 1b and supplement, electrical resistivity",
+      "criterion": "resistive offset",
+      "K": 3.08,
+      "parenthetical": "3.08(1)"
+    },
+    {
+      "sample": "Srivastava et al., polycrystalline",
+      "url": "https://arxiv.org/abs/2604.04653v1",
+      "location": "Fig. 1c and supplement, magnetization",
+      "criterion": "diamagnetic transition",
+      "field_mT": 1,
+      "K": 3.01,
+      "parenthetical": "3.01(1)"
+    },
+    {
+      "sample": "Srivastava et al., polycrystalline",
+      "url": "https://arxiv.org/abs/2604.04653v1",
+      "location": "Fig. 1f and text, zero-field heat capacity",
+      "criterion": "heat capacity anomaly",
+      "field_mT": 0,
+      "K": 2.96,
+      "parenthetical": "2.96(4)"
+    }
+  ]
+}

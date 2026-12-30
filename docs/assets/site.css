@@ -224,3 +224,5 @@ td code{font-size:13px;overflow-wrap:normal}
 .viewtools [aria-pressed=true]:hover{background:#cdebe2}
 .lab .calnote{margin-top:10px;padding-top:10px;border-top:1px solid #b7cec3;font-size:15px;color:var(--sea)}
 @media(max-width:460px){.viewtools button{padding-inline:8px;font-size:12px}.issue{letter-spacing:0}.viewer-label b{font-size:20px}.viewer-label span{font-size:10px}}
+
+.prose h3{margin:30px 0 14px;font:600 21px/1.5 var(--sans)}

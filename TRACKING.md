@@ -6,6 +6,12 @@
 
 The log distinguishes publication dates from review dates. A change in a branch or preprint is a lead for review. Checks run on request. No unattended schedule is active.
 
+## 2026-12-30　跟进 01 / Follow-up 01
+
+在首版之后补入 [独立多晶实验](https://arxiv.org/abs/2604.04653v1)。零电阻 3.08(1) K、磁化 3.01(1) K、比热 2.96(4) K 分别入表，未替换单晶的主比较值。新增 [条件覆盖率评估研究](https://arxiv.org/abs/2611.14521v1) 作为方法对照。下一轮应预先冻结评估分段，并独立报告样本量。两项均按预印本记录。
+
+The three polycrystal criteria span 0.12 K. We retained the original single-crystal endpoint and added a conditional-coverage reference. The [measurement ledger](evidence/criteria.json) separates samples from repeated criteria. The first 13-source comparison was extended to 15 checks.
+
 ## 2026-12-30　首轮复核 / First review
 
 | 上游事件 / Event | 证据与影响 / Evidence and consequence |
@@ -30,7 +36,7 @@ The log distinguishes publication dates from review dates. A change in a branch 
 
 ## 复核步骤 / Review procedure
 
-Run `python3 scripts/check_updates.py --json` from the repository root. It reads the public organization roster, five repository heads, two dataset records and five preprint version histories. Exit 0 means identical, 1 means review needed, 2 means at least one lookup was inconclusive. It leaves the baseline unchanged.
+Run `python3 scripts/check_updates.py --json` from the repository root. It reads the public organization roster, five repository heads, two dataset records and seven preprint version histories. Exit 0 means identical, 1 means review needed, 2 means at least one lookup was inconclusive. It leaves the baseline unchanged.
 
 Compare the changed objects to [the pins](evidence/sources.json). Verify paper status against the publisher. Use the [review template](.github/ISSUE_TEMPLATE/evidence.md) to describe what actually changed. Re-run the affected numerical checks, update both languages and add a dated observation above. Document missing inputs and contradictory facts.
 

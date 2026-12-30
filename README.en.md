@@ -30,6 +30,21 @@ Start with the nine neighbors around Pt for the crystal chemistry, or jump to [c
 
 [Lesser et al. in Nature Materials](https://doi.org/10.1038/s41563-026-02819-9) used GP‑Tc to screen local crystal environments. They chose PtPb₃Bi with a classification score of 0.756 and predicted a transition at 2.93 K. Their specimen underwent a transition around **2.98 K**. Figure 4c shows susceptibility and Figure 4d adds transport. Together they help distinguish a bulk transition from a narrow conducting path. See [Supplement VI.D](https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM1_ESM.pdf) for demagnetization and field dependence.
 
+### Follow-up 01. How much does the criterion matter?
+
+An [independent preprint by Srivastava et al.](https://arxiv.org/abs/2604.04653v1) reports three transitions on polycrystalline PtPb₃Bi. We retain the printed parentheses and separate the criteria in Figure 1 and the supplement.
+
+| Sample and criterion | Reported transition / K | Absolute gap from the published 2.93 K / K |
+|---|---:|---:|
+| Original single crystal, susceptibility and transport | 2.98 | 0.05 |
+| Other team, polycrystal, resistive offset | 3.08(1) | 0.15 |
+| Same polycrystalline study, magnetization at 1 mT | 3.01(1) | 0.08 |
+| Same polycrystalline study, zero-field heat capacity | 2.96(4) | 0.03 |
+
+The central estimates in the polycrystalline study span 0.12 K. This measures variation across criteria. It is neither a measurement uncertainty nor three independent discoveries. Define the experimental endpoint before revealing the prediction. The main comparison below retains 2.98 K. See [structured records](evidence/criteria.json).
+
+### Publication and discovery order
+
 | Date | Public evidence | Interpretation |
 |---|---|---|
 | From October 2025 | [GP‑Tc preprint history](https://arxiv.org/abs/2510.07373v3) | Structural encoding, probabilistic screening and the Pt result |

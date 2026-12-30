@@ -386,12 +386,14 @@ def tracker():
     main = f"""<section class="wrap tracker"><div class="tag">RESEARCH LOG　/　2026-12-30</div><h1>{headline}</h1>
     <p class="intro">{tx("下表左侧是报告采用的版本。点击查询会从 GitHub 读取当前默认分支和提交。只有人工核实后，变化才会写进研究报告。", "The report uses the pinned versions below. Check GitHub for current default branches and commits. Changes enter the reports after review.")}</p>
     <div class="labtop"><h2>{group}</h2><button id="refresh" class="enhanced textbutton">{tx("检查上游更新", "Check upstream")}</button></div>
-    <p id="status" role="status">{tx("首轮 13 项核查全部匹配。此页仅按需检查代码，不在后台运行。", "All 13 checks matched at review. This page checks code on request, with no background schedule.")}</p>
+    <p id="status" role="status">{tx("本期 15 项核查全部匹配。此页仅按需检查代码，不在后台运行。", "All 15 checks matched at review. This page checks code on request, with no background schedule.")}</p>
     {tablewrap(f"<table><thead><tr><th>GitHub</th><th>{tx("分支", "Branch")}</th><th>{tx("已审阅", "Reviewed")}</th><th>{tx("当前", "Current")}</th></tr></thead><tbody>{rows}</tbody></table>")}
     <p>{link(git + "/blob/main/TRACKING.md", tx("跟进日志 ↗", "Dated log ↗"))}　{link(git + "/blob/main/scripts/check_updates.py", tx("检查数据集与论文修订 ↗", "Check datasets and preprints ↗"))}　{details("updates-2026-12-30")}</p>
+    <h2>{tx("跟进 01　多晶样品的三个温度", "Follow-up 01. Three temperatures in one polycrystalline study")}</h2>
+    <p>{tx("电阻、磁化与比热给出的三个中心值相差 0.12 K。比较模型时，先固定判据。", "Resistivity, magnetization and heat capacity give central estimates spanning 0.12 K. Predefine the criterion before evaluating the model.")} {link("overview.html#s01", tx("对照原始数据 →", "See the comparison →"))}</p>
     <h2>{tx("下一轮的三个问题", "Three open questions")}</h2>
     <ol class="questions"><li>{tx("先按原型和日期冻结外部样本，10 K 分段还能维持覆盖率吗？", "Will temperature-band coverage persist on a prototype and time holdout?")}</li><li>{tx("SrNiO₂ 的相、Pt–Pb2 的重数、混合占位对排名有多大影响？", "How do phase, Pt–Pb2 multiplicity and mixed occupancies affect ranking?")}</li><li>{tx("同一设置的 DFT 力和声子能否支持势模型给出的排序？", "Do matched DFT forces and phonons support the potential models?")}</li></ol>
-    <div class="labtop" id="sources"><h2>{tx("文献与资料", "Sources")}</h2><span id="refcount" role="status">25 / 25</span></div>
+    <div class="labtop" id="sources"><h2>{tx("文献与资料", "Sources")}</h2><span id="refcount" role="status">{len(lib)} / {len(lib)}</span></div>
     <label class="enhanced search">{q}<input type="search" id="query" placeholder="PtPb₃Bi, PFT, Graphlet…"></label><ul class="refs">{refs}</ul></section>"""
     shell(
         "tracking",

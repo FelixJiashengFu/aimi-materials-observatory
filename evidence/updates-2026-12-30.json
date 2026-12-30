@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-30T07:44:35+00:00",
+  "checked_utc": "2026-12-30T07:59:39+00:00",
   "checks": [
     {
       "source": "ai-materials-institute/sci-llm",
@@ -78,6 +78,18 @@
       "status": "same",
       "baseline": "v4",
       "current": "v4"
+    },
+    {
+      "source": "arXiv 2604.04653",
+      "status": "same",
+      "baseline": "v1",
+      "current": "v1"
+    },
+    {
+      "source": "arXiv 2611.14521",
+      "status": "same",
+      "baseline": "v1",
+      "current": "v1"
     }
   ]
 }

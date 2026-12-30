@@ -92,7 +92,10 @@ def check_evidence():
         assert read("forces")[k]["net_force_eV_A"] < 1e-4
         for s in v["steps"]:
             assert math.isclose((s["Fminus"] - s["Fplus"]) / (2 * s["h_A"]), s["fd"])
-    assert len(read("sources")) == 5 and len(read("library")) == 25
+    plate = read("criteria")["records"][1:]
+    assert len(plate) == 3
+    assert math.isclose(max(r["K"] for r in plate) - min(r["K"] for r in plate), 0.12)
+    assert len(read("sources")) == 5 and len(read("library")) == 27
 
 
 def check_site():

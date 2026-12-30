@@ -43,6 +43,8 @@ Journal articles, supplements and code snapshots are listed separately. Follow i
 - **Koker et al.**  [PFT, preprint v4](https://arxiv.org/abs/2601.07742v4). arXiv · 2026.
 - **da Silva et al.**  [Linear response for machine-learned interatomic potentials: phonons at arbitrary wave vectors from the primitive cell](https://arxiv.org/abs/2610.23545). arXiv · 2026.
 - **Zhang et al.**  [Screening phonon-mediated superconductors from static orbital Hamiltonians](https://arxiv.org/abs/2608.02426). arXiv · 2026.
+- **Srivastava et al.**  [Discovery of Quasi One Dimensional Superconductivity in PtPb₃Bi](https://arxiv.org/abs/2604.04653v1). arXiv · 2026.
+- **Boruah**  [Null-Corrected Conditional Coverage in Materials Property Prediction: A Five-Dataset Replication](https://arxiv.org/abs/2611.14521v1). arXiv · 2026.
 
 审稿回复用于追溯研究顺序。实测数值引用原始文章，坐标注明表号。外部预印本按方法线索引用。
 
