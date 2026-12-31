@@ -226,3 +226,28 @@ td code{font-size:13px;overflow-wrap:normal}
 @media(max-width:460px){.viewtools button{padding-inline:8px;font-size:12px}.issue{letter-spacing:0}.viewer-label b{font-size:20px}.viewer-label span{font-size:10px}}
 
 .prose h3{margin:30px 0 14px;font:600 21px/1.5 var(--sans)}
+
+.new-studies{padding:55px 0 0}
+.experiments-list{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.experiments-list a{display:block;color:var(--ink);text-decoration:none;padding:26px 40px 30px 0}
+.experiments-list a+a{border-left:1px solid var(--line);padding-left:40px;padding-right:0}
+.experiments-list .labstamp{font:600 14px var(--mono);color:var(--sea);display:flex;justify-content:space-between}
+.labstamp span{color:var(--clay);font-size:20px}
+.experiments-list h3{font:600 clamp(23px,2.2vw,29px)/1.4 var(--serif);margin:13px 0 8px}
+.experiments-list a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.experiments-list p{color:var(--slate)}
+.hero-links{gap:22px}
+@media(max-width:1140px){.top,.top nav{gap:22px}.tools{gap:14px}.hero-links{gap:16px}}
+@media(max-width:980px){.top,.top nav{gap:17px}.top nav a{font-size:14px}.tools{gap:10px}.top .brand{font-size:19px}}
+@media(max-width:900px){.top{gap:6px}.top nav{gap:8px}}
+@media(max-width:730px){.experiments-list{grid-template-columns:1fr}.experiments-list a,.experiments-list a+a{padding:20px 0;border-left:0}.experiments-list a+a{border-top:1px solid var(--line)}.new-studies{padding-top:36px}.hero-links{gap:12px 15px}.hero-links .cta{padding:12px 15px}}
+@media(max-width:500px){.top nav{gap:4px}.top nav a{font-size:13px}.top .brand{font-size:18px}.hero-links .ghost{font-size:14px}}
+@media(max-width:375px){.top nav a{font-size:12px}.hero-links .cta{padding:11px 12px}.hero-links{gap:10px}.hero-links .ghost{font-size:13px}}
+
+@media(max-width:540px){.hero-links a:last-child{display:none}.hero-links{gap:20px}}
+@media(max-width:380px){.hero-links{gap:12px}}
+
+.equation{display:block;max-width:100%;overflow:auto;padding:2px 0}
+.equation math[display=block]{min-width:100%;width:max-content;overflow:visible;max-width:none}
+@media print{.equation{overflow:visible}.equation math[display=block]{font-size:10pt}}
+.skip:not(:focus){clip-path:inset(50%);width:1px;height:1px;overflow:hidden}

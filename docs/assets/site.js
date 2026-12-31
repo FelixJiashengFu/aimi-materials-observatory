@@ -9,7 +9,7 @@ document.body.classList.add('ready');
 const other=$('.language');
 const alternate=other.getAttribute('href');
 function updateHash(){
-  other.setAttribute('href',alternate+location.hash);
+  other.setAttribute('href',alternate+location.search+location.hash);
 }
 updateHash();
 window.addEventListener('hashchange',updateHash);
@@ -191,7 +191,7 @@ function tracker(){
  const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[\s‐‑-]+/g,'');
  search.oninput=()=>{
   const word=clean(search.value);let n=0;
-  for(const li of list){li.hidden=!clean(li.textContent).includes(word);if(!li.hidden)n++}
+  for(const li of list){li.hidden=!clean(li.textContent+' '+decodeURIComponent(li.querySelector('a').href)).includes(word);if(!li.hidden)n++}
   $('#refcount').textContent=n+' / '+list.length+(n===0?tr('，换个关键词试试',' — try another term'):'')
  };
  const btn=$('#refresh'),state=$('#status');

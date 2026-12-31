@@ -90,3 +90,9 @@ The [data notes](https://zenodo.org/records/20532978/files/README_DATASET.md?dow
 We parsed the [Zenodo manifest](https://zenodo.org/records/20532978/files/MANIFEST.tsv?download=1), checked positive sizes, checksum syntax and identifiers, and matched 149,082 graphlet files to 149,082 histograms with zero unmatched IDs, plus three shared files. The [audit](../../evidence/zenodo.json) concerns the listing. It does not validate the bytes of every archived object or their physical accuracy.
 
 With 10, 20 and 40 bins on the same reference set, the pair-length W₁ for Si at 5.65 Å was 0.12544, 0.06272 and 0.09408 Å respectively. This channel had no edge-bin counts across the eight structures. The 5.45 Å example remained at zero for all three resolutions. A broader study should examine neighbor-rank stability. For the [PtPb₃Bi geometry check](../../evidence/ptpb3bi.json), distinguish radial enumeration at 3.10 Å from the Voronoi filter. See the [reproduction guide](../../experiments/README.md).
+
+## 08 Two distinct tests of equivalence
+
+The [PdPb₂Bi₂ experiment](ordering.md) first maps sites under the parent space group and then compares histograms and site features for each assignment. The first test asks whether an operation superimposes the labels. The second asks whether finite input arrays agree entry by entry. Distinct arrangements can collapse to the same representation.
+
+The [upstream pair routine](https://github.com/ai-materials-institute/GP-Tc/blob/a71e4b9427f6cdd09b70925c89420c6be538b9fa/src/PYGraphlets.py#L278-L326) groups contacts by element pair and distance rounded to one decimal place, then bins a retained distance on a fixed grid. The kernel sees these summaries. We retain that implementation and compare individual inputs before assuming that symmetry mates have identical features.

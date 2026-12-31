@@ -9,12 +9,13 @@ base = Path(__file__).resolve().parents[1]
 def build():
     lib = json.loads((base / "evidence/library.json").read_text())
     pins = json.loads((base / "evidence/sources.json").read_text())
+    date = max((base / "evidence").glob("updates-????-??-??.json")).stem[8:]
     refs = [
         "# 文献、数据、代码 / References, data and code",
         "",
         "[中文总览](README.md) · [English](README.en.md) · [在线检索 / Search](https://felixjiashengfu.github.io/aimi-materials-observatory/tracking.html)",
         "",
-        "2026-12-30　｜　正式论文、补充表和代码快照分开列出。正文链接指向支持相应主张的原文或代码行。",
+        f"{date}　｜　正式论文、补充表和代码快照分开列出。正文链接指向支持相应主张的原文或代码行。",
         "",
         "Journal articles, supplements and code snapshots are listed separately. Follow inline links for the supporting section or implementation.",
         "",

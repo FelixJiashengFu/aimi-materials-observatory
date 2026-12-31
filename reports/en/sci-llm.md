@@ -94,3 +94,9 @@ The [AutoSuperCon preprint](https://arxiv.org/abs/2611.15627) reports 20,354 ent
 Proposed blinded pilot. Select 20 positives, 20 explicit measurement floors and 20 unresolved claims. Deduplicate by DOI and specimen, hide the supplying system, and ask two readers to check identity, conditions and whether the plot supports the number. Retain disagreements and inaccessible articles. The primary endpoint requires source, specimen, criterion and value to pass jointly. Also report false negatives and abstentions. Retain the previous retrieval method if gains come solely from returning more numbers.
 
 See the [reproduction guide](../../experiments/README.md). No paid inference, live agent search or full Harbor leaderboard evaluation was run here.
+
+## 08 A field-level check on a real table
+
+Read the Pd row of [Table 1 in the family study](https://arxiv.org/abs/2606.26258v1). The summary transition is 4.2 K. The values 24 and 19 are upper critical fields in kOe for two orientations, extrapolated to zero temperature by fitting resistive midpoints under field. Their ratio is about 1.26, reported as 1.3. The 50 kOe setting used to estimate the electronic heat-capacity coefficient also needs a separate field.
+
+The [structured record](../../evidence/family-conditions.json) separates measurements, orientations, extrapolations and figure references for all three materials. This transcription covers three rows. The 60-case double review proposed in section 07 remains open.

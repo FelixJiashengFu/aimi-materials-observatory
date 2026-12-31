@@ -4,11 +4,20 @@
 
 ![Refined Pt neighborhood, published prediction and experimental result](docs/assets/cover.svg)
 
-**30 December 2026, issue 01.** An independent study of the [public Cornell AI‑MI projects](https://github.com/ai-materials-institute). A model predicted the transition temperature of PtPb₃Bi within 0.05 K of experiment. Can it tell us which related compound will superconduct at the highest temperature?
+**Issue 02 · 31 December 2026.** A model predicted the transition temperature of PtPb₃Bi within 0.05 K of experiment. Three compounds containing Au, Pd and Rh followed. Can a model rank them? This independent study of [four public Cornell AI‑MI projects](https://github.com/ai-materials-institute) brings the original papers, code and reproducible calculations together.
 
-**Our assessment.** PtPb₃Bi proved to be a productive lead. The released checkpoint applied to its refined structure gives 2.9339 K, close to the published 2.93 K. Yet the constant mean learned by that regressor was already 2.9651 K. Across the subsequently reported Au, Pd and Rh members the experimental range is **1.50 K**, the reconstructed range is **0.106 K**, and the orders differ. This small study separates the value of identifying a productive motif from discrimination within a family.
+**This issue.** The four-channel reconstruction gives 2.9339 K for Pt but misorders the three follow-ups. The model with all 21 pair channels ranks the means correctly, yet they span only **0.0174 K** against **1.50 K** in experiment. Accounting for posterior covariance and observation noise gives the measured order just **19.13%** probability. Enumerating the 16 mixed sites in PdPb₂Bi₂ then tests which orderings the models can distinguish.
 
-> Curated independently by Jiasheng Fu. No affiliation with Cornell, AI‑MI or the original authors is implied. The site distinguishes author measurements, author predictions, our calculations and proposals. Sources were checked through 2026-12-30. We did not synthesize crystals, perform low-temperature measurements or retrain a foundation model.
+> Curated independently by Jiasheng Fu. No affiliation with Cornell, AI‑MI or the original authors is implied. The site distinguishes author measurements, author predictions, our calculations and proposals. Sources were checked through 2026-12-31. We did not synthesize crystals, perform low-temperature measurements or retrain a foundation model.
+
+## New experiments
+
+| Try it | Research notes | Interactive pages |
+|---|---|---|
+| Swap Pb and Bi among 12,870 assignments and compare three potentials on 1,674 symmetry-distinct representatives | [中文](reports/zh/ordering.md) · [English](reports/en/ordering.md) | [Site ordering](https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html) · [中文](https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html) |
+| Inspect six rankings, seven methods and interval widths across 865 held-out rows | [中文](reports/zh/benchmark.md) · [English](reports/en/benchmark.md) | [Model comparison](https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html) · [中文](https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html) |
+
+[Offline reading and export](site/README.md) · [Four-page brief source](site/brief.typ) · [Data dictionary](evidence/README.md) · [Version snapshot](evidence/updates-2026-12-31.json)
 
 ## Reports and interactive experiments
 
@@ -19,7 +28,7 @@
 | [GP-Tc](https://github.com/ai-materials-institute/GP-Tc/tree/a71e4b9427f6cdd09b70925c89420c6be538b9fa) | How informative is the prediction? | [中文](reports/zh/gp-tc.md) · [English](reports/en/gp-tc.md) | [Interval explorer](https://felixjiashengfu.github.io/aimi-materials-observatory/en/gp-tc.html) · [中文](https://felixjiashengfu.github.io/aimi-materials-observatory/gp-tc.html) |
 | [nequix fork](https://github.com/ai-materials-institute/nequix/tree/e997361234f7707e316904057fa1f77a36d2a4fa) | Are energy, force and curvature internally consistent? | [中文](reports/zh/nequix.md) · [English](reports/en/nequix.md) | [Displace an atom](https://felixjiashengfu.github.io/aimi-materials-observatory/en/nequix.html) · [中文](https://felixjiashengfu.github.io/aimi-materials-observatory/nequix.html) |
 
-Start with the nine neighbors around Pt for the crystal chemistry, or jump to [coverage](#intervals) and the [independent posterior](experiments/posterior.py) to audit the numerical claims. The [tracker](https://felixjiashengfu.github.io/aimi-materials-observatory/en/tracking.html) compares five upstream heads.
+Start with the nine neighbors around Pt for the crystal chemistry, or jump to [coverage](#intervals) and the [independent posterior](experiments/regression.py) to audit the numerical claims. The [tracker](https://felixjiashengfu.github.io/aimi-materials-observatory/en/tracking.html) compares five upstream heads.
 
 ## Contents
 
@@ -147,9 +156,23 @@ Green dots are [Pt measurements](https://doi.org/10.1038/s41563-026-02819-9) and
 
 **Compare the constant.** For Pt, m=2.96514 K and the posterior correction is −0.03125 K. The latent variance is still 99.76% of its prior value. The original experimental lead is valuable, but a single close result cannot establish precise temperature prediction.
 
-**Compare rankings.** The three follow-ups rank Au > Pd > Rh by experiment and Rh > Au > Pd in the model. The MAE is 1.255 K for the regressor and 1.202 K for its constant mean. Three known positives cannot estimate the discovery rate or invalidate the motif as a chemical lead.
+**Compare rankings.** The three follow-ups rank Au > Pd > Rh by experiment and Rh > Au > Pd in GP4. The MAE is 1.255 K for the regressor and 1.202 K for its constant mean. Three known positives cannot estimate the discovery rate or invalidate the motif as a chemical lead.
 
-**Change the occupancy representation.** Holding PdPb₂Bi₂ positions fixed, we assigned 16 mixed sites to eight Pb and eight Bi atoms. Twelve random ordered configurations gave 2.883–3.361 K. Seven exceeded 0.75 in classification. Chemistry and symmetry both changed. There was no relaxation or Boltzmann weighting. This is a sensitivity range. The Ni derivative formed a different Pnma structure, which cannot serve as a negative superconductivity label on that basis.
+**The first occupancy pilot.** Holding PdPb₂Bi₂ positions fixed, we assigned 16 mixed sites to eight Pb and eight Bi atoms. Twelve random ordered configurations gave 2.883–3.361 K. Seven exceeded 0.75 in classification. Chemistry and symmetry both changed. There was no relaxation or Boltzmann weighting. This is a sensitivity range. The Ni derivative formed a different Pnma structure, which cannot serve as a negative superconductivity label on that basis.
+
+### Follow-up 02. Can the model resolve two temperatures?
+
+![GP21 versus measurement and probabilities for the six possible orders](docs/assets/ranking.svg)
+
+The [second regressor on the same split](reports/en/benchmark.md) puts Au, Pd and Rh at 3.209475, 3.209200 and 3.192100 K. The mean Au−Pd gap is only 0.000276 K, with about 50.001% probability of a positive gap. The trivariate distribution assigns the observed order 19.13% and its exact reverse 19.06%. The extra digits let readers audit the ordering. [Covariance and all six rankings](evidence/benchmark.json)
+
+### Swap Pb and Bi at fixed composition
+
+![Layer maps and model outputs for two symmetry-distinct arrangements](docs/assets/ordering.svg)
+
+The [ordering study](reports/en/ordering.md) covers every assignment of eight Pb and eight Bi atoms within the fixed 20-site cell. Each assignment receives its own pair histograms and symmetry features. Each of three potentials evaluates 1,674 distinct representatives and relaxes the original 12 draws plus two arrangements retaining parent symmetry at fixed lattice vectors. The 1,674 representatives reduce to just **222** distinct combinations of GP inputs. Arrangements 5369 and 4D99 match on both regressors and the classifier, yet differ in MP‑1 energy by 11.547 meV/atom. We selected this extreme contrast. It cannot estimate how common the effect is.
+
+**A coordinate check.** The fractional positions 0.99999998 and 0.00000002 are just 0.00000004 apart across a periodic boundary. Direct subtraction in the original site comparison makes them appear far apart. Across 14 MP‑1 relaxations the median absolute change in GP21 mean falls from 1.52397 to 0.00126 K when only query-side site matching uses nearest periodic images. Applying the upstream extractor after a common translation of all atoms reproduces the nearest-image vectors on all 42 relaxed cells. [Switch the matching rule](https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html#boundary)
 
 <a id="intervals"></a>
 ## 07 Uncertainty where ranking matters most
@@ -175,6 +198,10 @@ In [100 exploratory calibration splits](experiments/calibration.py), we divided 
 | Predicted-temperature bands | 95.30% | 26.37 | 95.71% |
 
 The band method merits a blinded evaluation. Its cost is concrete, with the mean width increasing from roughly 9 K to 26 K. We proposed it after inspecting this population. The splits reuse historical data and cannot guarantee coverage after a distribution change.
+
+### Read coverage alongside width
+
+On the same 865 rows GP21 has an MAE of 3.581 K versus 3.939 K for GP4. Their nominal 95% intervals cover 708 and 621 measurements with mean full widths of 15.44 and 9.38 K. Among rows where GP4 predicts at most 10 K, GP21 captures 27 more observations but has a worse interval score after the width penalty. [Explore the seven paired subsets](https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html#test-title)
 
 <a id="literature"></a>
 ## 08 One number can support opposite claims
@@ -210,7 +237,7 @@ All three maxima occur on Pb. We have no matched DFT reference. A lower residual
 | Can we rank related compounds? | Constant, neighbors, composition, four-channel and full GP | Hold out by prototype and publication date, compare order and errors |
 | Can intervals guide experiments? | Gaussian, pooled, scaled and band calibration | Require conditional coverage and useful width before prioritizing by mean |
 | Are citations faithful? | Blind dual review of 60 positives, floors and unresolved cases in total | Require specimen, condition, value and source jointly |
-| Why does mixing matter? | Average occupancies, ordered cells, relaxed cells, fixed symmetry factor | Separate geometry from symmetry and retain alternatives when rankings change |
+| Why does mixing matter? | Larger cells, composition variation, local probes and DFT forces | Separate geometry from symmetry and retain alternatives when rankings change |
 | Can phonons screen independently? | Matched DFT forces, step sizes and supercells | Defer exclusion if a soft mode depends strongly on settings |
 
 [AutoSuperCon](https://arxiv.org/abs/2611.15627) could extend the evidence pool, [primitive-cell response](https://arxiv.org/abs/2610.23545) can probe supercell error, and [orbital screening](https://arxiv.org/abs/2608.02426) provides a comparator for conventional coupling. These external preprints have not been integrated into our calculations. The agenda is independent of the institute.

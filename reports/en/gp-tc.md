@@ -145,3 +145,9 @@ The score is the full width plus 40 times the distance outside the nearer endpoi
 Hold out later papers and distinct prototypes. Complete binning, scaling, feature selection and calibration before opening the outer test set. Compare a constant, nearest neighbors, a composition baseline and four-channel and full GPs. Report all candidates, unmeasured entries, hits per fixed budget, within-family ranking, conditional coverage and width. If intervals are too wide to rank samples, prioritize better structural evidence.
 
 For SrNiO₂, 51.5 ± 4.16 K and 0.67 are predictions. The [older structure abstract](https://doi.org/10.1002/zaac.19764260207) and [IUCr](https://it.iucr.org/A/ch2o3v0001/sgtable2o3o063/) point to orthorhombic Cmcm. The paper also discusses tetragonal P4/mmm. Verify the input structure before treating the number as phase-specific. The available evidence does not establish a measured transition at this temperature. See the [reproduction guide](../../experiments/README.md).
+
+## 11 Second review of ranking probabilities
+
+The [paired checkpoint test](benchmark.md) reuses all 865 rows. GP21 reduces MAE by 0.358 K and covers 708 observations instead of 621, with 6.06 K more mean interval width. On the fixed subset where GP4 predicts at most 10 K, coverage increases while the interval score worsens from 20.98 to 23.95 K.
+
+GP21 ranks the means of Au, Pd and Rh correctly. Yet its Au−Pd mean is only 0.000276 K and its probability of a positive difference is about 50.001%. The joint covariance gives probabilities for all six orders. Switch between latent and observation distributions in the [comparison](https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html). The [ordering study](ordering.md) extends the 12 draws in section 07 to every assignment in the fixed cell.

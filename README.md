@@ -4,11 +4,20 @@
 
 ![晶格与证据研究图。PtPb₃Bi 的局域几何、论文预测与实测值](docs/assets/cover.svg)
 
-**2026 年 12 月 30 日，第一期。** 本库独立追踪 [Cornell AI‑MI 的公开项目](https://github.com/ai-materials-institute)。研究从一个具体问题开始。一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K，它还能告诉我们，下一个同结构的材料会在更高还是更低的温度进入超导态吗？
+**第二期 · 2026 年 12 月 31 日。** 一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K。沿着这条线索，研究者又找到了 Au、Pd 和 Rh 三个同族成员。模型能分清它们的先后吗？这个独立研究库跟踪 [Cornell AI‑MI 的四个公开项目](https://github.com/ai-materials-institute)，把原始论文、代码和可复算的数值放到一起。
 
-**本期判断。** PtPb₃Bi 提供了一个成功的实验线索。我们用公开的结构与固定权重重算出 2.9339 K，接近作者公布的 2.93 K。但同一回归器的常数均值已有 2.9651 K。把模型用于随后报道的 Au、Pd、Rh 三个相关成员，实测转变跨度为 **1.50 K**，预测跨度只有 **0.106 K**，顺序也不同。这个小样本支持把“找到一个有用的结构类型”和“分辨同族内部的温度差”分开验证。
+**本期发现。** 四通道模型回算 Pt 为 2.9339 K，却排错了三个后续成员的顺序。换用全部 21 个二阶通道，三个均值的顺序与实验相符，温度跨度却只有 **0.0174 K**，实验跨度为 **1.50 K**。考虑预测间的相关性和观测噪声，模型给这个顺序的概率仅为 **19.13%**。再把 PdPb₂Bi₂ 的 16 个混占位点逐一展开，可以直接检验模型究竟分得清哪些排布。
 
-> 本文由 Jiasheng Fu 的独立研究库维护，与 Cornell、AI‑MI 和原项目作者无隶属关系。文中区分论文测量、作者预测、本站计算和研究建议。文献和代码核查截至 2026-12-30。本站没有合成样品，未进行低温测量，也没有重新训练基础模型。
+> 本文由 Jiasheng Fu 的独立研究库维护，与 Cornell、AI‑MI 和原项目作者无隶属关系。文中区分论文测量、作者预测、本站计算和研究建议。文献和代码核查截至 2026-12-31。本站没有合成样品，未进行低温测量，也没有重新训练基础模型。
+
+## 本期新增实验
+
+| 你可以动手做什么 | 双语研究记录 | 交互页 |
+|---|---|---|
+| 交换 Pb 和 Bi，查看 12,870 种排布、1,674 个对称不等价代表和三套势模型的能量 | [中文](reports/zh/ordering.md) · [English](reports/en/ordering.md) | [原子排布](https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html) · [EN](https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html) |
+| 比较六种排序、七种预测方法、865 条留出记录及区间宽度 | [中文](reports/zh/benchmark.md) · [English](reports/en/benchmark.md) | [模型对照](https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html) · [EN](https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html) |
+
+[离线阅读与导出](site/README.md) · [四页简报源文件](site/brief.typ) · [数据字典](evidence/README.md) · [本期版本快照](evidence/updates-2026-12-31.json)
 
 ## 阅读入口
 
@@ -19,7 +28,7 @@
 | [GP-Tc](https://github.com/ai-materials-institute/GP-Tc/tree/a71e4b9427f6cdd09b70925c89420c6be538b9fa) | 预测给了多少新信息？ | [中文](reports/zh/gp-tc.md) · [English](reports/en/gp-tc.md) | [检验预测区间](https://felixjiashengfu.github.io/aimi-materials-observatory/gp-tc.html) · [EN](https://felixjiashengfu.github.io/aimi-materials-observatory/en/gp-tc.html) |
 | [nequix 分叉](https://github.com/ai-materials-institute/nequix/tree/e997361234f7707e316904057fa1f77a36d2a4fa) | 能量、力与曲率在哪些条件下相容？ | [中文](reports/zh/nequix.md) · [English](reports/en/nequix.md) | [查看位移与力](https://felixjiashengfu.github.io/aimi-materials-observatory/nequix.html) · [EN](https://felixjiashengfu.github.io/aimi-materials-observatory/en/nequix.html) |
 
-如果想从化学直觉入手，先看下面的家族实验和 Pt 周围的九个近邻。想复核模型，直接到 [区间覆盖率](#intervals) 和 [独立实现](experiments/posterior.py)。想判断项目最近是否改变，进入 [跟踪页](https://felixjiashengfu.github.io/aimi-materials-observatory/tracking.html) 对照五个上游提交。
+如果想从化学直觉入手，先看下面的家族实验和 Pt 周围的九个近邻。想复核模型，直接到 [区间覆盖率](#intervals) 和 [独立实现](experiments/regression.py)。想判断项目最近是否改变，进入 [跟踪页](https://felixjiashengfu.github.io/aimi-materials-observatory/tracking.html) 对照五个上游提交。
 
 ## 目录
 
@@ -147,9 +156,23 @@ $$
 
 **第一项检查，比较常数。** 对 Pt，m=2.96514 K，结构与训练标签贡献的修正为 −0.03125 K。得到的潜方差仍为先验的 99.76%。该样品的分类与实验线索值得关注，但四通道回归的温度精度不能只用这一次吻合来说明。
 
-**第二项检查，比较同族排序。** 三个后续成员的实测顺序为 Au > Pd > Rh，模型顺序为 Rh > Au > Pd。固定回归器 MAE 为 1.255 K，使用自身的常数均值则为 1.202 K。三例都已经知道有超导性，这个检验不能估计发现率，更不能否定结构类型作为实验线索的价值。
+**第二项检查，比较同族排序。** 三个后续成员的实测顺序为 Au > Pd > Rh，模型顺序为 Rh > Au > Pd。四通道回归器 MAE 为 1.255 K，使用自身的常数均值则为 1.202 K。三例都已经知道有超导性，这个检验不能估计发现率，更不能否定结构类型作为实验线索的价值。
 
-**第三项检查，改变混占表示。** 对 PdPb₂Bi₂，保持坐标不动，把 16 个 Pb/Bi 位点分为 8 个 Pb 与 8 个 Bi。12 种随机有序排布得到 2.883–3.361 K，7 种超过分类阈值 0.75。局域化学与对称性同时改变，未进行构型弛豫或玻尔兹曼加权。这个区间只表示输入表示的敏感性。Ni 取代物形成不同的 Pnma 结构，不能把“换相”算成“没有超导”。
+**第一期的混占抽样。** 对 PdPb₂Bi₂，保持坐标不动，把 16 个 Pb/Bi 位点分为 8 个 Pb 与 8 个 Bi。12 种随机有序排布得到 2.883–3.361 K，7 种超过分类阈值 0.75。局域化学与对称性同时改变，未进行构型弛豫或玻尔兹曼加权。这个区间只表示输入表示的敏感性。Ni 取代物形成不同的 Pnma 结构，不能把“换相”算成“没有超导”。
+
+### 跟进 02　预测均值排对了，能分辨出两个温度吗？
+
+![GP21 对照实测值和六种排序的联合概率](docs/assets/ranking.svg)
+
+[同一划分下的第二套回归器](reports/zh/benchmark.md) 把 Au、Pd、Rh 分别预测为 3.209475、3.209200 和 3.192100 K。Au−Pd 的均值只有 0.000276 K，模型给这个差值大于零的概率约 50.001%。三元联合分布中，实测顺序占 19.13%，完全相反的顺序占 19.06%。多列几位小数只为让排序可复核。[协方差和六种排列](evidence/benchmark.json)
+
+### 交换铅铋位点，固定化学式
+
+![两个对称不等价排布的分层晶胞与固定模型结果](docs/assets/ordering.svg)
+
+[排布实验](reports/zh/ordering.md) 检查了固定 20 原子晶胞中的全部 8 Pb、8 Bi 分配。每一种都独立生成二阶直方图和对称性向量。三套势模型各算 1,674 个不等价代表，并对原来的 12 种抽样和两种保留母相对称性的排布做固定晶胞弛豫。1,674 个代表在三套 GP 输入中只留下 **222** 种不同的输入组合。图中 5369 和 4D99 的 GP 输入分别相同，MP‑1 单点能却相差 11.547 meV/原子。此例按最大能量差挑选，不能用来估计这种现象有多常见。
+
+**还有一个坐标问题。** 在一个周期晶胞中，分数坐标 0.99999998 与 0.00000002 只隔着 0.00000004。原位点比较直接相减，会把边界两侧判得很远。对 MP‑1 弛豫的 14 个起点，GP21 弛豫前后预测变化绝对值的中位数为 1.52397 K。只把查询端的位点匹配改为最近周期像，中位数降到 0.00126 K。将 42 个末态整体平移后用上游代码重新提取，位点向量也全部与周期像对照吻合。[切换两种判定](https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html#boundary)
 
 <a id="intervals"></a>
 ## 07 预测区间｜最想优先测试的样本，误差却更难控制
@@ -175,6 +198,10 @@ $$
 | 按预测温度分段 | 95.30% | 26.37 | 95.71% |
 
 分段方案值得下一轮盲测。代价也很具体，平均全宽从约 9 K 增到约 26 K。此方法是在查看当前样本后提出，100 次拆分共用同一批历史记录，没有新的外部测试，也不能保证分布改变时仍有相同覆盖率。
+
+### 把覆盖率和宽度一起复核
+
+第二期在同一批 865 条记录上比较两套权重，GP21 的 MAE 为 3.581 K，GP4 为 3.939 K。名义 95% 的区间分别覆盖 708 和 621 条，平均全宽为 15.44 和 9.38 K。在 GP4 预测不超过 10 K 的固定子集上，GP21 多覆盖 27 条，计入宽度后的区间评分却更差。[查看七种分组的成对对照](https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html#test-title)
 
 <a id="literature"></a>
 ## 08 文献审计｜同一个数字可以支持相反的结论
@@ -207,10 +234,10 @@ $$
 
 | 研究问题 | 保留的对照 | 决策规则 |
 |---|---|---|
-| 同族排序能否超过均值？ | 常数、最近邻、仅组成、四通道、全通道 | 先按原型和发表时间留出，再比较同族排序与绝对误差 |
+| 同族排序能否超过均值？ | 常数、近邻、组成、GP4、GP21 和独立新模型 | 先按原型和发表时间留出，再比较同族排序与绝对误差 |
 | 校准能否用于实验排期？ | 原高斯、统一半宽、标准差缩放和分段残差 | 同时看两段覆盖、宽度与区间评分；若不能缩小候选范围，暂不按均值排队 |
 | 文献系统是否真正核对条件？ | 隐藏供数系统，对 60 条正例、下限与未知混合记录双人核对 | 只有样品、条件、数值和来源都通过才记为支持 |
-| 混占改变结果的原因是什么？ | 平均占位、显式排布、弛豫结构、固定对称项 | 分离几何与对称性贡献，在构型不稳时保留多种可能 |
+| 混占改变结果的原因是什么？ | 更大超胞、成分偏差、局部结构测量和 DFT 力 | 分离几何与对称性贡献，在构型不稳时保留多种可能 |
 | 声子能否作为独立筛选？ | 相同理论设置的 DFT 力、不同超胞与位移 | 软模若对计算设置敏感，先标不确定，保留候选 |
 
 [AutoSuperCon](https://arxiv.org/abs/2611.15627) 可以扩展文献候选池，[原胞线性响应](https://arxiv.org/abs/2610.23545) 可以检验有限超胞误差，[轨道哈密顿量预筛](https://arxiv.org/abs/2608.02426) 提供了常规电声耦合方向的独立对照。这三项为外部预印本，尚未接入本库计算。上述计划属于本库建议。

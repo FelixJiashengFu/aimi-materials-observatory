@@ -1,0 +1,284 @@
+{
+  "geometry_sha256": "3d2b56d10712b4a16ba25303035bb1810511c8382dcaa07007712ba9c4e2fe29",
+  "assignments": 12870,
+  "orbits": 1674,
+  "different_profile_from_representative": 0,
+  "space_groups": {
+    "10": 48,
+    "136": 2,
+    "31": 128,
+    "38": 272,
+    "58": 4,
+    "6": 12400,
+    "65": 12,
+    "84": 4
+  },
+  "sg_changed_at_other_tolerances": 0,
+  "cutoff_inclusive": 0.75,
+  "model": {
+    "gp4": {
+      "mixed": 2.8476315469950118,
+      "both": {
+        "min": 2.834881954095418,
+        "median": 3.1583485591428753,
+        "max": 3.409814961680331,
+        "mean": 3.1496847710280385,
+        "distinct_inputs": 222,
+        "min_mask": 6995,
+        "max_mask": 4604
+      },
+      "hist_only": {
+        "min": 2.8990870737991017,
+        "median": 2.9563825542008026,
+        "max": 3.0221046510797898,
+        "mean": 2.9560966891943092,
+        "distinct_inputs": 192,
+        "min_mask": 28456,
+        "max_mask": 21413
+      },
+      "sym_only": {
+        "min": 2.5009016810002627,
+        "median": 2.5009016810002627,
+        "max": 3.3784706795628288,
+        "mean": 2.5198257669157984,
+        "distinct_inputs": 3,
+        "min_mask": 383,
+        "max_mask": 1647
+      },
+      "mean_abs_interaction": 0.5403161166457672
+    },
+    "gp21": {
+      "mixed": 3.2091998437836264,
+      "both": {
+        "min": 2.4512437466277244,
+        "median": 2.522915827880684,
+        "max": 3.391014910997807,
+        "mean": 2.540745209800817,
+        "distinct_inputs": 222,
+        "min_mask": 12076,
+        "max_mask": 1726
+      },
+      "hist_only": {
+        "min": 3.1161285255487456,
+        "median": 3.140470503885349,
+        "max": 3.1570679665172787,
+        "mean": 3.139761043775387,
+        "distinct_inputs": 192,
+        "min_mask": 28456,
+        "max_mask": 4604
+      },
+      "sym_only": {
+        "min": 2.079349022433423,
+        "median": 2.079349022433423,
+        "max": 3.5002948972236494,
+        "mean": 2.1106089439129754,
+        "distinct_inputs": 3,
+        "min_mask": 383,
+        "max_mask": 1647
+      },
+      "mean_abs_interaction": 0.5020517199682665
+    },
+    "classifier": {
+      "mixed": 0.7548362896036457,
+      "both": {
+        "min": 0.7388883030488118,
+        "median": 0.749347793339655,
+        "max": 0.7730446875135331,
+        "mean": 0.749768909349266,
+        "distinct_inputs": 222,
+        "min_mask": 2931,
+        "max_mask": 65280,
+        "passes": 5898,
+        "passes_one_per_orbit": 791
+      },
+      "hist_only": {
+        "min": 0.7475788133839906,
+        "median": 0.7625513756153155,
+        "max": 0.7730446875135331,
+        "mean": 0.7624592598929709,
+        "distinct_inputs": 192,
+        "min_mask": 2931,
+        "max_mask": 65280,
+        "passes": 12786,
+        "passes_one_per_orbit": 1662
+      },
+      "sym_only": {
+        "min": 0.7449885542757523,
+        "median": 0.7449885542757523,
+        "max": 0.7557610807655757,
+        "mean": 0.745226937764472,
+        "distinct_inputs": 3,
+        "min_mask": 383,
+        "max_mask": 1647,
+        "passes": 286,
+        "passes_one_per_orbit": 76
+      },
+      "crossings_when_restoring_symmetry": 6896,
+      "mean_abs_interaction": 0.0031603509919258745
+    }
+  },
+  "relaxation": {
+    "nequix-mp-1": {
+      "n": 14,
+      "converged": 14,
+      "delta_meV_atom": {
+        "min": -8.035278320312145,
+        "median": -4.938697814941495,
+        "max": -1.5670776367189276,
+        "mean": -4.993574959891246
+      },
+      "max_end_force_eV_A": 0.014971133321523666,
+      "max_displacement_A": 0.1500985874213661,
+      "abs_shift_K": {
+        "gp4": {
+          "min": 0.004545913727224793,
+          "median": 0.0357669756799015,
+          "max": 0.09405468061414668,
+          "mean": 0.041039585101320074
+        },
+        "gp21": {
+          "min": 0.07994737212812808,
+          "median": 1.5239680440477832,
+          "max": 1.7486174774326164,
+          "mean": 1.262326492092653
+        }
+      },
+      "cut_crossings": 1,
+      "sg_changed": 0,
+      "sg_sensitive": 0,
+      "periodic_control": {
+        "abs_shift_K": {
+          "gp4": {
+            "min": 0.00017552943094578666,
+            "median": 0.008547167121809363,
+            "max": 0.014478991444394573,
+            "mean": 0.0072113307521496205
+          },
+          "gp21": {
+            "min": 7.132639474027869e-05,
+            "median": 0.0012557149205769669,
+            "max": 0.002751393990490403,
+            "mean": 0.0013990154028369023
+          }
+        },
+        "cut_crossings": 1,
+        "upstream_symmetry_changed": 14,
+        "wrapped_symmetry_changed": 0
+      }
+    },
+    "nequix-mp-1-pft": {
+      "n": 14,
+      "converged": 14,
+      "delta_meV_atom": {
+        "min": -5.791091918945668,
+        "median": -4.818153381347834,
+        "max": -1.4667510986328125,
+        "mean": -4.572623116629553
+      },
+      "max_end_force_eV_A": 0.014879577793180943,
+      "max_displacement_A": 0.13995820587591412,
+      "abs_shift_K": {
+        "gp4": {
+          "min": 0.0033900254907561767,
+          "median": 0.032815524144609975,
+          "max": 0.15725419393390538,
+          "mean": 0.040836574676526745
+        },
+        "gp21": {
+          "min": 0.05478806473205955,
+          "median": 1.5689673159442326,
+          "max": 1.7494933485014963,
+          "mean": 1.276753158442187
+        }
+      },
+      "cut_crossings": 0,
+      "sg_changed": 0,
+      "sg_sensitive": 0,
+      "periodic_control": {
+        "abs_shift_K": {
+          "gp4": {
+            "min": 0.00033123572503823695,
+            "median": 0.012208262281614424,
+            "max": 0.01529792031725652,
+            "mean": 0.00939347157709336
+          },
+          "gp21": {
+            "min": 7.132639474027869e-05,
+            "median": 0.0019985096331887053,
+            "max": 0.0035001246618757698,
+            "mean": 0.0019747196377128645
+          }
+        },
+        "cut_crossings": 0,
+        "upstream_symmetry_changed": 14,
+        "wrapped_symmetry_changed": 0
+      }
+    },
+    "nequix-mp-1-pft-no-cotrain": {
+      "n": 14,
+      "converged": 14,
+      "delta_meV_atom": {
+        "min": -5.36613464355451,
+        "median": -2.967834472655806,
+        "max": -0.2540588378900921,
+        "mean": -2.924592154366388
+      },
+      "max_end_force_eV_A": 0.01483036857098341,
+      "max_displacement_A": 0.10943822482176027,
+      "abs_shift_K": {
+        "gp4": {
+          "min": 0.00022014321791052893,
+          "median": 0.028342443752876756,
+          "max": 0.17110378295694106,
+          "mean": 0.04314594314133001
+        },
+        "gp21": {
+          "min": 0.09253184808770865,
+          "median": 1.648565188175358,
+          "max": 1.7486458570332877,
+          "mean": 1.341843086326297
+        }
+      },
+      "cut_crossings": 0,
+      "sg_changed": 0,
+      "sg_sensitive": 0,
+      "periodic_control": {
+        "abs_shift_K": {
+          "gp4": {
+            "min": 0.0,
+            "median": 0.0059654020333888,
+            "max": 0.012476628257610756,
+            "mean": 0.0055802811286789844
+          },
+          "gp21": {
+            "min": 0.0,
+            "median": 0.0011853302501967367,
+            "max": 0.001703325086969798,
+            "mean": 0.0010196585691463042
+          }
+        },
+        "cut_crossings": 0,
+        "upstream_symmetry_changed": 14,
+        "wrapped_symmetry_changed": 0
+      }
+    }
+  },
+  "joint_input_classes_among_reps": 222,
+  "largest_joint_class": 59,
+  "largest_mp1_contrast_same_gp_inputs": {
+    "masks": [
+      21353,
+      19865
+    ],
+    "delta_meV_atom": [
+      11.546707,
+      10.837173,
+      9.719468
+    ],
+    "predictions": {
+      "gp4": 3.097952727032758,
+      "gp21": 3.3828787593751493,
+      "classifier": 0.7610147997520353
+    }
+  }
+}

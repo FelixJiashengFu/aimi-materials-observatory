@@ -156,7 +156,7 @@
 <circle cx="1164" cy="327" r="1" fill="#365762"/>
 <circle cx="1164" cy="365" r="1" fill="#365762"/>
 <circle cx="1164" cy="403" r="1" fill="#365762"/>
-<text x="55" y="54" fill="#9ddcca" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">CORNELL AI-MI     /     INDEPENDENT RESEARCH     /     01</text>
+<text x="55" y="54" fill="#9ddcca" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">CORNELL AI-MI     /     INDEPENDENT RESEARCH     /     02</text>
 <text x="51" y="151" fill="#fefff5" font-family="Georgia, serif" font-size="66" font-weight="400" text-anchor="start">Lattice &amp; Evidence</text>
 <text x="55" y="206" fill="#c8dedc" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" text-anchor="start">From one transition to a family of superconductors</text>
 <line x1="55" y1="251" x2="638" y2="251" stroke="#45616c" stroke-width="1.4" />

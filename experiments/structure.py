@@ -92,7 +92,7 @@ def read_bins(p):
     return names, np.frombuffer(b"".join(blocks), "<f8").reshape(-1, 20)
 
 
-def describe(gp):
+def describe(gp, all_pairs=False):
     sys.path.insert(0, str(gp / "src"))
     from PYGraphlets import Create_Graphlets, Graphlet_AnalyzerFixedBins2D
     from SplitGraphletSymmetryProcessor import SymmetryFeatureExtractor
@@ -146,7 +146,11 @@ def describe(gp):
                     [G], bin_centers_2d=bins, feature_names=names, max_order=3
                 )
                 hist = analyzer.get_histogram_features()[1][0]
-                a[key] = hist[[13, 18, 26, 30]] if key == "regression" else hist[10:31]
+                a[key] = (
+                    hist[[13, 18, 26, 30]]
+                    if key == "regression" and not all_pairs
+                    else hist[10:31]
+                )
             rows.append(a)
     return rows
 

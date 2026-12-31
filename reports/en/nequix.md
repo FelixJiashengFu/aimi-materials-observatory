@@ -96,3 +96,9 @@ Conventional electron–phonon superconductivity also requires electronic states
 Start with DFT forces and displacements at one consistent level of theory. Compare the fixed PtPb₃Bi refinement with relaxed geometry to separate structural and potential errors. For mixed Au, Pd and Rh derivatives, construct explicit ordered configurations and record composition mismatches. If the checkpoints disagree on the softest mode or the element carrying the largest force, defer using them to discard candidates.
 
 See the [environment and commands](../../experiments/README.md). We verified CPU forces, curvature and translation response. This study did not retrain PFT, compute a full phonon dispersion or electron–phonon coupling, or conduct a low-temperature experiment.
+
+## 08 Three energy rankings at fixed composition
+
+The [second study](../../experiments/pd_energy.py) evaluates 1,674 symmetry-distinct representatives of one Pd₄Pb₈Bi₈ cell. Each energy is relative to the minimum under the same checkpoint. The spans are 22.169, 18.767 and 25.278 meV/atom. Spearman correlation between MP‑1 and PFT is 0.799. Their minima occur at 11AF and 1E96, respectively. IDs follow the [cell record](../../evidence/pd-cell.json).
+
+All three checkpoints also relax the same 14 starting cells with fixed lattice vectors and BFGS. All 42 runs reach a maximum atomic force below 0.015 eV/Å. This verifies only the stopping criterion. Relative energies vary by model. Long-range order, competing decomposition products and free energies remain untested. Inspect the [forces, energies and final coordinates](../../evidence/pd-energy.json) and the [matched structures](ordering.md).

@@ -2,7 +2,7 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>一条预测，一个超导家族 | Lattice &amp; Evidence</title>
-<meta name="description" content="从 PtPb₃Bi 的 2.98 K 转变出发，复核 Cornell AI-MI 四个开源项目的文献、结构、概率预测与晶格动力学。">
+<meta name="description" content="从 PtPb₃Bi 的 2.98 K 转变出发，比较同族材料的实测与预测。交换 PdPb₂Bi₂ 的铅、铋位点，看看排布怎样改变模型判断。">
 <meta name="theme-color" content="#102c36">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css"><link rel="alternate" hreflang="en" href="en/index.html">
@@ -10,24 +10,34 @@
 <script defer src="assets/site.js"></script>
 </head><body data-page="index"><a href="#content" class="skip">跳到正文</a>
 <header><div class="wrap top"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" width="36" height="36"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 3 35 11v18l-15 8-15-8V11Z M5 11l30 18M5 29l30-18M20 3v34"/></g><g fill="currentColor"><circle cx="20" cy="3" r="3"/><circle cx="35" cy="29" r="3"/><circle cx="5" cy="29" r="3"/></g><circle cx="20" cy="20" r="5" fill="#db6842"/></svg><span>晶格与证据<small>LATTICE &amp; EVIDENCE</small></span></a>
-<nav aria-label="主要导航"><a href="index.html" aria-current="page">首页</a><a href="overview.html">总报告</a><a href="index.html#projects">四个项目</a><a href="tracking.html">跟进与文献</a></nav>
+<nav aria-label="主要导航"><a href="index.html" aria-current="page">首页</a><a href="overview.html">总报告</a><a href="ordering.html">实验室</a><a href="index.html#projects">四个项目</a><a href="tracking.html">跟进与文献</a></nav>
 <div class="tools"><a class="language" lang="en" href="en/index.html">English</a><a class="repo" href="https://github.com/FelixJiashengFu/aimi-materials-observatory">GitHub ↗</a></div></div></header>
 <main id="content"><section class="hero"><div class="wrap hero-grid"><div class="lead">
-    <div class="issue"><span></span> CORNELL AI-MI　/　独立研究　 01</div>
-    <h1>一条预测，<br>一个超导家族</h1><p>从 PtPb₃Bi 的 2.98 K 转变出发，复核 Cornell AI-MI 四个开源项目的文献、结构、概率预测与晶格动力学。</p>
-    <div class="hero-links"><a class="cta" href="overview.html">阅读研究总报告　→</a><a class="ghost" href="#projects">浏览四个项目 ↓</a></div>
+    <div class="issue"><span></span> CORNELL AI-MI　/　独立研究　 02</div>
+    <h1>一条预测，<br>一个超导家族</h1><p>从 PtPb₃Bi 的 2.98 K 转变出发，比较同族材料的实测与预测。交换 PdPb₂Bi₂ 的铅、铋位点，看看排布怎样改变模型判断。</p>
+    <div class="hero-links"><a class="cta" href="ordering.html">动手交换原子　→</a><a class="ghost" href="overview.html">阅读研究总报告</a><a class="ghost" href="#projects">四个项目 ↓</a></div>
     </div>
     <figure id="crystal-view"><div class="viewer"><div class="viewer-label"><b>PtPb₃Bi</b><span>P4₂/mnm　·　136</span></div>
     <canvas width="1000" height="760" id="shell" tabindex="0" role="img" aria-label="首个铂原子 3.10 埃以内的九个周期近邻。拖动或用方向键旋转。"></canvas>
     <div class="viewtools enhanced"><button id="pb2" aria-pressed="false">Pb2 × 2</button><button id="atoms-reset">复位</button><button id="rotate">旋转</button></div></div>
     <figcaption><div class="legend"><span>Pt</span><span>Pb</span><span>Bi</span></div><span id="contact" aria-live="polite">拖动旋转 · 3.10 Å 内的近邻</span></figcaption>
     <noscript><a class="" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/ptpb3bi.json">查看坐标与距离</a></noscript></figure></div></section><div class="readings"><div class="wrap stats"><div><span>论文预测</span><strong>2.93 <small>K</small></strong></div><div><span>样品实测</span><strong>2.98 <small>K</small></strong></div><div><span>公开权重回算</span><strong>2.934 <small>K</small></strong></div><p>同一个材料，三个不同来源。<br>查看<a class="" href="gp-tc.html#s06">结构与计算依据 ↗</a></p></div></div>
+    <section class="wrap new-studies"><div class="section-title"><h2>本期实验</h2><span>02　/　2026-12-31</span></div>
+      <div class="experiments-list">
+        <a href="ordering.html"><div class="labstamp">01　晶体排布<span>↗</span></div>
+        <h3>同一化学式，12,870 种排法</h3>
+        <p>交换 Pb 和 Bi，查看预测、能量与对称性。找出模型分辨不出的两种排布。</p></a>
+        <a href="benchmark.html"><div class="labstamp">02　预测对照<span>↗</span></div>
+        <h3>一次正确的排序，19.13% 的概率</h3>
+        <p>按均值，Au 略高于 Pd。比较六种可能的顺序，再检查 865 条测试记录的误差和区间。</p></a>
+      </div>
+    </section>
     <section id="projects" class="wrap directory"><div class="section-title"><h2>四个研究项目</h2><span>01 — 04　 /　中英双语</span></div><a class="project-row" href="sci-llm.html"><div class="ord">01</div><div class="subject"><h3>sci-llm</h3><span>文献与证据</span></div><div class="question"><b>一个回答得了满分，原文支持它吗？</b><p>核对 31,761 条属性，逐一检验八个有意设计的答案。</p></div><span class="arrow">↗</span></a><a class="project-row" href="graphlet-database.html"><div class="ord">02</div><div class="subject"><h3>GraphletDatabase</h3><span>结构与距离</span></div><div class="question"><b>两张直方图，怎样才算可比？</b><p>在八个晶体输入上，重新排列通道，改变分箱，看哪些差异还在。</p></div><span class="arrow">↗</span></a><a class="project-row" href="gp-tc.html"><div class="ord">03</div><div class="subject"><h3>GP-Tc</h3><span>预测与实验</span></div><div class="question"><b>2.93 K 的预测，能排对同族材料吗？</b><p>检验 865 个预测区间，再比较 Au、Pd 和 Rh 三个新成员。</p></div><span class="arrow">↗</span></a><a class="project-row" href="nequix.html"><div class="ord">04</div><div class="subject"><h3>Nequix</h3><span>晶格动力学</span></div><div class="question"><b>力算得准，声子就一定准吗？</b><p>改变硅原子的位移，对照三套权重和两种求导方法。</p></div><span class="arrow">↗</span></a></section>
     <section class="feature"><div class="wrap feature-grid"><div><div class="tag">独立复算　/　家族检验</div>
     <h2>一次命中之后，<br>谁的转变温度最高？</h2>
-    <p>三种后续材料实测相差 1.50 K，固定回归器给出的跨度只有 0.106 K。把两种排序放在一起，能看清模型认识了什么、还缺少什么。</p>
+    <p>三种后续材料实测相差 1.50 K，四通道回归器给出的跨度只有 0.106 K。把两种排序放在一起，能看清模型认识了什么、还缺少什么。</p>
     <a class="smallink" href="gp-tc.html#s07">查看同族实验 →</a></div><img src="assets/family.svg" alt="实测按 Au、Pd、Rh 递减，模型次序不同。"></div></section>
-    <div class="wrap closing"><h2>下一步从哪里查起？</h2><p>提交、出版物和待验证的问题分开记录。最近核查于 2026 年 12 月 30 日。</p><a class="textbutton" href="tracking.html">查看跟进记录 →</a></div></main>
+    <div class="wrap closing"><h2>下一步从哪里查起？</h2><p>提交、出版物和待验证的问题分开记录。最近核查于 2026 年 12 月 31 日。</p><a class="textbutton" href="tracking.html">查看跟进记录 →</a></div></main>
 <footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>独立研究，非 Cornell 官方出版物。</p></div>
 <div><a class="" href="tracking.html">资料与版本</a><a class="" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/tree/main/experiments">复算手册 ↗</a><a href="#content">回到顶部 ↑</a></div>
-<small>JIASHENG FU　 /　 2026-12-30</small></div></footer></body></html>
+<small>JIASHENG FU　 /　 2026-12-31</small></div></footer></body></html>

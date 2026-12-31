@@ -2,7 +2,7 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>晶格与证据｜从一条超导预测到一个结构家族 | Lattice &amp; Evidence</title>
-<meta name="description" content="2026 年 12 月 30 日，第一期。 本库独立追踪 Cornell AI‑MI 的公开项目(https://github.com/ai-materials-institute)。研究从一个具体问题开始。一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K，它还能告诉我们，下一个同结构">
+<meta name="description" content="第二期 · 2026 年 12 月 31 日。 一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K。沿着这条线索，研究者又找到了 Au、Pd 和 Rh 三个同族成员。模型能分清它们的先后吗？这个独立研究库跟踪 Cornell AI‑MI 的四个公开项目(https://github.co">
 <meta name="theme-color" content="#102c36">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css"><link rel="alternate" hreflang="en" href="en/overview.html">
@@ -10,13 +10,13 @@
 <script defer src="assets/site.js"></script>
 </head><body data-page="overview"><a href="#content" class="skip">跳到正文</a>
 <header><div class="wrap top"><a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" width="36" height="36"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 3 35 11v18l-15 8-15-8V11Z M5 11l30 18M5 29l30-18M20 3v34"/></g><g fill="currentColor"><circle cx="20" cy="3" r="3"/><circle cx="35" cy="29" r="3"/><circle cx="5" cy="29" r="3"/></g><circle cx="20" cy="20" r="5" fill="#db6842"/></svg><span>晶格与证据<small>LATTICE &amp; EVIDENCE</small></span></a>
-<nav aria-label="主要导航"><a href="index.html">首页</a><a href="overview.html" aria-current="page">总报告</a><a href="index.html#projects">四个项目</a><a href="tracking.html">跟进与文献</a></nav>
+<nav aria-label="主要导航"><a href="index.html">首页</a><a href="overview.html" aria-current="page">总报告</a><a href="ordering.html">实验室</a><a href="index.html#projects">四个项目</a><a href="tracking.html">跟进与文献</a></nav>
 <div class="tools"><a class="language" lang="en" href="en/overview.html">English</a><a class="repo" href="https://github.com/FelixJiashengFu/aimi-materials-observatory">GitHub ↗</a></div></div></header>
-<main id="content"><div class="wrap article-grid"><aside><div class="stick"><div class="eyebrow">本页目录</div><nav aria-label="目录"><a class="" href="#s01"><i>01</i> 实验起点</a><a class="" href="#s02"><i>02</i> 四个项目分别能提供什么证据</a><a class="" href="#s03"><i>03</i> 晶体结构</a><a class="" href="#s04"><i>04</i> 局域化学</a><a class="" href="#s05"><i>05</i> 概率模型</a><a class="" href="#s06"><i>06</i> 核心实验</a><a class="" href="#s07"><i>07</i> 预测区间</a><a class="" href="#s08"><i>08</i> 文献审计</a><a class="" href="#s09"><i>09</i> 力学检查</a><a class="" href="#s10"><i>10</i> 未来一轮，哪些结果会改变判断</a><a class="" href="#s11"><i>11</i> 复现与持续跟进</a></nav><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/README.md">阅读 Markdown ↗</a></div></aside>
-    <article><div class="article-top"><div class="tag">研究总报告</div><span>2026 / 12 / 30</span></div><h1>晶格与证据｜从一条超导预测到一个结构家族</h1><div class="summary"><p><strong>2026 年 12 月 30 日，第一期。</strong> 本库独立追踪 <a href="https://github.com/ai-materials-institute">Cornell AI‑MI 的公开项目</a>。研究从一个具体问题开始。一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K，它还能告诉我们，下一个同结构的材料会在更高还是更低的温度进入超导态吗？</p>
+<main id="content"><div class="wrap article-grid" id="report"><aside><div class="stick"><div class="eyebrow">本页目录</div><nav aria-label="目录"><a class="" href="#s01"><i>01</i> 实验起点</a><a class="" href="#s02"><i>02</i> 四个项目分别能提供什么证据</a><a class="" href="#s03"><i>03</i> 晶体结构</a><a class="" href="#s04"><i>04</i> 局域化学</a><a class="" href="#s05"><i>05</i> 概率模型</a><a class="" href="#s06"><i>06</i> 核心实验</a><a class="" href="#s07"><i>07</i> 预测区间</a><a class="" href="#s08"><i>08</i> 文献审计</a><a class="" href="#s09"><i>09</i> 力学检查</a><a class="" href="#s10"><i>10</i> 未来一轮，哪些结果会改变判断</a><a class="" href="#s11"><i>11</i> 复现与持续跟进</a></nav><a class="smallink" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/README.md">阅读 Markdown ↗</a></div></aside>
+    <article><div class="article-top"><div class="tag">研究总报告</div><span>2026 / 12 / 31</span></div><h1>晶格与证据｜从一条超导预测到一个结构家族</h1><div class="summary"><p><strong>第二期 · 2026 年 12 月 31 日。</strong> 一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K。沿着这条线索，研究者又找到了 Au、Pd 和 Rh 三个同族成员。模型能分清它们的先后吗？这个独立研究库跟踪 <a href="https://github.com/ai-materials-institute">Cornell AI‑MI 的四个公开项目</a>，把原始论文、代码和可复算的数值放到一起。</p>
 </div>
     <details class="mobiletoc"><summary>展开目录</summary><a class="" href="#s01"><i>01</i> 实验起点</a><a class="" href="#s02"><i>02</i> 四个项目分别能提供什么证据</a><a class="" href="#s03"><i>03</i> 晶体结构</a><a class="" href="#s04"><i>04</i> 局域化学</a><a class="" href="#s05"><i>05</i> 概率模型</a><a class="" href="#s06"><i>06</i> 核心实验</a><a class="" href="#s07"><i>07</i> 预测区间</a><a class="" href="#s08"><i>08</i> 文献审计</a><a class="" href="#s09"><i>09</i> 力学检查</a><a class="" href="#s10"><i>10</i> 未来一轮，哪些结果会改变判断</a><a class="" href="#s11"><i>11</i> 复现与持续跟进</a></details>
-    <img class="wide-figure" src="assets/cover.svg" alt="PtPb₃Bi · 2.93 / 2.98 / 2.934 K"><p><strong>本期判断。</strong> PtPb₃Bi 提供了一个成功的实验线索。我们用公开的结构与固定权重重算出 2.9339 K，接近作者公布的 2.93 K。但同一回归器的常数均值已有 2.9651 K。把模型用于随后报道的 Au、Pd、Rh 三个相关成员，实测转变跨度为 <strong>1.50 K</strong>，预测跨度只有 <strong>0.106 K</strong>，顺序也不同。这个小样本支持把“找到一个有用的结构类型”和“分辨同族内部的温度差”分开验证。</p>
+    <img class="wide-figure" src="assets/cover.svg" alt="PtPb₃Bi · 2.93 / 2.98 / 2.934 K"><p><strong>本期发现。</strong> 四通道模型回算 Pt 为 2.9339 K，却排错了三个后续成员的顺序。换用全部 21 个二阶通道，三个均值的顺序与实验相符，温度跨度却只有 <strong>0.0174 K</strong>，实验跨度为 <strong>1.50 K</strong>。考虑预测间的相关性和观测噪声，模型给这个顺序的概率仅为 <strong>19.13%</strong>。再把 PdPb₂Bi₂ 的 16 个混占位点逐一展开，可以直接检验模型究竟分得清哪些排布。</p>
 <div class="prose"><h2 id="s01">01 实验起点｜先问 2.98 K 是怎么知道的</h2>
 <p><a href="https://doi.org/10.1038/s41563-026-02819-9">Lesser 等，Nature Materials</a> 报道的 GP‑Tc 以晶体局域环境预测超导性质。研究团队选择 PtPb₃Bi 做实验，预测类别分数 0.756、转变温度 2.93 K。实验样品在 <strong>2.98 K</strong> 附近出现转变。图 4c 展示磁化率响应，图 4d 给出输运证据。结合两种测量能减小仅靠局部导电通道判定体超导的风险。原文还给出退磁修正和磁场依赖信息，可在 <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM1_ESM.pdf">补充材料 VI.D</a> 查到。</p>
 <h3 id="跟进-01-同一化学式测量判据能差多少">跟进 01　同一化学式，测量判据能差多少？</h3>
@@ -197,18 +197,18 @@
 </tbody>
 </table></div>
 <p>新项目应该从通道名恢复映射，并核对各自的箱中心。设每个通道总质量为 1，共享箱中心为 x，两条分布为 p 和 q。每跨过一个箱的边界，要搬运的净质量就是此处的累计差。</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>B</mi><mo>−</mo><mn>1</mn></mrow></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">|</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>i</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">|</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+<p><span class="equation" tabindex="0" role="region" aria-label="公式，可横向滚动"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>B</mi><mo>−</mo><mn>1</mn></mrow></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">|</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>i</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">|</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
 W_1(p,q)=\sum_{i=1}^{B-1}(x_{i+1}-x_i)\left|\sum_{j=1}^{i}(p_j-q_j)\right|.
-</annotation></semantics></math></p>
+</annotation></semantics></math></span></p>
 <p>我们用硅、锗、NaCl、MgO 等八份几何输入生成 8 × 79 × 20 × 2 张量。独立累积和与上游最优传输结果最大差约 7.11 × 10⁻¹⁵。名称对齐、使用相同测试参数并关掉对称项后，两个仓库的直方图核矩阵最大差约 2.22 × 10⁻¹⁶。平移硅、扩成超胞，距离仍为零。硅晶格常数从 5.43 变到 5.45 Å 时，四条选中通道也都没有分辨出形变。前者检验不变性，后者暴露离散表示的分辨率。<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/graphlets.json">原始矩阵与分箱实验</a></p>
 <p><a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/zenodo.json">Zenodo 清单核查</a> 还独立配对了 149,082 份局域图和 149,082 份直方图，未配对 ID 为零。这里只解析清单并验证其摘要。没有下载、解压并逐个核对约 62 GB 的原始 JSON。</p>
 <h2 id="s05">05 概率模型｜点预测、置信分数与预测宽度</h2>
 <p><a href="https://doi.org/10.1038/s41597-023-02721-y">3DSC 数据研究</a> 说明了把实验转变温度映射到 ICSD 或计算结构的困难。人工掺杂常常只调占位，不知道局域坐标是否已随之弛豫。GP‑Tc 进一步筛掉相互矛盾的结构代理。分类标签有 5,733 条，回归只使用 4,325 个非零转变样本。因此回归均值不能单独作为“发生超导的概率”。</p>
 <p>对直方图先计算各通道 W₁，再将指数核加权相加，乘以位点对称性的径向基核。用 k 表示新结构与训练结构的协方差向量，m 表示常数均值，K 是训练协方差，η² 是观测噪声方差。</p>
-<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mo>=</mo><mi>K</mi><mo>+</mo><msup><mi>η</mi><mn>2</mn></msup><mi>I</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>μ</mi><mo>*</mo></msub><mo>=</mo><mi>m</mi><mo>+</mo><msup><mi>k</mi><mi>⊤</mi></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>−</mo><mi>m</mi><mn mathvariant="bold">𝟏</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msubsup><mi>s</mi><mi>y</mi><mn>2</mn></msubsup><mo>=</mo><msub><mi>k</mi><mrow><mi>*</mi><mo>*</mo></mrow></msub><mo>−</mo><msup><mi>k</mi><mi>⊤</mi></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>k</mi><mo>+</mo><msup><mi>η</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+<p><span class="equation" tabindex="0" role="region" aria-label="公式，可横向滚动"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mo>=</mo><mi>K</mi><mo>+</mo><msup><mi>η</mi><mn>2</mn></msup><mi>I</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>μ</mi><mo>*</mo></msub><mo>=</mo><mi>m</mi><mo>+</mo><msup><mi>k</mi><mi>⊤</mi></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>−</mo><mi>m</mi><mn mathvariant="bold">𝟏</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msubsup><mi>s</mi><mi>y</mi><mn>2</mn></msubsup><mo>=</mo><msub><mi>k</mi><mrow><mi>*</mi><mo>*</mo></mrow></msub><mo>−</mo><msup><mi>k</mi><mi>⊤</mi></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>k</mi><mo>+</mo><msup><mi>η</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
 A=K+\eta^2 I,\qquad \mu_*=m+k^\top A^{-1}(y-m\mathbf1),\qquad
 s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
-</annotation></semantics></math></p>
+</annotation></semantics></math></span></p>
 <p>这个式子给出一个直接检查。若查询与训练数据的协方差很小，均值会退回 m，方差几乎不收缩。此时一个看起来很准确的数字，也可能只提供很少的结构特异信息。</p>
 <div class="tablebox" tabindex="0" role="region" aria-label="数据表，可横向滚动"><table>
 
@@ -288,8 +288,15 @@ s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
 </tbody>
 </table></div>
 <p><strong>第一项检查，比较常数。</strong> 对 Pt，m=2.96514 K，结构与训练标签贡献的修正为 −0.03125 K。得到的潜方差仍为先验的 99.76%。该样品的分类与实验线索值得关注，但四通道回归的温度精度不能只用这一次吻合来说明。</p>
-<p><strong>第二项检查，比较同族排序。</strong> 三个后续成员的实测顺序为 Au &gt; Pd &gt; Rh，模型顺序为 Rh &gt; Au &gt; Pd。固定回归器 MAE 为 1.255 K，使用自身的常数均值则为 1.202 K。三例都已经知道有超导性，这个检验不能估计发现率，更不能否定结构类型作为实验线索的价值。</p>
-<p><strong>第三项检查，改变混占表示。</strong> 对 PdPb₂Bi₂，保持坐标不动，把 16 个 Pb/Bi 位点分为 8 个 Pb 与 8 个 Bi。12 种随机有序排布得到 2.883–3.361 K，7 种超过分类阈值 0.75。局域化学与对称性同时改变，未进行构型弛豫或玻尔兹曼加权。这个区间只表示输入表示的敏感性。Ni 取代物形成不同的 Pnma 结构，不能把“换相”算成“没有超导”。</p>
+<p><strong>第二项检查，比较同族排序。</strong> 三个后续成员的实测顺序为 Au &gt; Pd &gt; Rh，模型顺序为 Rh &gt; Au &gt; Pd。四通道回归器 MAE 为 1.255 K，使用自身的常数均值则为 1.202 K。三例都已经知道有超导性，这个检验不能估计发现率，更不能否定结构类型作为实验线索的价值。</p>
+<p><strong>第一期的混占抽样。</strong> 对 PdPb₂Bi₂，保持坐标不动，把 16 个 Pb/Bi 位点分为 8 个 Pb 与 8 个 Bi。12 种随机有序排布得到 2.883–3.361 K，7 种超过分类阈值 0.75。局域化学与对称性同时改变，未进行构型弛豫或玻尔兹曼加权。这个区间只表示输入表示的敏感性。Ni 取代物形成不同的 Pnma 结构，不能把“换相”算成“没有超导”。</p>
+<h3 id="跟进-02-预测均值排对了能分辨出两个温度吗">跟进 02　预测均值排对了，能分辨出两个温度吗？</h3>
+<p><img src="assets/ranking.svg" alt="GP21 对照实测值和六种排序的联合概率" /></p>
+<p><a href="benchmark.html">同一划分下的第二套回归器</a> 把 Au、Pd、Rh 分别预测为 3.209475、3.209200 和 3.192100 K。Au−Pd 的均值只有 0.000276 K，模型给这个差值大于零的概率约 50.001%。三元联合分布中，实测顺序占 19.13%，完全相反的顺序占 19.06%。多列几位小数只为让排序可复核。<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory/blob/main/evidence/benchmark.json">协方差和六种排列</a></p>
+<h3 id="交换铅铋位点固定化学式">交换铅铋位点，固定化学式</h3>
+<p><img src="assets/ordering.svg" alt="两个对称不等价排布的分层晶胞与固定模型结果" /></p>
+<p><a href="ordering.html">排布实验</a> 检查了固定 20 原子晶胞中的全部 8 Pb、8 Bi 分配。每一种都独立生成二阶直方图和对称性向量。三套势模型各算 1,674 个不等价代表，并对原来的 12 种抽样和两种保留母相对称性的排布做固定晶胞弛豫。1,674 个代表在三套 GP 输入中只留下 <strong>222</strong> 种不同的输入组合。图中 5369 和 4D99 的 GP 输入分别相同，MP‑1 单点能却相差 11.547 meV/原子。此例按最大能量差挑选，不能用来估计这种现象有多常见。</p>
+<p><strong>还有一个坐标问题。</strong> 在一个周期晶胞中，分数坐标 0.99999998 与 0.00000002 只隔着 0.00000004。原位点比较直接相减，会把边界两侧判得很远。对 MP‑1 弛豫的 14 个起点，GP21 弛豫前后预测变化绝对值的中位数为 1.52397 K。只把查询端的位点匹配改为最近周期像，中位数降到 0.00126 K。将 42 个末态整体平移后用上游代码重新提取，位点向量也全部与周期像对照吻合。<a href="ordering.html#boundary">切换两种判定</a></p>
 <h2 id="s07">07 预测区间｜最想优先测试的样本，误差却更难控制</h2>
 <p><img src="assets/coverage.svg" alt="865 条观测的名义覆盖率和经验覆盖率，按预测温度分组" /></p>
 <p>对每条留出观测，取含噪声的高斯预测区间。若名义 95% 具有良好校准，许多同类样本中应约有 95% 被区间覆盖。固定权重的 865 条测试样本中只有 <strong>621 条，71.8%</strong>。按 557 个元素集合做 4,000 次有放回重采样，覆盖率的 2.5% 与 97.5% 分位为 67.6% 和 76.0%。</p>
@@ -360,6 +367,8 @@ s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
 </tbody>
 </table></div>
 <p>分段方案值得下一轮盲测。代价也很具体，平均全宽从约 9 K 增到约 26 K。此方法是在查看当前样本后提出，100 次拆分共用同一批历史记录，没有新的外部测试，也不能保证分布改变时仍有相同覆盖率。</p>
+<h3 id="把覆盖率和宽度一起复核">把覆盖率和宽度一起复核</h3>
+<p>第二期在同一批 865 条记录上比较两套权重，GP21 的 MAE 为 3.581 K，GP4 为 3.939 K。名义 95% 的区间分别覆盖 708 和 621 条，平均全宽为 15.44 和 9.38 K。在 GP4 预测不超过 10 K 的固定子集上，GP21 多覆盖 27 条，计入宽度后的区间评分却更差。<a href="benchmark.html#test-title">查看七种分组的成对对照</a></p>
 <h2 id="s08">08 文献审计｜同一个数字可以支持相反的结论</h2>
 <p>假设样品降到 2 K 没有转变。把它记作“2 K 发生超导”，正负含义就反了。没有检索到文章时，连“测到了 2 K”的证据都没有。应把 Tc、最低未见转变的 Tcn、未知分成三种状态，另存晶相、场强、测量方法和出处。</p>
 <p>我们用 <a href="https://github.com/ai-materials-institute/sci-llm/blob/588d6e931cd9c68e58fdf4f0e311b3c25c948ef4/examples/tc-precedent-search/score_web_search_csv_format.py#L193-L267">sci-llm 计分器</a> 运行八个合成例子。参考值为 10 K 时，10.009 K 得两分，10.011 K 得一分。返回 10 与 99 也得两分，且八个输入都未提供引用。分值反映类别和数值，必须另算引用与逐条证据匹配。</p>
@@ -413,7 +422,7 @@ s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
 <tbody>
 <tr>
 <td>同族排序能否超过均值？</td>
-<td>常数、最近邻、仅组成、四通道、全通道</td>
+<td>常数、近邻、组成、GP4、GP21 和独立新模型</td>
 <td>先按原型和发表时间留出，再比较同族排序与绝对误差</td>
 </tr>
 <tr>
@@ -428,7 +437,7 @@ s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
 </tr>
 <tr>
 <td>混占改变结果的原因是什么？</td>
-<td>平均占位、显式排布、弛豫结构、固定对称项</td>
+<td>更大超胞、成分偏差、局部结构测量和 DFT 力</td>
 <td>分离几何与对称性贡献，在构型不稳时保留多种可能</td>
 </tr>
 <tr>
@@ -477,4 +486,4 @@ s_y^2=k_{**}-k^\top A^{-1}k+\eta^2.
     <div class="next"><a class="" href="index.html#projects">← 四个项目</a><a class="" href="sci-llm.html">下一篇　sci-llm →</a></div></article></div></main>
 <footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>独立研究，非 Cornell 官方出版物。</p></div>
 <div><a class="" href="tracking.html">资料与版本</a><a class="" href="https://github.com/FelixJiashengFu/aimi-materials-observatory/tree/main/experiments">复算手册 ↗</a><a href="#content">回到顶部 ↑</a></div>
-<small>JIASHENG FU　 /　 2026-12-30</small></div></footer></body></html>
+<small>JIASHENG FU　 /　 2026-12-31</small></div></footer></body></html>

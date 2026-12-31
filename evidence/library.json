@@ -32,7 +32,7 @@
   "auto": [
     "Manium et al.",
     "Machine-accelerated extraction of experimental superconducting parameters for physical insight and prediction across thousands of materials",
-    "https://arxiv.org/abs/2611.15627",
+    "https://arxiv.org/abs/2611.15627v1",
     "arXiv · 2026"
   ],
   "graph": [
@@ -79,7 +79,7 @@
   ],
   "si": [
     "Lesser et al.",
-    "Supplementary information, `` I–VII, Tables S6–S9",
+    "Supplementary information, Sections I–VII, Tables S6–S9",
     "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_MOESM1_ESM.pdf",
     "Nature Materials · 2026"
   ],
@@ -116,7 +116,7 @@
   "cal": [
     "Angelopoulos & Bates",
     "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
-    "https://arxiv.org/abs/2107.07511",
+    "https://arxiv.org/abs/2107.07511v6",
     "arXiv · 2021"
   ],
   "nqx": [
@@ -140,13 +140,13 @@
   "linear": [
     "da Silva et al.",
     "Linear response for machine-learned interatomic potentials: phonons at arbitrary wave vectors from the primitive cell",
-    "https://arxiv.org/abs/2610.23545",
+    "https://arxiv.org/abs/2610.23545v1",
     "arXiv · 2026"
   ],
   "epc": [
     "Zhang et al.",
     "Screening phonon-mediated superconductors from static orbital Hamiltonians",
-    "https://arxiv.org/abs/2608.02426",
+    "https://arxiv.org/abs/2608.02426v1",
     "arXiv · 2026"
   ],
   "mu": [
@@ -160,5 +160,29 @@
     "Null-Corrected Conditional Coverage in Materials Property Prediction: A Five-Dataset Replication",
     "https://arxiv.org/abs/2611.14521v1",
     "arXiv · 2026"
+  ],
+  "pmg": [
+    "Ong et al.",
+    "Python Materials Genomics (pymatgen) — a robust, open-source Python library for materials analysis",
+    "https://doi.org/10.1016/j.commatsci.2012.10.028",
+    "Computational Materials Science · 2013"
+  ],
+  "spglib": [
+    "Togo, Shinohara & Tanaka",
+    "Spglib — a software library for crystal symmetry search",
+    "https://doi.org/10.1080/27660400.2024.2384822",
+    "Science and Technology of Advanced Materials: Methods · 2024"
+  ],
+  "ase": [
+    "Larsen et al.",
+    "The atomic simulation environment — a Python library for working with atoms",
+    "https://doi.org/10.1088/1361-648X/aa680e",
+    "Journal of Physics: Condensed Matter · 2017"
+  ],
+  "order": [
+    "Hart & Forcade",
+    "Algorithm for generating derivative structures",
+    "https://doi.org/10.1103/PhysRevB.77.224115",
+    "Physical Review B · 2008"
   ]
 }

@@ -6,8 +6,9 @@ import subprocess
 from html import escape as e
 from pathlib import Path
 
+import interactive
 from bibliography import build as bibliography
-from figures import cover, coverage, family
+from figures import cover, coverage, family, ordering, ranking
 
 root = Path(__file__).resolve().parents[1]
 docs = root / "docs"
@@ -61,6 +62,10 @@ projects = {
 stems = list(projects)
 pins = data("sources")
 lib = data("library")
+snapshot = max(ev.glob("updates-????-??-??.json"))
+reviewed = data(snapshot.stem)
+date = reviewed["checked_utc"][:10]
+assert date == snapshot.stem[8:]
 
 
 def tx(zh, en):
@@ -85,6 +90,7 @@ def render_md(markdown):
             "html5",
             "--wrap=none",
             "--math-method=mathml",
+            "--fail-if-warnings",
         ],
         input=markdown,
         text=True,
@@ -126,12 +132,17 @@ def shell(key, title, description, main, extras=None):
     nav = [
         ("index", tx("首页", "Home")),
         ("overview", tx("总报告", "Study")),
+        ("ordering", tx("实验室", "Lab")),
         ("index#projects", tx("四个项目", "Projects")),
         ("tracking", tx("跟进与文献", "Updates & sources")),
     ]
     links = ""
     for name, label in nav:
-        active = key == name or (key in projects and name.endswith("#projects"))
+        active = (
+            key == name
+            or (key in projects and name.endswith("#projects"))
+            or (key in interactive.LABS and name == "ordering")
+        )
         path = (
             name.replace("#projects", "")
             + ".html"
@@ -144,6 +155,9 @@ def shell(key, title, description, main, extras=None):
             + label
             + "</a>"
         )
+    resources = ""
+    if key in interactive.LABS:
+        resources = f'<link rel="stylesheet" href="{asset("study.css")}"><script defer src="{asset("study.js")}"></script><script defer src="{asset(key + ".js")}"></script>'
     structured = json.dumps(
         extras or {}, ensure_ascii=False, separators=(",", ":")
     ).replace("</", "<\\/")
@@ -156,7 +170,7 @@ def shell(key, title, description, main, extras=None):
 <link rel="icon" href="{asset("mark.svg")}" type="image/svg+xml">
 <link rel="stylesheet" href="{asset("site.css")}"><link rel="alternate" hreflang="{tx("en", "zh-Hans")}" href="{alt}">
 <script id="evidence" type="application/json">{structured}</script>
-<script defer src="{asset("site.js")}"></script>
+<script defer src="{asset("site.js")}"></script>{resources}
 </head><body data-page="{key}"><a href="#content" class="skip">{tx("跳到正文", "Skip to content")}</a>
 <header><div class="wrap top"><a class="brand" href="index.html">{icon()}<span>{tx("晶格与证据", "Lattice &amp; Evidence")}<small>{tx("LATTICE &amp; EVIDENCE", "MATERIALS RESEARCH")}</small></span></a>
 <nav aria-label="{tx("主要导航", "Main")}">{links}</nav>
@@ -164,7 +178,7 @@ def shell(key, title, description, main, extras=None):
 <main id="content">{main}</main>
 <footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>{tx("独立研究，非 Cornell 官方出版物。", "Independent research. Unaffiliated with Cornell.")}</p></div>
 <div>{link("tracking.html", tx("资料与版本", "Sources & versions"))}{link(git + "/tree/main/experiments", tx("复算手册 ↗", "Reproduce ↗"))}<a href="#content">{tx("回到顶部 ↑", "Back to top ↑")}</a></div>
-<small>JIASHENG FU　 /　 2026-12-30</small></div></footer></body></html>'''
+<small>JIASHENG FU　 /　 {date}</small></div></footer></body></html>'''
     (out / file).write_text(doc + "\n")
 
 
@@ -264,13 +278,13 @@ def lab(k):
 def home():
     title = tx("一条预测，一个超导家族", "One prediction, a family of superconductors")
     desc = tx(
-        "从 PtPb₃Bi 的 2.98 K 转变出发，复核 Cornell AI-MI 四个开源项目的文献、结构、概率预测与晶格动力学。",
-        "Starting from the 2.98 K transition in PtPb₃Bi, we examine literature evidence, structure, probabilistic prediction and lattice dynamics across four AI-MI repositories.",
+        "从 PtPb₃Bi 的 2.98 K 转变出发，比较同族材料的实测与预测。交换 PdPb₂Bi₂ 的铅、铋位点，看看排布怎样改变模型判断。",
+        "Start with the 2.98 K transition in PtPb₃Bi. Compare predictions across the family and swap Pb and Bi sites in PdPb₂Bi₂ to see what the models can resolve.",
     )
     hero = f'''<section class="hero"><div class="wrap hero-grid"><div class="lead">
-    <div class="issue"><span></span> CORNELL AI-MI　/　{tx("独立研究", "RESEARCH")}　 01</div>
+    <div class="issue"><span></span> CORNELL AI-MI　/　{tx("独立研究", "INDEPENDENT STUDY")}　 02</div>
     <h1>{tx("一条预测，<br>一个超导家族", "One prediction,<br>a family of<br>superconductors")}</h1><p>{desc}</p>
-    <div class="hero-links">{link("overview.html", tx("阅读研究总报告　→", "Read the full study　→"), "cta")}{link("#projects", tx("浏览四个项目 ↓", "Explore all four ↓"), "ghost")}</div>
+    <div class="hero-links">{link("ordering.html", tx("动手交换原子　→", "Swap atoms　→"), "cta")}{link("overview.html", tx("阅读研究总报告", "Read the study"), "ghost")}{link("#projects", tx("四个项目 ↓", "Projects ↓"), "ghost")}</div>
     </div>
     <figure id="crystal-view"><div class="viewer"><div class="viewer-label"><b>PtPb₃Bi</b><span>P4₂/mnm　·　136</span></div>
     <canvas width="1000" height="760" id="shell" tabindex="0" role="img" aria-label="{tx("首个铂原子 3.10 埃以内的九个周期近邻。拖动或用方向键旋转。", "Nine periodic neighbors within 3.10 angstrom of the first platinum. Drag or use arrow keys to rotate.")}"></canvas>
@@ -292,18 +306,29 @@ def home():
     main = (
         hero
         + f'''<div class="readings"><div class="wrap stats">{stats}<p>{tx("同一个材料，三个不同来源。<br>查看", "Three numbers, three sources. See ")}{link("gp-tc.html#s06", tx("结构与计算依据 ↗", "the reconstruction ↗"))}</p></div></div>
+    <section class="wrap new-studies"><div class="section-title"><h2>{tx("本期实验", "New experiments")}</h2><span>02　/　{date}</span></div>
+      <div class="experiments-list">
+        <a href="ordering.html"><div class="labstamp">{tx("01　晶体排布", "01　ORDERING")}<span>↗</span></div>
+        <h3>{tx("同一化学式，12,870 种排法", "One formula, 12,870 arrangements")}</h3>
+        <p>{tx("交换 Pb 和 Bi，查看预测、能量与对称性。找出模型分辨不出的两种排布。", "Swap Pb and Bi, compare energies, and find two arrangements that look identical to the regressors.")}</p></a>
+        <a href="benchmark.html"><div class="labstamp">{tx("02　预测对照", "02　PREDICTIONS")}<span>↗</span></div>
+        <h3>{tx("一次正确的排序，19.13% 的概率", "A correct ranking with 19.13% probability")}</h3>
+        <p>{tx("按均值，Au 略高于 Pd。比较六种可能的顺序，再检查 865 条测试记录的误差和区间。", "Au leads Pd by a hair. Inspect all six orders, then compare errors and intervals on 865 test rows.")}</p></a>
+      </div>
+    </section>
     <section id="projects" class="wrap directory"><div class="section-title"><h2>{tx("四个研究项目", "Four research projects")}</h2><span>01 — 04　 /　{tx("中英双语", "BILINGUAL")}</span></div>{rows}</section>
     <section class="feature"><div class="wrap feature-grid"><div><div class="tag">{tx("独立复算　/　家族检验", "RECONSTRUCTION　/　FAMILY TEST")}</div>
     <h2>{tx("一次命中之后，<br>谁的转变温度最高？", "After one hit, which sample ranks first?")}</h2>
-    <p>{tx("三种后续材料实测相差 1.50 K，固定回归器给出的跨度只有 0.106 K。把两种排序放在一起，能看清模型认识了什么、还缺少什么。", "Three follow-ups span 1.50 K in the lab and just 0.106 K in a frozen regressor. Their rankings differ. The constant mean provides an important control.")}</p>
+    <p>{tx("三种后续材料实测相差 1.50 K，四通道回归器给出的跨度只有 0.106 K。把两种排序放在一起，能看清模型认识了什么、还缺少什么。", "Three follow-ups span 1.50 K in the lab and just 0.106 K in the four-channel regressor. Their rankings differ. The constant mean provides an important control.")}</p>
     {link("gp-tc.html#s07", tx("查看同族实验 →", "Explore the family →"), "smallink")}</div><img src="{asset("family.svg")}" alt="{tx("实测按 Au、Pd、Rh 递减，模型次序不同。", "Experiment ranks Au above Pd above Rh. The model differs.")}"></div></section>
-    <div class="wrap closing"><h2>{tx("下一步从哪里查起？", "What changed upstream?")}</h2><p>{tx("提交、出版物和待验证的问题分开记录。最近核查于 2026 年 12 月 30 日。", "Check code revisions, primary sources and open questions. Last reviewed 30 December 2026.")}</p>{link("tracking.html", tx("查看跟进记录 →", "Open the tracker →"), "textbutton")}</div>'''
+    <div class="wrap closing"><h2>{tx("下一步从哪里查起？", "What changed upstream?")}</h2><p>{tx("提交、出版物和待验证的问题分开记录。最近核查于 2026 年 12 月 31 日。", "Check code revisions, primary sources and open questions. Last reviewed 31 December 2026.")}</p>{link("tracking.html", tx("查看跟进记录 →", "Open the tracker →"), "textbutton")}</div>'''
     )
     shell("index", title, desc, main, data("ptpb3bi"))
 
 
 def article(key):
     overall = key == "overview"
+    study = key in interactive.LABS
     file = ("README" + tx("", ".en") + ".md") if overall else f"reports/{lang}/{key}.md"
     md = (root / file).read_text()
     title = md.splitlines()[0][2:]
@@ -334,7 +359,7 @@ def article(key):
         path = path.removeprefix("../../")
         if path.startswith("docs/assets/"):
             return "](" + prefix + path[5:] + ")"
-        if path.endswith(".md") and Path(path).stem in projects:
+        if path.endswith(".md") and Path(path).stem in [*projects, *interactive.LABS]:
             return "](" + Path(path).stem + ".html)"
         if path.endswith("/"):
             return "](" + git + "/tree/main/" + path + ")"
@@ -344,10 +369,23 @@ def article(key):
     source = re.sub(r"(?<=\d) (K|Å|eV)(?![A-Za-z])", r" \1", source)
     intro = re.sub(r"(?<=\d) (K|Å|eV)(?![A-Za-z])", r" \1", intro)
     body = tablewrap(render_md(source))
+    body = re.sub(
+        r'(<math [^>]*display="block".*?</math>)',
+        lambda m: (
+            '<span class="equation" tabindex="0" role="region" aria-label="'
+            + tx("公式，可横向滚动", "Equation, scroll horizontally")
+            + '">'
+            + m[1]
+            + "</span>"
+        ),
+        body,
+        flags=re.DOTALL,
+    )
     contents = "".join(
         link("#s" + n, "<i>" + n + "</i> " + e(s.split("｜")[0] if overall else s))
         for n, s in toc
     )
+    head, label = "", f"<h1>{e(title)}</h1>"
     if overall:
         tag = tx("研究总报告", "FULL STUDY")
         extra = (
@@ -357,17 +395,43 @@ def article(key):
             + render_md(md.split("\n\n")[4])
         )
         inputs = {}
+    elif study:
+        tag = tx("研究记录　/　方法与结果", "RESEARCH NOTES　/　METHODS & RESULTS")
+        label, extra = "", ""
+        head = interactive.banner(key, title, tx)
+        if key == "benchmark":
+            head += interactive.benchmark(tx)
+            inputs = data("benchmark")
+        else:
+            head += interactive.ordering(tx)
+            energy = data("pd-energy")
+            for rows in energy["relaxations"].values():
+                for row in rows:
+                    row.pop("fractional")
+            inputs = {
+                "cell": data("pd-cell"),
+                "gp": data("pd-predictions"),
+                "summary": data("pd-summary"),
+                "energy": energy,
+            }
     else:
         tag = "0" + str(stems.index(key) + 1) + "　/　" + projects[key][0]
         extra, inputs = lab(key)
-    order = ["overview"] + stems + ["tracking"]
+    order = ["overview", *stems, *interactive.LABS, "tracking"]
     nk = order[order.index(key) + 1]
     nextname = projects[nk][0] if nk in projects else tx("研究跟进", "Tracking")
-    main = f'''<div class="wrap article-grid"><aside><div class="stick"><div class="eyebrow">{tx("本页目录", "ON THIS PAGE")}</div><nav aria-label="{tx("目录", "Contents")}">{contents}</nav>{link(git + "/blob/main/" + file, tx("阅读 Markdown ↗", "View Markdown ↗"), "smallink")}</div></aside>
-    <article><div class="article-top"><div class="tag">{tag}</div><span>2026 / 12 / 30</span></div><h1>{e(title)}</h1><div class="summary">{render_md(intro)}</div>
+    if nk == "ordering":
+        nextname = tx("原子排布", "Site ordering")
+    if nk == "benchmark":
+        nextname = tx("模型对照", "Model comparison")
+    main = (
+        head
+        + f'''<div class="wrap article-grid" id="report"><aside><div class="stick"><div class="eyebrow">{tx("本页目录", "ON THIS PAGE")}</div><nav aria-label="{tx("目录", "Contents")}">{contents}</nav>{link(git + "/blob/main/" + file, tx("阅读 Markdown ↗", "View Markdown ↗"), "smallink")}</div></aside>
+    <article><div class="article-top"><div class="tag">{tag}</div><span>{date.replace("-", " / ")}</span></div>{label}<div class="summary">{render_md(intro)}</div>
     <details class="mobiletoc"><summary>{tx("展开目录", "Contents")}</summary>{contents}</details>
     {extra}<div class="prose">{body}</div>
     <div class="next">{link("index.html#projects", tx("← 四个项目", "← Projects"))}{link(nk + ".html", tx("下一篇　", "Next　") + nextname + " →")}</div></article></div>'''
+    )
     shell(key, title, re.sub(r"[\[\]*]", "", intro)[:155], main, inputs)
 
 
@@ -381,18 +445,30 @@ def tracker():
         f'<li data-ref><a href="{e(u)}"><b>{e(name)}</b><span>{e(a)}　/　{e(v)}</span></a></li>'
         for (a, name, u, v) in lib.values()
     )
-    q = tx("检索题名、期刊或作者", "Search titles, journals or authors")
+    q = tx(
+        "检索题名、期刊、作者、DOI 或 arXiv 编号",
+        "Search by title, journal, author, DOI or arXiv ID",
+    )
+    checks = reviewed["checks"]
+    same = sum(r["status"] == "same" for r in checks)
+    status = tx(
+        f"快照中 {len(checks)} 项有 {same} 项匹配。此按钮只按需查询代码版本。",
+        f"{same} of {len(checks)} snapshot checks matched. The button checks code on request.",
+    )
     group = tx("项目版本", "Repository versions")
-    main = f"""<section class="wrap tracker"><div class="tag">RESEARCH LOG　/　2026-12-30</div><h1>{headline}</h1>
+    main = f"""<section class="wrap tracker"><div class="tag">RESEARCH LOG　/　{date}</div><h1>{headline}</h1>
     <p class="intro">{tx("下表左侧是报告采用的版本。点击查询会从 GitHub 读取当前默认分支和提交。只有人工核实后，变化才会写进研究报告。", "The report uses the pinned versions below. Check GitHub for current default branches and commits. Changes enter the reports after review.")}</p>
     <div class="labtop"><h2>{group}</h2><button id="refresh" class="enhanced textbutton">{tx("检查上游更新", "Check upstream")}</button></div>
-    <p id="status" role="status">{tx("本期 15 项核查全部匹配。此页仅按需检查代码，不在后台运行。", "All 15 checks matched at review. This page checks code on request, with no background schedule.")}</p>
+    <p id="status" role="status">{status}</p>
     {tablewrap(f"<table><thead><tr><th>GitHub</th><th>{tx("分支", "Branch")}</th><th>{tx("已审阅", "Reviewed")}</th><th>{tx("当前", "Current")}</th></tr></thead><tbody>{rows}</tbody></table>")}
-    <p>{link(git + "/blob/main/TRACKING.md", tx("跟进日志 ↗", "Dated log ↗"))}　{link(git + "/blob/main/scripts/check_updates.py", tx("检查数据集与论文修订 ↗", "Check datasets and preprints ↗"))}　{details("updates-2026-12-30")}</p>
+    <p>{link(git + "/blob/main/TRACKING.md", tx("跟进日志 ↗", "Dated log ↗"))}　{link(git + "/blob/main/scripts/check_updates.py", tx("检查数据集与论文修订 ↗", "Check datasets and preprints ↗"))}　{details(snapshot.stem)}</p>
+    <h2>{tx("跟进 02　排列原子与排列材料", "Follow-up 02. Ranking and site order")}</h2>
+    <p>{tx("两套 GP 给同族成员排出了不同顺序。对 Pd 的 12,870 种排布，单独替换直方图或对称性，再用三套 Nequix 权重核对能量与力。", "Two GPs rank the family differently. Inspect 12,870 Pd arrangements, vary the two input blocks and compare three Nequix checkpoints.")}</p>
+    <p>{link("ordering.html", tx("原子排布 →", "Site ordering →"))}　{link("benchmark.html", tx("模型对照 →", "Model comparison →"))}</p>
     <h2>{tx("跟进 01　多晶样品的三个温度", "Follow-up 01. Three temperatures in one polycrystalline study")}</h2>
     <p>{tx("电阻、磁化与比热给出的三个中心值相差 0.12 K。比较模型时，先固定判据。", "Resistivity, magnetization and heat capacity give central estimates spanning 0.12 K. Predefine the criterion before evaluating the model.")} {link("overview.html#s01", tx("对照原始数据 →", "See the comparison →"))}</p>
     <h2>{tx("下一轮的三个问题", "Three open questions")}</h2>
-    <ol class="questions"><li>{tx("先按原型和日期冻结外部样本，10 K 分段还能维持覆盖率吗？", "Will temperature-band coverage persist on a prototype and time holdout?")}</li><li>{tx("SrNiO₂ 的相、Pt–Pb2 的重数、混合占位对排名有多大影响？", "How do phase, Pt–Pb2 multiplicity and mixed occupancies affect ranking?")}</li><li>{tx("同一设置的 DFT 力和声子能否支持势模型给出的排序？", "Do matched DFT forces and phonons support the potential models?")}</li></ol>
+    <ol class="questions"><li>{tx("先按原型和日期冻结外部样本，10 K 分段还能维持覆盖率吗？", "Will temperature-band coverage persist on a prototype and time holdout?")}</li><li>{tx("能否从衍射数据检验 Pd 样品的局域占位，并核实 SrNiO₂ 晶相与 Pt–Pb2 重数？", "Can diffraction resolve Pd site order, the SrNiO₂ phase and the Pt–Pb2 multiplicity?")}</li><li>{tx("同一设置的 DFT 力和声子能否支持势模型给出的排序？", "Do matched DFT forces and phonons support the potential models?")}</li></ol>
     <div class="labtop" id="sources"><h2>{tx("文献与资料", "Sources")}</h2><span id="refcount" role="status">{len(lib)} / {len(lib)}</span></div>
     <label class="enhanced search">{q}<input type="search" id="query" placeholder="PtPb₃Bi, PFT, Graphlet…"></label><ul class="refs">{refs}</ul></section>"""
     shell(
@@ -415,13 +491,15 @@ if __name__ == "__main__":
     cover()
     family()
     coverage()
+    ranking()
+    ordering()
     bibliography()
     for lang in ("zh", "en"):
         prefix = "" if lang == "zh" else "../"
         out = docs if lang == "zh" else docs / "en"
         out.mkdir(exist_ok=True)
         home()
-        for page in ["overview"] + stems:
+        for page in ["overview", *stems, *interactive.LABS]:
             article(page)
         tracker()
     print("Built", len(list(docs.rglob("*.html"))), "pages.")

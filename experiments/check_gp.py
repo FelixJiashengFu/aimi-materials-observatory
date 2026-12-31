@@ -29,8 +29,8 @@ def compare(gp, h, s, y, train, test, kernel, noise, mean, weights, ls, signal, 
         gpytorch.likelihoods.GaussianLikelihood(),
         n_sg=11,
         map_saas_tau=None,
-        n_histogram=4,
-        data_shape=(4, 20, 2),
+        n_histogram=h.shape[1],
+        data_shape=h.shape[1:],
     ).double()
     with torch.no_grad():
         model.likelihood.noise = torch.tensor(noise, dtype=torch.float64)

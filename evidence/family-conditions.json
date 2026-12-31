@@ -1,0 +1,34 @@
+{
+  "publication": "https://doi.org/10.1021/acs.chemmater.6c01826",
+  "transcription": "https://arxiv.org/abs/2606.26258v1",
+  "origin": "Verbitsky et al. Table 1 and pp. 7, 9–13. Tables S1 and S2 for the refinement.",
+  "phase": "tetragonal P4_2/mnm, no. 136",
+  "conditions": {
+    "Tc_K": "Summary critical temperature from Table 1, also in the published abstract.",
+    "Hc2_kOe": "WHH extrapolation to zero temperature using 50% resistive drop under field, Fig. 2. The two directions are not separate samples.",
+    "magnetization": "Demagnetization-corrected ZFC and FC susceptibility at 5 Oe parallel to c, Fig. 3.",
+    "gamma_mJ_mol_K2": "Sommerfeld coefficient estimated in 50 kOe at 1.8–2.3 K.",
+    "jump": "Zero-field heat-capacity jump divided by gamma times Tc. See text on artifacts in Figs. S9–S10.",
+    "Bi_fraction": "ICP-constrained shared Bi occupancy on each mixed site. Local Pb/Bi order was not resolved."
+  },
+  "records": [
+    {
+      "element": "Au", "formula": "AuPb2.68Bi1.32", "Bi_fraction": 0.33,
+      "Tc_K": 4.9, "Hc2_parallel_kOe": 30, "Hc2_perpendicular_kOe": 25,
+      "anisotropy_reported": 1.2, "gamma_mJ_mol_K2": 12.8, "jump": 1.50,
+      "heat_figure": "Fig. 4"
+    },
+    {
+      "element": "Pd", "formula": "PdPb2Bi2", "Bi_fraction": 0.50,
+      "Tc_K": 4.2, "Hc2_parallel_kOe": 24, "Hc2_perpendicular_kOe": 19,
+      "anisotropy_reported": 1.3, "gamma_mJ_mol_K2": 12.3, "jump": 1.58,
+      "heat_figure": "Figs. S9–S10"
+    },
+    {
+      "element": "Rh", "formula": "RhPb1.48Bi2.52", "Bi_fraction": 0.63,
+      "Tc_K": 3.4, "Hc2_parallel_kOe": 22, "Hc2_perpendicular_kOe": 15,
+      "anisotropy_reported": 1.5, "gamma_mJ_mol_K2": 8.6, "jump": 1.60,
+      "heat_figure": "Figs. S9–S10"
+    }
+  ]
+}

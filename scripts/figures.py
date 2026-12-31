@@ -199,7 +199,7 @@ def cover():
         t(
             55,
             54,
-            "CORNELL AI-MI     /     INDEPENDENT RESEARCH     /     01",
+            "CORNELL AI-MI     /     INDEPENDENT RESEARCH     /     02",
             17,
             "#9ddcca",
             700,
@@ -254,8 +254,155 @@ def cover():
     save(a, "cover")
 
 
+def ranking():
+    d = data("benchmark")
+    probs = d["checkpoints"]["gp21"]["contrasts"]["observation"]["order_probabilities"]
+    a = start(
+        1140,
+        550,
+        "GP21 on Au, Pd and Rh. Dot plot of measured and predicted Tc, with six joint probabilities.",
+    )
+    a += [
+        t(42, 44, "03    /    THE RANKING TEST", 17, teal, 700),
+        t(40, 96, "Three means in order. Six plausible rankings.", 38, ink, 700),
+        line(42, 126, 1098, 126),
+        line(588, 150, 588, 456),
+        t(42, 167, "Transition temperature   /   K", 22, ink, 700),
+        t(630, 167, "Joint probability   /   %", 22, ink, 700),
+        dot(50, 203, 6.5, teal),
+        t(65, 209, "Measured", 17, slate),
+        f'<rect x="211" y="196" width="13" height="13" fill="{red}"/>',
+        t(234, 209, "GP21 mean", 17, slate),
+    ]
+
+    def x(v):
+        return 126 + 151 * (v - 2.5)
+
+    for j in range(6):
+        value = 2.5 + j * 0.5
+        a += [
+            line(x(value), 231, x(value), 428),
+            t(x(value), 456, f"{value:.1f}", 17, slate, anchor="middle"),
+        ]
+    for i, name in enumerate(["Au", "Pd", "Rh"]):
+        y = 260 + i * 69
+        v = d["family"]["gp21"]["values_K"][name]
+        ref = d["measured_K"][name]
+        a += [
+            t(42, y + 7, name, 22, ink, 700),
+            line(x(v), y, x(ref), y, "#92ada8", 3),
+            dot(x(ref), y, 7, teal),
+            t(x(ref) + 13, y + 6, f"{ref:.1f}", 17, teal, 700),
+            f'<rect x="{x(v) - 6.5}" y="{y - 6.5}" width="13" height="13" fill="{red}"/>',
+            t(x(v) - 13, y + 6, f"{v:.6f}", 17, red, 600, "end"),
+        ]
+    for i, (order, probability) in enumerate(probs.items()):
+        y = 207 + 40 * i
+        color = teal if i == 0 else "#55767d"
+        a += [
+            t(630, y + 6, order.replace(">", " > "), 17, color, 700 if i == 0 else 400),
+            line(773, y, 1004, y, light, 14),
+            line(773, y, 773 + 924 * probability, y, color, 14),
+            t(1094, y + 6, f"{100 * probability:.2f}%", 17, color, 700, "end"),
+        ]
+    a += [
+        line(927, 189, 927, 423, ink, 1.5, 'stroke-dasharray="4 4"'),
+        t(630, 455, "Dashed line = 1/6. Observed order in green.", 17, slate),
+        line(42, 481, 1098, 481),
+        t(
+            42,
+            519,
+            "Frozen GP21, including observation noise. Extra digits keep the three means distinguishable.",
+            18,
+            slate,
+        ),
+    ]
+    save(a, "ranking")
+
+
+def ordering():
+    d = data("pd-summary")
+    cell = data("pd-cell")
+    pair = d["largest_mp1_contrast_same_gp_inputs"]
+    a = start(
+        1140,
+        590,
+        "Two distinct periodic Pd4Pb8Bi8 arrangements with identical inputs to all three GP models.",
+    )
+    a += [
+        t(42, 44, "04    /    SITE ORDERING", 17, teal, 700),
+        t(40, 95, "Two arrangements with identical GP inputs", 37, ink, 700),
+        t(
+            42,
+            134,
+            "Pd₄Pb₈Bi₈   /   two layers per cell   /   a = b = 11.4966 Å   /   c = 4.0925 Å",
+            19,
+            slate,
+        ),
+        line(42, 163, 1098, 163),
+        line(570, 186, 570, 480),
+    ]
+    for j, mask in enumerate(pair["masks"]):
+        base_x = 68 + j * 548
+        a += [t(base_x - 12, 209, f"{'AB'[j]}     /     {mask:04X}", 21, ink, 700)]
+        for layer in (0, 1):
+            ox, oy, size = base_x + layer * 252, 247, 188
+            a += [
+                f'<rect x="{ox}" y="{oy}" width="{size}" height="{size}" fill="#edf2ee" stroke="#a6beb8"/>'
+            ]
+            for grid in (1, 2, 3):
+                u = size * grid / 4
+                a += [
+                    line(ox + u, oy, ox + u, oy + size, "#d1e0db"),
+                    line(ox, oy + u, ox + size, oy + u, "#d1e0db"),
+                ]
+            for i, (x, y, z) in enumerate(cell["fractional"]):
+                if z * 2 != layer:
+                    continue
+                name = "Pd" if i >= 16 else ("Bi" if mask >> i & 1 else "Pb")
+                px, py = ox + x * size, oy + (1 - y) * size
+                if name == "Pd":
+                    a += [
+                        f'<rect x="{px - 12}" y="{py - 12}" width="24" height="24" rx="3" fill="{teal}"/>'
+                    ]
+                else:
+                    a += [dot(px, py, 14, red if name == "Bi" else "#415e73")]
+                a += [t(px, py + 4, name, 11, "white", 700, "middle")]
+            a += [
+                t(
+                    ox + size / 2,
+                    473,
+                    ["z = 0", "z = ½"][layer],
+                    17,
+                    slate,
+                    anchor="middle",
+                )
+            ]
+    a += [
+        line(42, 500, 1098, 500),
+        t(
+            42,
+            537,
+            f"GP4    {pair['predictions']['gp4']:.4f} K      /      GP21    {pair['predictions']['gp21']:.4f} K      /      MP-1 energy gap    {pair['delta_meV_atom'][0]:.3f} meV per atom",
+            21,
+            ink,
+            700,
+        ),
+        t(
+            42,
+            568,
+            "Selected for the largest MP-1 contrast within a shared GP input. Fixed experimental coordinates.",
+            17,
+            slate,
+        ),
+    ]
+    save(a, "ordering")
+
+
 if __name__ == "__main__":
     out.mkdir(parents=True, exist_ok=True)
     cover()
     family()
     coverage()
+    ranking()
+    ordering()

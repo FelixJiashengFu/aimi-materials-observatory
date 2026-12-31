@@ -68,15 +68,16 @@ def snapshot():
             "https://huggingface.co/api/datasets/kilian-group/supercon-extraction"
         )["sha"],
     )
-    for arx, v in [
-        ("2510.07373", 3),
-        ("2606.10195", 1),
-        ("2606.26258", 1),
-        ("2508.16067", 2),
-        ("2601.07742", 4),
-        ("2604.04653", 1),
-        ("2611.14521", 1),
-    ]:
+    library = json.loads((root / "evidence/library.json").read_text())
+    for _, _, url, _ in library.values():
+        if not url.startswith("https://arxiv.org/abs/"):
+            continue
+        version = re.fullmatch(
+            r"https://arxiv.org/abs/([0-9]{4}\.[0-9]{4,5})v([0-9]+)", url
+        )
+        if not version:
+            raise ValueError(f"Pin an arXiv version before tracking {url}")
+        arx, v = version.groups()
         yield "arXiv " + arx, "v" + str(v), lambda x=arx: arxiv(x)
 
 
@@ -100,7 +101,7 @@ def main():
     args = parser.parse_args()
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         rows = list(pool.map(run, snapshot()))
-    date = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    date = datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds")
     if args.json:
         print(json.dumps({"checked_utc": date, "checks": rows}, indent=2))
     else:
