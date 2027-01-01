@@ -2,6 +2,8 @@
 
 **中文** · [English](README.en.md) · [打开双语研究站](https://felixjiashengfu.github.io/aimi-materials-observatory/) · [查看更新记录](TRACKING.md) · [复算实验](experiments/README.md) · [证据与引用](REFERENCES.md)
 
+<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · aimi-materials-observatory"></a>
+
 ![晶格与证据研究图。PtPb₃Bi 的局域几何、论文预测与实测值](docs/assets/cover.svg)
 
 **第二期 · 2026 年 12 月 31 日。** 一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K。沿着这条线索，研究者又找到了 Au、Pd 和 Rh 三个同族成员。模型能分清它们的先后吗？这个独立研究库跟踪 [Cornell AI‑MI 的四个公开项目](https://github.com/ai-materials-institute)，把原始论文、代码和可复算的数值放到一起。

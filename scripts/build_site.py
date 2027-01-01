@@ -174,7 +174,7 @@ def shell(key, title, description, main, extras=None):
 </head><body data-page="{key}"><a href="#content" class="skip">{tx("跳到正文", "Skip to content")}</a>
 <header><div class="wrap top"><a class="brand" href="index.html">{icon()}<span>{tx("晶格与证据", "Lattice &amp; Evidence")}<small>{tx("LATTICE &amp; EVIDENCE", "MATERIALS RESEARCH")}</small></span></a>
 <nav aria-label="{tx("主要导航", "Main")}">{links}</nav>
-<div class="tools"><a class="language" lang="{tx("en", "zh")}" href="{alt}">{tx("English", "中文")}</a>{link(git, "GitHub ↗", "repo")}</div></div></header>
+<div class="tools"><a class="language" lang="{tx("en", "zh")}" href="{alt}">{tx("English", "中文")}</a><a class="repo" href="{git}" target="_blank" rel="noopener noreferrer" aria-label="{tx("在 GitHub 上给项目点星", "Star this project on GitHub")}" title="{tx("在 GitHub 上给项目点星", "Star this project on GitHub")}"><span aria-hidden="true">★</span> GitHub<span class="star-label"> Star</span></a></div></div></header>
 <main id="content">{main}</main>
 <footer><div class="wrap footer"><div><b>Lattice &amp; Evidence</b><p>{tx("独立研究，非 Cornell 官方出版物。", "Independent research. Unaffiliated with Cornell.")}</p></div>
 <div>{link("tracking.html", tx("资料与版本", "Sources & versions"))}{link(git + "/tree/main/experiments", tx("复算手册 ↗", "Reproduce ↗"))}<a href="#content">{tx("回到顶部 ↑", "Back to top ↑")}</a></div>
@@ -334,7 +334,10 @@ def article(key):
     title = md.splitlines()[0][2:]
     if not overall:
         title = re.split(r"｜| \| ", title, maxsplit=1)[-1]
-    intro = md.split("\n\n")[3 if overall else 2].removeprefix("> ")
+    # The overview starts after the cover, irrespective of how many links precede it.
+    paragraphs = md.split("\n\n")
+    start = next(i + 1 for i, p in enumerate(paragraphs) if "](docs/assets/cover.svg)" in p) if overall else 2
+    intro = paragraphs[start].removeprefix("> ")
     if overall:
         source = md[md.index('<a id="discovery"') :]
         source = re.sub(r'<a id="([^"]+)"></a>\n', r"", source)

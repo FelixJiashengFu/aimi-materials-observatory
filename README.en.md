@@ -2,6 +2,8 @@
 
 [中文](README.md) · **English** · [Interactive research site](https://felixjiashengfu.github.io/aimi-materials-observatory/en/) · [Change log](TRACKING.md) · [Reproduce the results](experiments/README.md) · [References](REFERENCES.md)
 
+<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory#start-of-content" title="Open the repository and select Star at the top right"><img src=".github/star.svg" width="192" height="36" alt="Star on GitHub · aimi-materials-observatory"></a>
+
 ![Refined Pt neighborhood, published prediction and experimental result](docs/assets/cover.svg)
 
 **Issue 02 · 31 December 2026.** A model predicted the transition temperature of PtPb₃Bi within 0.05 K of experiment. Three compounds containing Au, Pd and Rh followed. Can a model rank them? This independent study of [four public Cornell AI‑MI projects](https://github.com/ai-materials-institute) brings the original papers, code and reproducible calculations together.
