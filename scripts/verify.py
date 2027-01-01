@@ -43,9 +43,11 @@ class Page(HTMLParser):
             key = attrs["id"]
             assert key not in self.ids, key
             self.ids.add(key)
-        for a in ("href", "src"):
+        for a in ("href", "src", "srcset"):
             if a in attrs:
                 self.urls.append(attrs[a])
+        if attrs.get("property") == "og:image":
+            self.urls.append(attrs["content"])
 
 
 def check_evidence():
@@ -221,7 +223,8 @@ def check_site():
         base / "evidence/README.md",
         *list((base / "reports").glob("*/*.md")),
     ]:
-        for url in re.findall(r"\]\(([^)]+)\)", f.read_text()):
+        text = f.read_text()
+        for url in re.findall(r"\]\(([^)]+)\)", text) + re.findall(r'(?:href|src|srcset)="([^"]+)"', text):
             visit(f, url)
     print(
         f"{len(pages)} pages, {checks} local links and targets, {sum(p.math for p in pages.values())} equations."
@@ -243,7 +246,7 @@ def rebuild():
         assets = test / "docs/assets"
         assets.mkdir(parents=True)
         for source in (docs / "assets").iterdir():
-            if source.suffix in [".css", ".js"] and not source.name.startswith("."):
+            if source.suffix in [".css", ".js", ".png"] and not source.name.startswith("."):
                 shutil.copy2(source, assets / source.name)
         subprocess.run([sys.executable, "scripts/build_site.py"], cwd=test, check=True)
 

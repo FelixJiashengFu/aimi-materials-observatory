@@ -42,7 +42,7 @@ Subtract GP4 absolute error from GP21 absolute error on each row. Errors fall on
 
 ## 04 Rank and resolution
 
-![Means and measurements for three members, with the probabilities of all six rankings](../../docs/assets/ranking.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/ranking-dark.svg"><img src="../../docs/assets/ranking.svg" alt="Means and measurements for three members, with the probabilities of all six rankings" width="960"></picture>
 
 | Member | Measured / K | GP4 / K | GP21 / K | GP21 observation SD / K |
 |---|---:|---:|---:|---:|

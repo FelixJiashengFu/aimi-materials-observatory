@@ -6,6 +6,22 @@ const tr=(a,b)=>zh?a:b;
 const data=JSON.parse($('#evidence').textContent);
 const page=document.body.dataset.page;
 document.body.classList.add('ready');
+const themeButton=$('.theme'),systemDark=matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(){
+  const chosen=document.documentElement.dataset.theme,dark=chosen?chosen==='dark':systemDark.matches;
+  themeButton.setAttribute('aria-pressed',String(dark));
+  all('picture source').forEach(s=>{s.media=chosen?(dark?'all':'not all'):'(prefers-color-scheme: dark)'});
+}
+themeButton.addEventListener('click',()=>{
+  const next=themeButton.getAttribute('aria-pressed')==='true'?'light':'dark',root=document.documentElement;
+  // Choosing what the system already shows returns the page to following the system.
+  const follow=(next==='dark')===systemDark.matches;
+  if(follow)delete root.dataset.theme;else root.dataset.theme=next;
+  try{if(follow)localStorage.removeItem('theme');else localStorage.setItem('theme',next)}catch{}
+  applyTheme();
+});
+systemDark.addEventListener('change',applyTheme);
+applyTheme();
 const other=$('.language');
 const alternate=other.getAttribute('href');
 function updateHash(){

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="484" viewBox="0 0 960 484" role="img"><title>Follow-ups span 1.50 K in the lab and 0.106 K in the model</title>
+<rect x="0" y="0" width="960" height="484" fill="#10212a" />
+<text x="40" y="58" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="29" font-weight="700" text-anchor="start">Follow-ups span 1.50 K in the lab and 0.106 K in the model</text>
+<circle cx="49" cy="97" r="8" fill="#2fa386" stroke="#10212a" stroke-width="2"/>
+<text x="66" y="103" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" text-anchor="start">Measured</text>
+<rect x="164" y="90" width="14" height="14" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<text x="188" y="103" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" text-anchor="start">Four-channel GP</text>
+<line x1="206" y1="150" x2="206" y2="390" stroke="#243d47" stroke-width="1.5" />
+<text x="206" y="418" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="middle">2.5</text>
+<line x1="344" y1="150" x2="344" y2="390" stroke="#243d47" stroke-width="1.5" />
+<text x="344" y="418" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="middle">3.0</text>
+<line x1="482" y1="150" x2="482" y2="390" stroke="#243d47" stroke-width="1.5" />
+<text x="482" y="418" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="middle">3.5</text>
+<line x1="620" y1="150" x2="620" y2="390" stroke="#243d47" stroke-width="1.5" />
+<text x="620" y="418" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="middle">4.0</text>
+<line x1="758" y1="150" x2="758" y2="390" stroke="#243d47" stroke-width="1.5" />
+<text x="758" y="418" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="middle">4.5</text>
+<line x1="896" y1="150" x2="896" y2="390" stroke="#243d47" stroke-width="1.5" />
+<text x="896" y="418" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="middle">5.0 K</text>
+<line x1="334.38" y1="142" x2="334.38" y2="390" stroke="#a9bec1" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="334.38" y="134" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">Constant mean 2.965</text>
+<text x="40" y="188" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" text-anchor="start">Pt</text>
+<text x="84" y="187" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">parent</text>
+<line x1="325.75" y1="180" x2="338.48" y2="180" stroke="#3c5862" stroke-width="3" />
+<rect x="318.75" y="173" width="14" height="14" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="338.48" cy="180" r="8" fill="#2fa386" stroke="#10212a" stroke-width="2"/>
+<text x="309.75" y="186" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="500" text-anchor="end">2.934</text>
+<text x="354.48" y="186" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" text-anchor="start">2.98</text>
+<text x="40" y="248" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" text-anchor="start">Au</text>
+<text x="84" y="247" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">follow-up</text>
+<line x1="326.2" y1="240" x2="868.4" y2="240" stroke="#3c5862" stroke-width="3" />
+<rect x="319.2" y="233" width="14" height="14" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="868.4" cy="240" r="8" fill="#2fa386" stroke="#10212a" stroke-width="2"/>
+<text x="310.2" y="246" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="500" text-anchor="end">2.935</text>
+<text x="884.4" y="246" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" text-anchor="start">4.9</text>
+<text x="40" y="308" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" text-anchor="start">Pd</text>
+<text x="84" y="307" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">follow-up</text>
+<line x1="301.95" y1="300" x2="675.2" y2="300" stroke="#3c5862" stroke-width="3" />
+<rect x="294.95" y="293" width="14" height="14" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="675.2" cy="300" r="8" fill="#2fa386" stroke="#10212a" stroke-width="2"/>
+<text x="285.95" y="306" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="500" text-anchor="end">2.848</text>
+<text x="691.2" y="306" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" text-anchor="start">4.2</text>
+<text x="40" y="368" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="700" text-anchor="start">Rh</text>
+<text x="84" y="367" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">follow-up</text>
+<line x1="331.09" y1="360" x2="454.4" y2="360" stroke="#3c5862" stroke-width="3" />
+<rect x="324.09" y="353" width="14" height="14" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="454.4" cy="360" r="8" fill="#2fa386" stroke="#10212a" stroke-width="2"/>
+<text x="315.09" y="366" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="500" text-anchor="end">2.953</text>
+<text x="470.4" y="366" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" text-anchor="start">3.4</text>
+<text x="40" y="458" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">Point estimates on post-synthesis structures. Fixed parameters, predictive SD near 5 K.</text>
+</svg>

@@ -1,0 +1,21 @@
+name: Verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install Pandoc
+        run: |
+          curl -sSfLo "$RUNNER_TEMP/pandoc.deb" https://github.com/jgm/pandoc/releases/download/3.8/pandoc-3.8-1-amd64.deb
+          sudo dpkg -i "$RUNNER_TEMP/pandoc.deb"
+      - name: Check evidence, links and language parity, then rebuild every page
+        run: python3 scripts/verify.py --rebuild

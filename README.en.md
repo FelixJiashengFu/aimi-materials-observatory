@@ -2,9 +2,9 @@
 
 [中文](README.md) · **English** · [Interactive research site](https://felixjiashengfu.github.io/aimi-materials-observatory/en/) · [Change log](TRACKING.md) · [Reproduce the results](experiments/README.md) · [References](REFERENCES.md)
 
-<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory#start-of-content" title="Open the repository and select Star at the top right"><img src=".github/star.svg" width="192" height="36" alt="Star on GitHub · aimi-materials-observatory"></a>
+[![Lattice and Evidence. PtPb₃Bi published at 2.93 K, measured at 2.98 K and recomputed at 2.934 K, beside the nine neighbors of Pt](docs/assets/cover.svg)](https://felixjiashengfu.github.io/aimi-materials-observatory/en/)
 
-![Refined Pt neighborhood, published prediction and experimental result](docs/assets/cover.svg)
+<a href="https://felixjiashengfu.github.io/aimi-materials-observatory/en/"><img src=".github/site.svg" width="172" height="36" alt="Open the study site"></a> <a href="https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html"><img src=".github/lab.svg" width="124" height="36" alt="Swap atoms"></a> <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory#start-of-content" title="Open the repository and select Star at the top right"><img src=".github/star.svg" width="192" height="36" alt="Star on GitHub · aimi-materials-observatory"></a>
 
 **Issue 02 · 31 December 2026.** A model predicted the transition temperature of PtPb₃Bi within 0.05 K of experiment. Three compounds containing Au, Pd and Rh followed. Can a model rank them? This independent study of [four public Cornell AI‑MI projects](https://github.com/ai-materials-institute) brings the original papers, code and reproducible calculations together.
 
@@ -12,12 +12,27 @@
 
 > Curated independently by Jiasheng Fu. No affiliation with Cornell, AI‑MI or the original authors is implied. The site distinguishes author measurements, author predictions, our calculations and proposals. Sources were checked through 2026-12-31. We did not synthesize crystals, perform low-temperature measurements or retrain a foundation model.
 
-## New experiments
+## Four questions, four answers
 
-| Try it | Research notes | Interactive pages |
+| Question | What the recalculation shows | Evidence |
 |---|---|---|
-| Swap Pb and Bi among 12,870 assignments and compare three potentials on 1,674 symmetry-distinct representatives | [中文](reports/zh/ordering.md) · [English](reports/en/ordering.md) | [Site ordering](https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html) · [中文](https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html) |
-| Inspect six rankings, seven methods and interval widths across 865 held-out rows | [中文](reports/zh/benchmark.md) · [English](reports/en/benchmark.md) | [Model comparison](https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html) · [中文](https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html) |
+| After the PtPb₃Bi hit, can the four-channel model separate three relatives? | Measurements span 1.50 K, the model spans **0.106 K** and gets the order wrong | [Family test](#family) |
+| With 21 channels the order is right. Is the model confident? | The measured order has **19.13%** probability, its exact reverse 19.06% | [Ranking probabilities](reports/en/benchmark.md) |
+| Can the models tell when Pb and Bi trade places? | 1,674 inequivalent arrangements give only **222** distinct input sets | [Site ordering](reports/en/ordering.md) |
+| Do nominal 95% intervals cover 95%? | 71.8% overall and **45.8%** for predictions above 10 K | [Interval calibration](#intervals) |
+
+## Two experiments to try
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/preview/ordering-en-dark.webp"><img src=".github/preview/ordering-en-light.webp" alt="Site-ordering lab with two cell layers and the readings of three models" width="480"></picture></a></td>
+<td width="50%" valign="top"><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/preview/benchmark-en-dark.webp"><img src=".github/preview/benchmark-en-light.webp" alt="Model comparison lab with measured and predicted temperatures and six ranking probabilities" width="480"></picture></a></td>
+</tr>
+<tr>
+<td valign="top"><b>Can the model see a two-atom swap?</b><br>Trade Pb and Bi among 12,870 assignments and compare three potentials on 1,674 symmetry-distinct representatives.<br><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html">Open the lab</a> · <a href="reports/en/ordering.md">Research notes</a></td>
+<td valign="top"><b>How much confidence does a correct ranking deserve?</b><br>Inspect six rankings, seven methods and interval widths across 865 held-out rows.<br><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html">Open the lab</a> · <a href="reports/en/benchmark.md">Research notes</a></td>
+</tr>
+</table>
 
 [Offline reading and export](site/README.md) · [Four-page brief source](site/brief.typ) · [Data dictionary](evidence/README.md) · [Version snapshot](evidence/updates-2026-12-31.json)
 
@@ -145,7 +160,7 @@ On reduced problems the double-precision calculation agrees with upstream GPyTor
 <a id="family"></a>
 ## 06 After Pt, which member has the highest transition?
 
-![Four experiments and retrospective reconstructions with a constant reference](docs/assets/family.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/family-dark.svg"><img src="docs/assets/family.svg" alt="Four experiments and retrospective reconstructions with a constant reference" width="960"></picture>
 
 Green dots are [Pt measurements](https://doi.org/10.1038/s41563-026-02819-9) and the [Au, Pd and Rh results](https://doi.org/10.1021/acs.chemmater.6c01826). Orange squares are retrospective calculations using the [refined coordinates and occupancies](https://arxiv.org/abs/2606.26258v1). The measured temperatures of the three follow-ups were withheld from the prediction calculations.
 
@@ -164,13 +179,13 @@ Green dots are [Pt measurements](https://doi.org/10.1038/s41563-026-02819-9) and
 
 ### Follow-up 02. Can the model resolve two temperatures?
 
-![GP21 versus measurement and probabilities for the six possible orders](docs/assets/ranking.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/ranking-dark.svg"><img src="docs/assets/ranking.svg" alt="GP21 versus measurement and probabilities for the six possible orders" width="960"></picture>
 
 The [second regressor on the same split](reports/en/benchmark.md) puts Au, Pd and Rh at 3.209475, 3.209200 and 3.192100 K. The mean Au−Pd gap is only 0.000276 K, with about 50.001% probability of a positive gap. The trivariate distribution assigns the observed order 19.13% and its exact reverse 19.06%. The extra digits let readers audit the ordering. [Covariance and all six rankings](evidence/benchmark.json)
 
 ### Swap Pb and Bi at fixed composition
 
-![Layer maps and model outputs for two symmetry-distinct arrangements](docs/assets/ordering.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/ordering-dark.svg"><img src="docs/assets/ordering.svg" alt="Layer maps and model outputs for two symmetry-distinct arrangements" width="960"></picture>
 
 The [ordering study](reports/en/ordering.md) covers every assignment of eight Pb and eight Bi atoms within the fixed 20-site cell. Each assignment receives its own pair histograms and symmetry features. Each of three potentials evaluates 1,674 distinct representatives and relaxes the original 12 draws plus two arrangements retaining parent symmetry at fixed lattice vectors. The 1,674 representatives reduce to just **222** distinct combinations of GP inputs. Arrangements 5369 and 4D99 match on both regressors and the classifier, yet differ in MP‑1 energy by 11.547 meV/atom. We selected this extreme contrast. It cannot estimate how common the effect is.
 
@@ -179,7 +194,7 @@ The [ordering study](reports/en/ordering.md) covers every assignment of eight Pb
 <a id="intervals"></a>
 ## 07 Uncertainty where ranking matters most
 
-![Empirical versus nominal coverage by predicted temperature](docs/assets/coverage.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/coverage-dark.svg"><img src="docs/assets/coverage.svg" alt="Empirical versus nominal coverage by predicted temperature" width="960"></picture>
 
 We compared noisy Gaussian predictive intervals with observed values. At nominal 95%, only **621 of 865, or 71.8%**, were covered. A 4,000-replicate bootstrap over the 557 element sets in the test sample gave the 2.5th and 97.5th percentiles of coverage as 67.6% and 76.0%.
 
@@ -263,4 +278,4 @@ The first Python command checks the evidence, parallel reports, links and pages 
 | Review questions and dated records | [Research log](TRACKING.md) · [Live check](https://felixjiashengfu.github.io/aimi-materials-observatory/en/tracking.html) |
 | Rebuilding and offline reading | [Build notes](site/README.md) · [中文](docs/index.html) · [English](docs/en/index.html) |
 
-Credit remains with the [upstream projects](https://github.com/ai-materials-institute) and authors. This repository distributes independent analysis, scripts, derived statistics and geometry reconstructed from published tables. Restricted ICSD files, articles, checkpoints and API credentials are excluded. Cite original measurements at source and include the revision and date when citing these analyses.
+Credit remains with the [upstream projects](https://github.com/ai-materials-institute) and authors. This repository distributes independent analysis, scripts, derived statistics and geometry reconstructed from published tables. Restricted ICSD files, articles, checkpoints and API credentials are excluded. Cite original measurements at source and include the revision and date when citing these analyses, using [CITATION.cff](CITATION.cff).

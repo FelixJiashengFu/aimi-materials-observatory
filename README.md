@@ -2,9 +2,9 @@
 
 **中文** · [English](README.en.md) · [打开双语研究站](https://felixjiashengfu.github.io/aimi-materials-observatory/) · [查看更新记录](TRACKING.md) · [复算实验](experiments/README.md) · [证据与引用](REFERENCES.md)
 
-<a href="https://github.com/FelixJiashengFu/aimi-materials-observatory#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · aimi-materials-observatory"></a>
+[![晶格与证据。PtPb₃Bi 的论文预测 2.93 K、样品实测 2.98 K 与公开权重回算 2.934 K，右侧是 Pt 周围的九个近邻](docs/assets/cover-zh.svg)](https://felixjiashengfu.github.io/aimi-materials-observatory/)
 
-![晶格与证据研究图。PtPb₃Bi 的局域几何、论文预测与实测值](docs/assets/cover.svg)
+<a href="https://felixjiashengfu.github.io/aimi-materials-observatory/"><img src=".github/site-zh.svg" width="132" height="36" alt="打开研究站"></a> <a href="https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html"><img src=".github/lab-zh.svg" width="146" height="36" alt="动手交换原子"></a> <a href="https://github.com/FelixJiashengFu/aimi-materials-observatory#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · aimi-materials-observatory"></a>
 
 **第二期 · 2026 年 12 月 31 日。** 一个模型把 PtPb₃Bi 的超导转变温度预测到与实验仅差 0.05 K。沿着这条线索，研究者又找到了 Au、Pd 和 Rh 三个同族成员。模型能分清它们的先后吗？这个独立研究库跟踪 [Cornell AI‑MI 的四个公开项目](https://github.com/ai-materials-institute)，把原始论文、代码和可复算的数值放到一起。
 
@@ -12,12 +12,27 @@
 
 > 本文由 Jiasheng Fu 的独立研究库维护，与 Cornell、AI‑MI 和原项目作者无隶属关系。文中区分论文测量、作者预测、本站计算和研究建议。文献和代码核查截至 2026-12-31。本站没有合成样品，未进行低温测量，也没有重新训练基础模型。
 
-## 本期新增实验
+## 四个问题，四个答案
 
-| 你可以动手做什么 | 双语研究记录 | 交互页 |
+| 问题 | 复算结果 | 依据 |
 |---|---|---|
-| 交换 Pb 和 Bi，查看 12,870 种排布、1,674 个对称不等价代表和三套势模型的能量 | [中文](reports/zh/ordering.md) · [English](reports/en/ordering.md) | [原子排布](https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html) · [EN](https://felixjiashengfu.github.io/aimi-materials-observatory/en/ordering.html) |
-| 比较六种排序、七种预测方法、865 条留出记录及区间宽度 | [中文](reports/zh/benchmark.md) · [English](reports/en/benchmark.md) | [模型对照](https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html) · [EN](https://felixjiashengfu.github.io/aimi-materials-observatory/en/benchmark.html) |
+| 命中 PtPb₃Bi 后，四通道模型能分清三个同族成员吗？ | 实测相差 1.50 K，模型只拉开 **0.106 K**，顺序也不对 | [同族检验](#family) |
+| 换成 21 通道，顺序排对了，模型有把握吗？ | 实测顺序的概率只有 **19.13%**，完全相反的顺序有 19.06% | [排序概率](reports/zh/benchmark.md) |
+| 交换铅和铋，模型看得出来吗？ | 1,674 种不等价排布，模型输入只有 **222** 种组合 | [原子排布](reports/zh/ordering.md) |
+| 名义 95% 的区间，真的覆盖 95% 吗？ | 总体 71.8%，预测超过 10 K 时只有 **45.8%** | [区间校准](#intervals) |
+
+## 两个可以动手的实验
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/preview/ordering-zh-dark.webp"><img src=".github/preview/ordering-zh-light.webp" alt="原子排布实验。左侧是两层晶胞，右侧是三套模型的读数" width="480"></picture></a></td>
+<td width="50%" valign="top"><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/preview/benchmark-zh-dark.webp"><img src=".github/preview/benchmark-zh-light.webp" alt="模型对照实验。左侧是实测与均值，右侧是六种排序的概率" width="480"></picture></a></td>
+</tr>
+<tr>
+<td valign="top"><b>换两个原子，模型能看出来吗？</b><br>交换 Pb 和 Bi，查看 12,870 种排布、1,674 个对称不等价代表和三套势模型的能量。<br><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/ordering.html">打开实验</a> · <a href="reports/zh/ordering.md">研究记录</a></td>
+<td valign="top"><b>顺序排对了，模型有把握吗？</b><br>比较六种排序、七种预测方法、865 条留出记录及区间宽度。<br><a href="https://felixjiashengfu.github.io/aimi-materials-observatory/benchmark.html">打开实验</a> · <a href="reports/zh/benchmark.md">研究记录</a></td>
+</tr>
+</table>
 
 [离线阅读与导出](site/README.md) · [四页简报源文件](site/brief.typ) · [数据字典](evidence/README.md) · [本期版本快照](evidence/updates-2026-12-31.json)
 
@@ -145,7 +160,7 @@ $$
 <a id="family"></a>
 ## 06 核心实验｜命中 Pt 后，接下来三种谁最高
 
-![四种同族材料的测量与重算。虚线为常数均值](docs/assets/family.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/family-zh-dark.svg"><img src="docs/assets/family-zh.svg" alt="四种同族材料的测量与重算。虚线为常数均值" width="960"></picture>
 
 图中绿色圆点来自 [Pt 的测量](https://doi.org/10.1038/s41563-026-02819-9) 和 [Au、Pd、Rh 同族实验](https://doi.org/10.1021/acs.chemmater.6c01826)，橙色方块来自固定权重的回顾性计算。后者使用 [精修占位及坐标](https://arxiv.org/abs/2606.26258v1)，没有把三个实验温度输入预测器。
 
@@ -164,13 +179,13 @@ $$
 
 ### 跟进 02　预测均值排对了，能分辨出两个温度吗？
 
-![GP21 对照实测值和六种排序的联合概率](docs/assets/ranking.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/ranking-zh-dark.svg"><img src="docs/assets/ranking-zh.svg" alt="GP21 对照实测值和六种排序的联合概率" width="960"></picture>
 
 [同一划分下的第二套回归器](reports/zh/benchmark.md) 把 Au、Pd、Rh 分别预测为 3.209475、3.209200 和 3.192100 K。Au−Pd 的均值只有 0.000276 K，模型给这个差值大于零的概率约 50.001%。三元联合分布中，实测顺序占 19.13%，完全相反的顺序占 19.06%。多列几位小数只为让排序可复核。[协方差和六种排列](evidence/benchmark.json)
 
 ### 交换铅铋位点，固定化学式
 
-![两个对称不等价排布的分层晶胞与固定模型结果](docs/assets/ordering.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/ordering-zh-dark.svg"><img src="docs/assets/ordering-zh.svg" alt="两个对称不等价排布的分层晶胞与固定模型结果" width="960"></picture>
 
 [排布实验](reports/zh/ordering.md) 检查了固定 20 原子晶胞中的全部 8 Pb、8 Bi 分配。每一种都独立生成二阶直方图和对称性向量。三套势模型各算 1,674 个不等价代表，并对原来的 12 种抽样和两种保留母相对称性的排布做固定晶胞弛豫。1,674 个代表在三套 GP 输入中只留下 **222** 种不同的输入组合。图中 5369 和 4D99 的 GP 输入分别相同，MP‑1 单点能却相差 11.547 meV/原子。此例按最大能量差挑选，不能用来估计这种现象有多常见。
 
@@ -179,7 +194,7 @@ $$
 <a id="intervals"></a>
 ## 07 预测区间｜最想优先测试的样本，误差却更难控制
 
-![865 条观测的名义覆盖率和经验覆盖率，按预测温度分组](docs/assets/coverage.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/coverage-zh-dark.svg"><img src="docs/assets/coverage-zh.svg" alt="865 条观测的名义覆盖率和经验覆盖率，按预测温度分组" width="960"></picture>
 
 对每条留出观测，取含噪声的高斯预测区间。若名义 95% 具有良好校准，许多同类样本中应约有 95% 被区间覆盖。固定权重的 865 条测试样本中只有 **621 条，71.8%**。按 557 个元素集合做 4,000 次有放回重采样，覆盖率的 2.5% 与 97.5% 分位为 67.6% 和 76.0%。
 
@@ -263,4 +278,4 @@ python3 scripts/check_updates.py
 | 后续线索、验证清单、按日期追加记录 | [跟进日志](TRACKING.md) · [线上状态](https://felixjiashengfu.github.io/aimi-materials-observatory/tracking.html) |
 | 重建网页与离线阅读 | [构建说明](site/README.md) · [中文入口](docs/index.html) · [英文入口](docs/en/index.html) |
 
-[上游项目](https://github.com/ai-materials-institute) 和各论文的作者保留各自成果的署名与权利。本库仅收录独立撰写的分析、复算脚本、派生统计和根据公开表格重建的几何。受限 ICSD 文件、整篇论文、模型权重和 API 凭据均不随库分发。引用实验结果请优先引用原文，引用本库新增分析时请注明提交版本与日期。
+[上游项目](https://github.com/ai-materials-institute) 和各论文的作者保留各自成果的署名与权利。本库仅收录独立撰写的分析、复算脚本、派生统计和根据公开表格重建的几何。受限 ICSD 文件、整篇论文、模型权重和 API 凭据均不随库分发。引用实验结果请优先引用原文，引用本库新增分析时请注明提交版本与日期，条目见 [CITATION.cff](CITATION.cff)。

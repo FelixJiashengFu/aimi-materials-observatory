@@ -98,7 +98,7 @@ Pb2 的两条向量约为 (2.7861, −0.9659, 0) 和 (−0.9659, 2.7861, 0) Å�
 
 [Verbitsky 等的测量](https://doi.org/10.1021/acs.chemmater.6c01826) 结合电阻、磁性和比热。按 [公开表 S1–S2](https://arxiv.org/abs/2606.26258v1) 的精修混占重建，保留 Pb/Bi 占位平均，未改动公开参数。以下为回顾性比较。
 
-![同族材料的实验值与独立回算](../../docs/assets/family.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/family-zh-dark.svg"><img src="../../docs/assets/family-zh.svg" alt="同族材料的实验值与独立回算" width="960"></picture>
 
 | 中心元素与结构 | 分类分数 | 回算 / K | 实测 / K |
 |---|---:|---:|---:|
@@ -115,7 +115,7 @@ Pb2 的两条向量约为 (2.7861, −0.9659, 0) 和 (−0.9659, 2.7861, 0) Å�
 
 [名义覆盖曲线](../../evidence/gp.json) 用观测预测分布的中心区间。下表的分组阈值作用于预测均值。元素组合指不计化学计量的元素集合，与晶体家族不等价。
 
-![名义覆盖与实际覆盖](../../docs/assets/coverage.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/coverage-zh-dark.svg"><img src="../../docs/assets/coverage-zh.svg" alt="名义覆盖与实际覆盖" width="960"></picture>
 
 | 原测试集的切片 | n | MAE / K | 落入名义 95% 区间 |
 |---|---:|---:|---:|

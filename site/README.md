@@ -6,14 +6,26 @@ Open [the Chinese page](../docs/index.html) or [the English edition](../docs/en/
 
 ## Build
 
-The published static source is `main:/docs`. Python 3.11+ and Pandoc 3.15 were used to build the site. Equations are rendered as native MathML. The SVG figures are generated directly from numerical evidence. No runtime CDN, analytics or third-party font is required.
+The published static source is `main:/docs`. Python 3.11+ and Pandoc 3.8 or newer build the site, and both tested releases (3.8 and 3.15) give identical pages. Equations are rendered as native MathML. The SVG figures are generated directly from numerical evidence. No runtime CDN, analytics or third-party font is required.
 
 ```bash
 python3 scripts/build_site.py
 python3 scripts/verify.py --rebuild
 ```
 
-Edit the two READMEs, files under `reports/`, and reviewed evidence. Site layout lives in `scripts/build_site.py` and `scripts/interactive.py`. The experiment pages share `study.css` and `study.js` and load one study script each. CSS and browser code live in `docs/assets/site.css` and `docs/assets/site.js`. The generator also rebuilds `REFERENCES.md` and the data figures. Re-run the checks before a publication.
+Edit the two READMEs, files under `reports/`, and reviewed evidence. Site layout lives in `scripts/build_site.py` and `scripts/interactive.py`. The experiment pages share `study.css` and `study.js` and load one study script each. CSS and browser code live in `docs/assets/site.css` and `docs/assets/site.js`. The generator also rebuilds `REFERENCES.md` and the data figures. Re-run the checks before a publication. GitHub Actions repeats them on every push to `main` and on pull requests.
+
+## Colors and figures
+
+The page follows the system color scheme. The header button overrides it and remembers the choice in the browser. Every color is a token at the top of `site.css`, and each has one job. A green circle is a measurement, an orange square is a prediction, and gray bars give context.
+
+`scripts/figures.py` writes each data figure for two languages and two color schemes, for example `family-zh-dark.svg`. Use a `<picture>` element in Markdown so that GitHub and the site pick the matching version. `scripts/glances.py` draws the small charts on the home page from the same evidence.
+
+The share card and the README screenshots are raster files. Refresh them after a visual change with the browser packages described below:
+
+```bash
+NODE_PATH="$PWD/local/browser/node_modules" node site/render-images.cjs
+```
 
 ## Interaction checks
 
@@ -40,7 +52,7 @@ local/browser/node_modules/.bin/playwright install chromium
 NODE_PATH="$PWD/local/browser/node_modules" node site/check-browser.cjs
 ```
 
-Set `DOC_ROOT` to the exported reader path to test that version instead. Set `QA_DIR` to a temporary directory to retain test screenshots and CSV/CIF downloads. The suite loads 18 pages at 320, 390, 768, 1024 and 1440 CSS pixels. It checks keyboard controls, invalid composition rejection, undo, the matched input pair, classification cutoff, language switching, downloads, static fallbacks, DOI search, and an intentionally inconclusive mocked version query. Accessibility runs use a local test origin backed by the same files so the scanner can inspect stylesheets. The live comparison is a separate request through `scripts/check_updates.py`.
+Set `DOC_ROOT` to the exported reader path to test that version instead. Set `WIDTHS=1440,390` to check only some widths. Set `QA_DIR` to a temporary directory to retain test screenshots and CSV/CIF downloads. The suite loads 18 pages at 320, 390, 768, 1024 and 1440 CSS pixels. It checks keyboard controls, invalid composition rejection, undo, the matched input pair, classification cutoff, language switching, downloads, static fallbacks, DOI search, and an intentionally inconclusive mocked version query. Accessibility runs cover both color schemes and use a local test origin backed by the same files so the scanner can inspect stylesheets. The live comparison is a separate request through `scripts/check_updates.py`.
 
 ## 中文简报 / Chinese print edition
 

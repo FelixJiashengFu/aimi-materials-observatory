@@ -1,124 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="590" viewBox="0 0 1140 590" role="img"><title>Two distinct periodic Pd4Pb8Bi8 arrangements with identical inputs to all three GP models.</title><rect width="1140" height="590" fill="#fcfcf8"/>
-<text x="42" y="44" fill="#006958" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">04    /    SITE ORDERING</text>
-<text x="40" y="95" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" text-anchor="start">Two arrangements with identical GP inputs</text>
-<text x="42" y="134" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Pd₄Pb₈Bi₈   /   two layers per cell   /   a = b = 11.4966 Å   /   c = 4.0925 Å</text>
-<line x1="42" y1="163" x2="1098" y2="163" stroke="#e5ecea" stroke-width="1" />
-<line x1="570" y1="186" x2="570" y2="480" stroke="#e5ecea" stroke-width="1" />
-<text x="56" y="209" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">A     /     5369</text>
-<rect x="68" y="247" width="188" height="188" fill="#edf2ee" stroke="#a6beb8"/>
-<line x1="115.0" y1="247" x2="115.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="68" y1="294.0" x2="256" y2="294.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="162.0" y1="247" x2="162.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="68" y1="341.0" x2="256" y2="341.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="209.0" y1="247" x2="209.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="68" y1="388.0" x2="256" y2="388.0" stroke="#d1e0db" stroke-width="1" />
-<circle cx="217.00316" cy="285.99684" r="14" fill="#415e73"/>
-<text x="217.00316" y="289.99684" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="106.99683999999999" cy="396.00316" r="14" fill="#415e73"/>
-<text x="106.99683999999999" y="400.00316" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="237.14360000000002" cy="416.1436" r="14" fill="#b7401c"/>
-<text x="237.14360000000002" y="420.1436" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="86.85640000000001" cy="265.8564" r="14" fill="#b7401c"/>
-<text x="86.85640000000001" y="269.8564" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="161.83832" cy="279.03332" r="14" fill="#b7401c"/>
-<text x="161.83832" y="283.03332" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="162.16168" cy="402.96668" r="14" fill="#415e73"/>
-<text x="162.16168" y="406.96668" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="223.96668" cy="341.16168000000005" r="14" fill="#b7401c"/>
-<text x="223.96668" y="345.16168000000005" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="100.03332" cy="340.83832" r="14" fill="#415e73"/>
-<text x="100.03332" y="344.83832" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<rect x="133.58195999999998" y="312.58196" width="24" height="24" rx="3" fill="#006958"/>
-<text x="145.58195999999998" y="328.58196" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<rect x="166.41804000000002" y="345.41804" width="24" height="24" rx="3" fill="#006958"/>
-<text x="178.41804000000002" y="361.41804" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<text x="162.0" y="473" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">z = 0</text>
-<rect x="320" y="247" width="188" height="188" fill="#edf2ee" stroke="#a6beb8"/>
-<line x1="367.0" y1="247" x2="367.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="320" y1="294.0" x2="508" y2="294.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="414.0" y1="247" x2="414.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="320" y1="341.0" x2="508" y2="341.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="461.0" y1="247" x2="461.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="320" y1="388.0" x2="508" y2="388.0" stroke="#d1e0db" stroke-width="1" />
-<circle cx="375.00316" cy="302.00316" r="14" fill="#b7401c"/>
-<text x="375.00316" y="306.00316" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="452.99684" cy="379.99684" r="14" fill="#b7401c"/>
-<text x="452.99684" y="383.99684" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="432.8564" cy="322.1436" r="14" fill="#415e73"/>
-<text x="432.8564" y="326.1436" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="395.1436" cy="359.8564" r="14" fill="#415e73"/>
-<text x="395.1436" y="363.8564" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="446.03332" cy="247.16168" r="14" fill="#b7401c"/>
-<text x="446.03332" y="251.16168" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="320.16168" cy="373.03332" r="14" fill="#415e73"/>
-<text x="320.16168" y="377.03332" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="381.96668" cy="434.83832" r="14" fill="#415e73"/>
-<text x="381.96668" y="438.83832" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="507.83832" cy="308.96668" r="14" fill="#b7401c"/>
-<text x="507.83832" y="312.96668" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<rect x="479.58196" y="251.41804000000002" width="24" height="24" rx="3" fill="#006958"/>
-<text x="491.58196" y="267.41804" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<rect x="324.41804" y="406.58196" width="24" height="24" rx="3" fill="#006958"/>
-<text x="336.41804" y="422.58196" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<text x="414.0" y="473" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">z = ½</text>
-<text x="604" y="209" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">B     /     4D99</text>
-<rect x="616" y="247" width="188" height="188" fill="#edf2ee" stroke="#a6beb8"/>
-<line x1="663.0" y1="247" x2="663.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="616" y1="294.0" x2="804" y2="294.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="710.0" y1="247" x2="710.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="616" y1="341.0" x2="804" y2="341.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="757.0" y1="247" x2="757.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="616" y1="388.0" x2="804" y2="388.0" stroke="#d1e0db" stroke-width="1" />
-<circle cx="765.00316" cy="285.99684" r="14" fill="#415e73"/>
-<text x="765.00316" y="289.99684" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="654.99684" cy="396.00316" r="14" fill="#415e73"/>
-<text x="654.99684" y="400.00316" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="785.1436" cy="416.1436" r="14" fill="#415e73"/>
-<text x="785.1436" y="420.1436" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="634.8564" cy="265.8564" r="14" fill="#415e73"/>
-<text x="634.8564" y="269.8564" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="709.83832" cy="279.03332" r="14" fill="#b7401c"/>
-<text x="709.83832" y="283.03332" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="710.1616799999999" cy="402.96668" r="14" fill="#415e73"/>
-<text x="710.1616799999999" y="406.96668" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="771.96668" cy="341.16168000000005" r="14" fill="#b7401c"/>
-<text x="771.96668" y="345.16168000000005" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="648.03332" cy="340.83832" r="14" fill="#415e73"/>
-<text x="648.03332" y="344.83832" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<rect x="681.58196" y="312.58196" width="24" height="24" rx="3" fill="#006958"/>
-<text x="693.58196" y="328.58196" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<rect x="714.41804" y="345.41804" width="24" height="24" rx="3" fill="#006958"/>
-<text x="726.41804" y="361.41804" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<text x="710.0" y="473" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">z = 0</text>
-<rect x="868" y="247" width="188" height="188" fill="#edf2ee" stroke="#a6beb8"/>
-<line x1="915.0" y1="247" x2="915.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="868" y1="294.0" x2="1056" y2="294.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="962.0" y1="247" x2="962.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="868" y1="341.0" x2="1056" y2="341.0" stroke="#d1e0db" stroke-width="1" />
-<line x1="1009.0" y1="247" x2="1009.0" y2="435" stroke="#d1e0db" stroke-width="1" />
-<line x1="868" y1="388.0" x2="1056" y2="388.0" stroke="#d1e0db" stroke-width="1" />
-<circle cx="923.00316" cy="302.00316" r="14" fill="#b7401c"/>
-<text x="923.00316" y="306.00316" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="1000.99684" cy="379.99684" r="14" fill="#b7401c"/>
-<text x="1000.99684" y="383.99684" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="980.8564" cy="322.1436" r="14" fill="#b7401c"/>
-<text x="980.8564" y="326.1436" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="943.1436" cy="359.8564" r="14" fill="#b7401c"/>
-<text x="943.1436" y="363.8564" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="994.03332" cy="247.16168" r="14" fill="#415e73"/>
-<text x="994.03332" y="251.16168" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<circle cx="868.16168" cy="373.03332" r="14" fill="#b7401c"/>
-<text x="868.16168" y="377.03332" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="929.96668" cy="434.83832" r="14" fill="#b7401c"/>
-<text x="929.96668" y="438.83832" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Bi</text>
-<circle cx="1055.83832" cy="308.96668" r="14" fill="#415e73"/>
-<text x="1055.83832" y="312.96668" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pb</text>
-<rect x="1027.58196" y="251.41804000000002" width="24" height="24" rx="3" fill="#006958"/>
-<text x="1039.58196" y="267.41804" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<rect x="872.41804" y="406.58196" width="24" height="24" rx="3" fill="#006958"/>
-<text x="884.41804" y="422.58196" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Pd</text>
-<text x="962.0" y="473" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">z = ½</text>
-<line x1="42" y1="500" x2="1098" y2="500" stroke="#e5ecea" stroke-width="1" />
-<text x="42" y="537" fill="#102c36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">GP4    3.0980 K      /      GP21    3.3829 K      /      MP-1 energy gap    11.547 meV per atom</text>
-<text x="42" y="568" fill="#405c66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Selected for the largest MP-1 contrast within a shared GP input. Fixed experimental coordinates.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="484" viewBox="0 0 960 484" role="img"><title>Identical GP inputs, energies 11.547 meV per atom apart</title>
+<rect x="0" y="0" width="960" height="484" fill="#fcfbf6" />
+<text x="40" y="58" fill="#102c36" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="29" font-weight="700" text-anchor="start">Identical GP inputs, energies 11.547 meV per atom apart</text>
+<rect x="40" y="89" width="16" height="16" fill="#007a5f" rx="3"/>
+<text x="63" y="103" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="start">Pd</text>
+<circle cx="124" cy="97" r="8" fill="#4a6a80" />
+<text x="139" y="103" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="start">Pb</text>
+<circle cx="200" cy="97" r="8" fill="#b7401c" />
+<text x="215" y="103" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="start">Bi</text>
+<text x="920" y="103" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="end">Two layers of one Pd₄Pb₈Bi₈ cell, fixed coordinates</text>
+<text x="40" y="152" fill="#102c36" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" text-anchor="start">A   5369</text>
+<rect x="40" y="178" width="196" height="196" fill="#edf2ee" stroke="#b9cac4"/>
+<line x1="89" y1="178" x2="89" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="40" y1="227" x2="236" y2="227" stroke="#dfe8e4" stroke-width="1" />
+<line x1="138" y1="178" x2="138" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="40" y1="276" x2="236" y2="276" stroke="#dfe8e4" stroke-width="1" />
+<line x1="187" y1="178" x2="187" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="40" y1="325" x2="236" y2="325" stroke="#dfe8e4" stroke-width="1" />
+<circle cx="195.34" cy="218.66" r="15" fill="#4a6a80" />
+<text x="195.34" y="223.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="80.66" cy="333.34" r="15" fill="#4a6a80" />
+<text x="80.66" y="337.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="216.34" cy="354.34" r="15" fill="#b7401c" />
+<text x="216.34" y="358.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="59.66" cy="197.66" r="15" fill="#b7401c" />
+<text x="59.66" y="202.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="137.83" cy="211.4" r="15" fill="#b7401c" />
+<text x="137.83" y="215.9" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="138.17" cy="340.6" r="15" fill="#4a6a80" />
+<text x="138.17" y="345.1" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="202.6" cy="276.17" r="15" fill="#b7401c" />
+<text x="202.6" y="280.67" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="73.4" cy="275.83" r="15" fill="#4a6a80" />
+<text x="73.4" y="280.33" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<rect x="107.88" y="245.88" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="120.88" y="263.38" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<rect x="142.12" y="280.12" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="155.12" y="297.62" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<text x="138" y="410" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">z = 0</text>
+<rect x="268" y="178" width="196" height="196" fill="#edf2ee" stroke="#b9cac4"/>
+<line x1="317" y1="178" x2="317" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="268" y1="227" x2="464" y2="227" stroke="#dfe8e4" stroke-width="1" />
+<line x1="366" y1="178" x2="366" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="268" y1="276" x2="464" y2="276" stroke="#dfe8e4" stroke-width="1" />
+<line x1="415" y1="178" x2="415" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="268" y1="325" x2="464" y2="325" stroke="#dfe8e4" stroke-width="1" />
+<circle cx="325.34" cy="235.34" r="15" fill="#b7401c" />
+<text x="325.34" y="239.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="406.66" cy="316.66" r="15" fill="#b7401c" />
+<text x="406.66" y="321.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="385.66" cy="256.34" r="15" fill="#4a6a80" />
+<text x="385.66" y="260.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="346.34" cy="295.66" r="15" fill="#4a6a80" />
+<text x="346.34" y="300.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="399.4" cy="178.17" r="15" fill="#b7401c" />
+<text x="399.4" y="182.67" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="268.17" cy="309.4" r="15" fill="#4a6a80" />
+<text x="268.17" y="313.9" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="332.6" cy="373.83" r="15" fill="#4a6a80" />
+<text x="332.6" y="378.33" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="463.83" cy="242.6" r="15" fill="#b7401c" />
+<text x="463.83" y="247.1" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<rect x="433.88" y="182.12" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="446.88" y="199.62" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<rect x="272.12" y="343.88" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="285.12" y="361.38" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<text x="366" y="410" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">z = ½</text>
+<text x="496" y="152" fill="#102c36" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="700" text-anchor="start">B   4D99</text>
+<rect x="496" y="178" width="196" height="196" fill="#edf2ee" stroke="#b9cac4"/>
+<line x1="545" y1="178" x2="545" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="496" y1="227" x2="692" y2="227" stroke="#dfe8e4" stroke-width="1" />
+<line x1="594" y1="178" x2="594" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="496" y1="276" x2="692" y2="276" stroke="#dfe8e4" stroke-width="1" />
+<line x1="643" y1="178" x2="643" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="496" y1="325" x2="692" y2="325" stroke="#dfe8e4" stroke-width="1" />
+<circle cx="651.34" cy="218.66" r="15" fill="#4a6a80" />
+<text x="651.34" y="223.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="536.66" cy="333.34" r="15" fill="#4a6a80" />
+<text x="536.66" y="337.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="672.34" cy="354.34" r="15" fill="#4a6a80" />
+<text x="672.34" y="358.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="515.66" cy="197.66" r="15" fill="#4a6a80" />
+<text x="515.66" y="202.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="593.83" cy="211.4" r="15" fill="#b7401c" />
+<text x="593.83" y="215.9" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="594.17" cy="340.6" r="15" fill="#4a6a80" />
+<text x="594.17" y="345.1" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="658.6" cy="276.17" r="15" fill="#b7401c" />
+<text x="658.6" y="280.67" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="529.4" cy="275.83" r="15" fill="#4a6a80" />
+<text x="529.4" y="280.33" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<rect x="563.88" y="245.88" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="576.88" y="263.38" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<rect x="598.12" y="280.12" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="611.12" y="297.62" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<text x="594" y="410" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">z = 0</text>
+<rect x="724" y="178" width="196" height="196" fill="#edf2ee" stroke="#b9cac4"/>
+<line x1="773" y1="178" x2="773" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="724" y1="227" x2="920" y2="227" stroke="#dfe8e4" stroke-width="1" />
+<line x1="822" y1="178" x2="822" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="724" y1="276" x2="920" y2="276" stroke="#dfe8e4" stroke-width="1" />
+<line x1="871" y1="178" x2="871" y2="374" stroke="#dfe8e4" stroke-width="1" />
+<line x1="724" y1="325" x2="920" y2="325" stroke="#dfe8e4" stroke-width="1" />
+<circle cx="781.34" cy="235.34" r="15" fill="#b7401c" />
+<text x="781.34" y="239.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="862.66" cy="316.66" r="15" fill="#b7401c" />
+<text x="862.66" y="321.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="841.66" cy="256.34" r="15" fill="#b7401c" />
+<text x="841.66" y="260.84" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="802.34" cy="295.66" r="15" fill="#b7401c" />
+<text x="802.34" y="300.16" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="855.4" cy="178.17" r="15" fill="#4a6a80" />
+<text x="855.4" y="182.67" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<circle cx="724.17" cy="309.4" r="15" fill="#b7401c" />
+<text x="724.17" y="313.9" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="788.6" cy="373.83" r="15" fill="#b7401c" />
+<text x="788.6" y="378.33" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Bi</text>
+<circle cx="919.83" cy="242.6" r="15" fill="#4a6a80" />
+<text x="919.83" y="247.1" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pb</text>
+<rect x="889.88" y="182.12" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="902.88" y="199.62" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<rect x="728.12" y="343.88" width="26" height="26" fill="#007a5f" rx="4"/>
+<text x="741.12" y="361.38" fill="#ffffff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" text-anchor="middle">Pd</text>
+<text x="822" y="410" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">z = ½</text>
+<text x="40" y="458" fill="#46606a" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">Both give GP4 3.0980 K and GP21 3.3829 K. Selected for the largest MP-1 gap, so not a typical pair.</text>
 </svg>

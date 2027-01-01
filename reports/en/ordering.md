@@ -62,7 +62,7 @@ The mean absolute interaction is 0.54032 K for GP4 and 0.50205 K for GP21. It me
 
 ## 04 Two distinct cells with identical GP inputs
 
-![Two arrangements with matching regression and classification inputs, shown layer by layer](../../docs/assets/ordering.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/ordering-dark.svg"><img src="../../docs/assets/ordering.svg" alt="Two arrangements with matching regression and classification inputs, shown layer by layer" width="960"></picture>
 
 Among orbit representatives with identical input arrays for both regressors and the classifier, we selected the pair with the largest MP‑1 single-point energy difference. A is **5369** and B is **4D99**. Both give 3.0980 K with GP4, 3.3829 K with GP21 and 0.7610 for classification. We compared the inputs on the two bin grids and the site vectors before prediction. Display rounding plays no role in the match.
 

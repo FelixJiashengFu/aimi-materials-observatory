@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "To cite the analyses added here, use this entry with the commit you read. For experimental results, cite the original papers listed in REFERENCES.md."
+title: "Lattice & Evidence: auditing materials AI against measurements"
+type: software
+authors:
+  - family-names: Fu
+    given-names: Jiasheng
+url: "https://felixjiashengfu.github.io/aimi-materials-observatory/"
+repository-code: "https://github.com/FelixJiashengFu/aimi-materials-observatory"
+abstract: "Independent bilingual research notes, code audits and reproducible experiments on four public Cornell AI-MI projects."
+keywords:
+  - superconductivity
+  - materials science
+  - gaussian processes
+  - reproducible research
+date-released: 2026-12-31

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="36" viewBox="0 0 146 36" role="img" aria-labelledby="title">
+  <title id="title">动手交换原子</title>
+  <rect x=".5" y=".5" width="145" height="35" rx="7" fill="#102c36" stroke="#9affd7" stroke-opacity=".64"/>
+  <circle cx="16.5" cy="18" r="5" fill="#ccdfed"/><circle cx="27" cy="18" r="5" fill="#ffab79"/>
+  <text x="86" y="23" text-anchor="middle" fill="#fff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">动手交换原子</text>
+</svg>

@@ -21,7 +21,7 @@ def export(dest):
     dest.mkdir(parents=True, exist_ok=False)
     sources = dest / "source"
     for folder, extensions in {
-        "": {".md"},
+        "": {".md", ".cff"},
         "experiments": {".md", ".py", ".txt"},
         "reports": {".md"},
         "scripts": {".py"},
@@ -43,6 +43,7 @@ def export(dest):
                 "README.en.md",
                 "REFERENCES.md",
                 "TRACKING.md",
+                "CITATION.cff",
             ):
                 continue
             new = sources / p.relative_to(ROOT)
@@ -73,7 +74,7 @@ def export(dest):
             html, total = OWN_LINK.subn(local, p.read_text())
             out.write_text(html)
             count += total
-        elif p.suffix in {".css", ".js", ".svg"}:
+        elif p.suffix in {".css", ".js", ".svg", ".png"}:
             shutil.copyfile(p, out)
     print(f"Prepared {count} local source links in {dest}")
 

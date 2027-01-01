@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img"><title>预测超过 10 K 时，95% 区间漏掉一半以上的实测值</title>
+<rect x="0" y="0" width="960" height="490" fill="#10212a" />
+<text x="40" y="58" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="29" font-weight="700" text-anchor="start">预测超过 10 K 时，95% 区间漏掉一半以上的实测值</text>
+<text x="40" y="98" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="400" text-anchor="start">实际覆盖率</text>
+<line x1="92" y1="410" x2="522" y2="410" stroke="#243d47" stroke-width="1.5" />
+<text x="80" y="416" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">0%</text>
+<line x1="92" y1="337.5" x2="522" y2="337.5" stroke="#243d47" stroke-width="1.5" />
+<text x="80" y="343.5" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">25%</text>
+<line x1="92" y1="265" x2="522" y2="265" stroke="#243d47" stroke-width="1.5" />
+<text x="80" y="271" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">50%</text>
+<line x1="92" y1="192.5" x2="522" y2="192.5" stroke="#243d47" stroke-width="1.5" />
+<text x="80" y="198.5" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">75%</text>
+<line x1="92" y1="120" x2="522" y2="120" stroke="#243d47" stroke-width="1.5" />
+<text x="80" y="126" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">100%</text>
+<text x="92" y="436" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">50%</text>
+<text x="178" y="436" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">60%</text>
+<text x="264" y="436" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">70%</text>
+<text x="350" y="436" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">80%</text>
+<text x="436" y="436" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">90%</text>
+<text x="522" y="436" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">100%</text>
+<line x1="92" y1="265" x2="522" y2="120" stroke="#a9bec1" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="307" y="464" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="middle">名义覆盖率。虚线表示完全校准。</text>
+<text x="590" y="138" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="700" text-anchor="start">名义 95% 的区间</text>
+<polyline points="92,205.51 246.8,176.21 350,161.86 436,147.51 479,142.72 513.4,130.76" stroke="#5f7f88" stroke-width="3" fill="none"/>
+<circle cx="92" cy="205.51" r="5" fill="#5f7f88" stroke="#10212a" stroke-width="2"/>
+<circle cx="246.8" cy="176.21" r="5" fill="#5f7f88" stroke="#10212a" stroke-width="2"/>
+<circle cx="350" cy="161.86" r="5" fill="#5f7f88" stroke="#10212a" stroke-width="2"/>
+<circle cx="436" cy="147.51" r="5" fill="#5f7f88" stroke="#10212a" stroke-width="2"/>
+<circle cx="479" cy="142.72" r="5" fill="#5f7f88" stroke="#10212a" stroke-width="2"/>
+<circle cx="513.4" cy="130.76" r="5" fill="#5f7f88" stroke="#10212a" stroke-width="2"/>
+<circle cx="596" cy="172" r="6" fill="#5f7f88" />
+<text x="612" y="178" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" text-anchor="start">预测 ≤ 10 K</text>
+<text x="920" y="178" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="700" text-anchor="end">92.2%</text>
+<rect x="590" y="194" width="330" height="12" fill="#243d47" />
+<rect x="590" y="194" width="304.14" height="12" fill="#5f7f88" />
+<line x1="903.5" y1="189" x2="903.5" y2="211" stroke="#e8f1ee" stroke-width="2" />
+<text x="920" y="228" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">447 / 485</text>
+<polyline points="92,270.53 246.8,243.71 350,226.95 436,210.18 479,201.8 513.4,184.71" stroke="#e8f1ee" stroke-width="3" fill="none"/>
+<circle cx="92" cy="270.53" r="5" fill="#e8f1ee" stroke="#10212a" stroke-width="2"/>
+<circle cx="246.8" cy="243.71" r="5" fill="#e8f1ee" stroke="#10212a" stroke-width="2"/>
+<circle cx="350" cy="226.95" r="5" fill="#e8f1ee" stroke="#10212a" stroke-width="2"/>
+<circle cx="436" cy="210.18" r="5" fill="#e8f1ee" stroke="#10212a" stroke-width="2"/>
+<circle cx="479" cy="201.8" r="5" fill="#e8f1ee" stroke="#10212a" stroke-width="2"/>
+<circle cx="513.4" cy="184.71" r="5" fill="#e8f1ee" stroke="#10212a" stroke-width="2"/>
+<circle cx="596" cy="256" r="6" fill="#e8f1ee" />
+<text x="612" y="262" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" text-anchor="start">全部留出记录</text>
+<text x="920" y="262" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="700" text-anchor="end">71.8%</text>
+<rect x="590" y="278" width="330" height="12" fill="#243d47" />
+<rect x="590" y="278" width="236.91" height="12" fill="#e8f1ee" />
+<line x1="903.5" y1="273" x2="903.5" y2="295" stroke="#e8f1ee" stroke-width="2" />
+<text x="920" y="312" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">621 / 865</text>
+<polyline points="92,353.53 246.8,329.87 350,310.03 436,290.18 479,277.21 513.4,253.55" stroke="#d9683f" stroke-width="3" fill="none"/>
+<circle cx="92" cy="353.53" r="5" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="246.8" cy="329.87" r="5" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="350" cy="310.03" r="5" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="436" cy="290.18" r="5" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="479" cy="277.21" r="5" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="513.4" cy="253.55" r="5" fill="#d9683f" stroke="#10212a" stroke-width="2"/>
+<circle cx="596" cy="340" r="6" fill="#d9683f" />
+<text x="612" y="346" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" text-anchor="start">预测 &gt; 10 K</text>
+<text x="920" y="346" fill="#e8f1ee" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="700" text-anchor="end">45.8%</text>
+<rect x="590" y="362" width="330" height="12" fill="#243d47" />
+<rect x="590" y="362" width="151.11" height="12" fill="#d9683f" />
+<line x1="903.5" y1="357" x2="903.5" y2="379" stroke="#e8f1ee" stroke-width="2" />
+<text x="920" y="396" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="end">174 / 380</text>
+<text x="590" y="464" fill="#a9bec1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" text-anchor="start">竖线标出 95%。高斯区间已含观测噪声。</text>
+</svg>

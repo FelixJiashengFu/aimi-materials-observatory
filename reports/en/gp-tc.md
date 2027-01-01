@@ -98,7 +98,7 @@ The fitted m is 2.96514 K. The posterior correction is −0.03125 K. Latent vari
 
 [Verbitsky et al.](https://doi.org/10.1021/acs.chemmater.6c01826) combine resistivity, magnetization and specific heat. We took refined mixed occupancies from [Tables S1–S2](https://arxiv.org/abs/2606.26258v1), averaged Pb/Bi properties by occupancy and kept all model parameters fixed. This comparison is retrospective.
 
-![Measured and reconstructed temperatures](../../docs/assets/family.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/family-dark.svg"><img src="../../docs/assets/family.svg" alt="Measured and reconstructed temperatures" width="960"></picture>
 
 | Composition | Classifier | Reconstructed / K | Measured / K |
 |---|---:|---:|---:|
@@ -115,7 +115,7 @@ For Pd, fix positions and divide 16 mixed sites into eight Pb and eight Bi. Twel
 
 The [coverage curve](../../evidence/gp.json) uses central Gaussian intervals for observations. Temperature strata use predicted means. A chemical system is the set of elements, ignoring stoichiometry. This is coarser than a structure family.
 
-![Nominal and empirical coverage](../../docs/assets/coverage.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/coverage-dark.svg"><img src="../../docs/assets/coverage.svg" alt="Nominal and empirical coverage" width="960"></picture>
 
 | Original test subset | n | MAE / K | Inside nominal 95% interval |
 |---|---:|---:|---:|

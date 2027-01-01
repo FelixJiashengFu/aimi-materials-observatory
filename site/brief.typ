@@ -72,7 +72,7 @@
   metric("0.0174 K","21 通道回算均值的跨度"),
   metric(decimal(100*kp.p_Au_gt_Pd_gt_Rh)+"%","模型给实测顺序的概率"))
 #v(3pt)
-#image("../docs/assets/ranking.svg",width:100%)
+#image("../docs/assets/ranking-zh.svg",width:100%)
 #small[图 1　圆点表示单晶实验汇总值，方块表示固定权重的回算均值。右侧把同一模型的联合观测分布分成六种互斥的顺序，虚线为六种等可能时的 1/6。保留额外小数位是为了看清排序。]
 
 #v(4pt)
@@ -133,7 +133,7 @@ GP21 在 466 条记录上降低了绝对误差，在其余 399 条上增大了�
 #title[换一对原子，哪些信息会消失？]
 #lead[单晶衍射很难逐位点区分铅和铋。把 16 个混占位置分给 8 个 Pb 和 8 个 Bi，固定其余 4 个 Pd 和晶胞，可以直接检查模型看得见哪些差别。]
 
-#image("../docs/assets/ordering.svg",width:100%)
+#image("../docs/assets/ordering-zh.svg",width:100%)
 #small[图 2　左右两组分别是排布 #id(pair.masks.first()) 和 #id(pair.masks.last())。每组按分数坐标分两层，a 向右、b 向上。蓝灰圆点为 Pb，橙色圆点为 Bi，绿色方块为 Pd。母相的对称操作无法把两种排布重合。]
 
 #sub[从 12,870 种排布到 1,674 个代表]

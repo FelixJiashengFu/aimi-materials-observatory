@@ -11,7 +11,7 @@ const assets = path.join(docRoot,'assets');
 const testOrigin = 'http://localhost/aimi-materials-observatory/';
 const reports = ['overview','sci-llm','graphlet-database','gp-tc','nequix','benchmark','ordering'];
 const views = ['index',...reports,'tracking'];
-const widths = [1440,1024,768,390,320];
+const widths = (process.env.WIDTHS || '1440,1024,768,390,320').split(',').map(Number);
 const qa = process.env.QA_DIR;
 const issues = [];
 let checked = 0, scans = 0;
@@ -145,6 +145,27 @@ async function benchmark(p,lang,width) {
   assert.equal(await p.inputValue('#distribution'),'latent');
 }
 
+async function theme(p) {
+  const state = () => p.evaluate(()=>({
+    chosen:document.documentElement.dataset.theme || null,
+    pressed:document.querySelector('.theme').getAttribute('aria-pressed'),
+    image:document.querySelector('picture img').currentSrc.endsWith('-dark.svg'),
+    paper:getComputedStyle(document.body).backgroundColor
+  }));
+  const light = await state();
+  assert.deepEqual([light.chosen,light.pressed,light.image],[null,'false',false]);
+  await p.click('.theme');
+  await p.waitForFunction(()=>document.querySelector('picture img').currentSrc.endsWith('-dark.svg'));
+  const dark = await state();
+  assert.deepEqual([dark.chosen,dark.pressed],['dark','true']);
+  assert.notEqual(dark.paper,light.paper);
+  await p.reload();
+  assert.deepEqual(await state(),dark);
+  await p.click('.theme');
+  assert.equal((await state()).chosen,null);
+  assert.equal((await state()).paper,light.paper);
+}
+
 async function checkPage(p,lang,key,width) {
   const rel = lang+key+'.html';
   const label = rel+' @ '+width;
@@ -167,6 +188,9 @@ async function checkPage(p,lang,key,width) {
     // The route below serves these resources from the same local files, without a network.
     await p.goto(testOrigin+rel);
     await checkAxe(p,label);
+    await p.emulateMedia({colorScheme:'dark'});
+    await checkAxe(p,label+' dark');
+    await p.emulateMedia({colorScheme:'light'});
   }
   if (key==='ordering' && [1440,768,320].includes(width)) await ordering(p,lang,width);
   else if (key==='benchmark' && [1440,768,320].includes(width)) await benchmark(p,lang,width);
@@ -176,6 +200,7 @@ async function checkPage(p,lang,key,width) {
     await p.locator('#shell').press('ArrowLeft');
     await p.click('#atoms-reset');
     assert.equal(await p.locator('#pb2').getAttribute('aria-pressed'),'false');
+    if (width===1440 || width===320) await theme(p);
   } else if (key==='tracking') {
     for (const term of ['10.1021/acs.chemmater.6c01826','2606.26258','PtPb3Bi']) {
       await p.fill('#query',term);
@@ -211,7 +236,7 @@ async function checkPage(p,lang,key,width) {
     p.on('requestfailed',r=>issues.push(['failed request',r.url()]));
     await p.route(testOrigin+'**',async route=>{
       const file=decodeURIComponent(new URL(route.request().url()).pathname.slice('/aimi-materials-observatory/'.length));
-      if(!/^(?:en\/)?[a-z-]+\.html$|^assets\/[a-z-]+\.(?:css|js|svg)$/.test(file)) return route.abort();
+      if(!/^(?:en\/)?[a-z-]+\.html$|^assets\/[a-z-]+\.(?:css|js|svg|png)$/.test(file)) return route.abort();
       await route.fulfill({path:path.resolve(docRoot,file)});
     });
     await p.route('https://api.github.com/**',route=>route.fulfill({status:200,json:{},headers:{'access-control-allow-origin':'*'}}));

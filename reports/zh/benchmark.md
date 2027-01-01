@@ -42,7 +42,7 @@
 
 ## 04 排序和分辨率
 
-![三个成员的均值、实测值和六种排序的概率](../../docs/assets/ranking.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/ranking-zh-dark.svg"><img src="../../docs/assets/ranking-zh.svg" alt="三个成员的均值、实测值和六种排序的概率" width="960"></picture>
 
 | 成员 | 实测 / K | GP4 / K | GP21 / K | GP21 观测标准差 / K |
 |---|---:|---:|---:|---:|

@@ -62,7 +62,7 @@ GP4 与 GP21 的平均绝对交互项分别为 0.54032 和 0.50205 K。它量化
 
 ## 04 两个排布，三套模型都无法分辨
 
-![具有相同回归及分类输入的两种排布，按分数高度分层](../../docs/assets/ordering.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/ordering-zh-dark.svg"><img src="../../docs/assets/ordering-zh.svg" alt="具有相同回归及分类输入的两种排布，按分数高度分层" width="960"></picture>
 
 先找出两套回归器和分类器输入数组分别完全相等的轨道代表，再按 MP‑1 单点能差挑出最大的一对。A 为 **5369**，B 为 **4D99**。两者的 GP4 结果都是 3.0980 K，GP21 都是 3.3829 K，分类分数都是 0.7610。输入相同是在计算之前按两套箱网格及对称性向量核对的，与输出保留多少小数无关。
 

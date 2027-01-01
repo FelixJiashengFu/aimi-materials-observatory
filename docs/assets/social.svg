@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img"><title>晶格与证据 Lattice &amp; Evidence</title>
+<rect x="0" y="0" width="1280" height="640" fill="#102c36" />
+<defs>
+<radialGradient id="Pt" cx=".3" cy=".23" r=".79"><stop stop-color="#e1fff6"/><stop offset=".52" stop-color="#58d1b3"/><stop offset="1" stop-color="#138678"/></radialGradient>
+<radialGradient id="Pb" cx=".3" cy=".23" r=".79"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#c6d9e3"/><stop offset="1" stop-color="#55778e"/></radialGradient>
+<radialGradient id="Bi" cx=".3" cy=".23" r=".79"><stop stop-color="#fff1d5"/><stop offset=".52" stop-color="#ffa171"/><stop offset="1" stop-color="#b44a2d"/></radialGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset=".50" stop-color="#102c36"/><stop offset=".72" stop-color="#102c36" stop-opacity=".35"/><stop offset="1" stop-color="#102c36" stop-opacity=".2"/></linearGradient>
+<radialGradient id="well" cx="985" cy="318" r="287" gradientUnits="userSpaceOnUse"><stop offset=".55" stop-color="#102c36"/><stop offset="1" stop-color="#102c36" stop-opacity="0"/></radialGradient>
+</defs>
+<line x1="595.51" y1="318" x2="601.57" y2="391.64" stroke="#2f525d" stroke-width="2.5" />
+<line x1="595.51" y1="318" x2="562.66" y2="223.27" stroke="#2f525d" stroke-width="2.5" />
+<line x1="595.51" y1="318" x2="690.23" y2="350.84" stroke="#2f525d" stroke-width="2.5" />
+<line x1="595.51" y1="318" x2="642.45" y2="271.05" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="512.75" x2="716.61" y2="586.39" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="512.75" x2="627.95" y2="545.59" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="512.75" x2="755.52" y2="418.02" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="512.75" x2="675.73" y2="465.8" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="512.75" x2="790.25" y2="580.32" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="512.75" x2="796.32" y2="506.68" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="123.25" x2="716.61" y2="196.89" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="123.25" x2="627.95" y2="156.1" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="123.25" x2="755.52" y2="28.52" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="123.25" x2="675.73" y2="76.31" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="123.25" x2="790.25" y2="190.83" stroke="#2f525d" stroke-width="2.5" />
+<line x1="722.68" y1="123.25" x2="796.32" y2="117.19" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="580.32" x2="716.61" y2="586.39" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="580.32" x2="722.68" y2="512.75" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="580.32" x2="884.98" y2="547.48" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="580.32" x2="757.41" y2="675.05" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="580.32" x2="837.2" y2="627.27" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="580.32" x2="796.32" y2="506.68" stroke="#2f525d" stroke-width="2.5" />
+<line x1="985" y1="318" x2="917.42" y2="385.58" stroke="#2f525d" stroke-width="2.5" />
+<line x1="985" y1="318" x2="911.36" y2="311.94" stroke="#2f525d" stroke-width="2.5" />
+<line x1="985" y1="318" x2="991.06" y2="391.64" stroke="#2f525d" stroke-width="2.5" />
+<line x1="985" y1="318" x2="952.16" y2="223.27" stroke="#2f525d" stroke-width="2.5" />
+<line x1="985" y1="318" x2="1079.73" y2="350.84" stroke="#2f525d" stroke-width="2.5" />
+<line x1="985" y1="318" x2="1031.95" y2="271.05" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="512.75" x2="1106.11" y2="586.39" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="512.75" x2="1017.44" y2="545.59" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="512.75" x2="1145.01" y2="418.02" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="512.75" x2="1065.22" y2="465.8" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="512.75" x2="1179.75" y2="580.32" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="512.75" x2="1185.81" y2="506.68" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="190.83" x2="716.61" y2="196.89" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="190.83" x2="722.68" y2="123.25" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="190.83" x2="884.98" y2="157.99" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="190.83" x2="757.41" y2="285.56" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="190.83" x2="837.2" y2="237.78" stroke="#2f525d" stroke-width="2.5" />
+<line x1="790.25" y1="190.83" x2="796.32" y2="117.19" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="385.58" x2="985" y2="318" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="385.58" x2="911.36" y2="311.94" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="385.58" x2="991.06" y2="391.64" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="385.58" x2="950.26" y2="480.31" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="385.58" x2="822.69" y2="352.74" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="385.58" x2="870.48" y2="432.52" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="123.25" x2="1106.11" y2="196.89" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="123.25" x2="1017.44" y2="156.1" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="123.25" x2="1145.01" y2="28.52" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="123.25" x2="1065.22" y2="76.31" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="123.25" x2="1179.75" y2="190.83" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1112.17" y1="123.25" x2="1185.81" y2="117.19" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="-3.92" x2="991.06" y2="2.15" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="-3.92" x2="950.26" y2="90.81" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="-3.92" x2="822.69" y2="-36.76" stroke="#2f525d" stroke-width="2.5" />
+<line x1="917.42" y1="-3.92" x2="870.48" y2="43.03" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="580.32" x2="1106.11" y2="586.39" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="580.32" x2="1112.17" y2="512.75" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="580.32" x2="1274.48" y2="547.48" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="580.32" x2="1146.9" y2="675.05" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="580.32" x2="1226.69" y2="627.27" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="580.32" x2="1185.81" y2="506.68" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="190.83" x2="1106.11" y2="196.89" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="190.83" x2="1112.17" y2="123.25" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="190.83" x2="1274.48" y2="157.99" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="190.83" x2="1146.9" y2="285.56" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="190.83" x2="1226.69" y2="237.78" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1179.75" y1="190.83" x2="1185.81" y2="117.19" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="385.58" x2="1300.85" y2="311.94" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="385.58" x2="1339.76" y2="480.31" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="385.58" x2="1212.19" y2="352.74" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="385.58" x2="1259.97" y2="432.52" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="-3.92" x2="1339.76" y2="90.81" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="-3.92" x2="1212.19" y2="-36.76" stroke="#2f525d" stroke-width="2.5" />
+<line x1="1306.92" y1="-3.92" x2="1259.97" y2="43.03" stroke="#2f525d" stroke-width="2.5" />
+<circle cx="716.61" cy="586.39" r="17" fill="#4d6b79" />
+<circle cx="562.66" cy="612.77" r="17" fill="#4d6b79" />
+<circle cx="642.45" cy="660.55" r="21.08" fill="#8d5a47" />
+<circle cx="595.51" cy="318" r="17" fill="#2f7f74" />
+<circle cx="722.68" cy="512.75" r="21.08" fill="#2f7f74" />
+<circle cx="716.61" cy="196.89" r="17" fill="#4d6b79" />
+<circle cx="601.57" cy="391.64" r="21.08" fill="#4d6b79" />
+<circle cx="562.66" cy="223.27" r="17" fill="#4d6b79" />
+<circle cx="627.95" cy="545.59" r="21.08" fill="#4d6b79" />
+<circle cx="755.52" cy="418.02" r="21.08" fill="#4d6b79" />
+<circle cx="560.77" cy="480.31" r="17" fill="#4d6b79" />
+<circle cx="690.23" cy="350.84" r="17" fill="#4d6b79" />
+<circle cx="642.45" cy="271.05" r="21.08" fill="#8d5a47" />
+<circle cx="675.73" cy="465.8" r="17" fill="#8d5a47" />
+<circle cx="722.68" cy="123.25" r="21.08" fill="#2f7f74" />
+<circle cx="601.57" cy="2.15" r="21.08" fill="#4d6b79" />
+<circle cx="627.95" cy="156.1" r="21.08" fill="#4d6b79" />
+<circle cx="755.52" cy="28.52" r="21.08" fill="#4d6b79" />
+<circle cx="560.77" cy="90.81" r="17" fill="#4d6b79" />
+<circle cx="690.23" cy="-38.65" r="17" fill="#4d6b79" />
+<circle cx="675.73" cy="76.31" r="17" fill="#8d5a47" />
+<circle cx="790.25" cy="580.32" r="21.08" fill="#2f7f74" />
+<circle cx="1106.11" cy="586.39" r="17" fill="#4d6b79" />
+<circle cx="952.16" cy="612.77" r="17" fill="#4d6b79" />
+<circle cx="884.98" cy="547.48" r="21.08" fill="#4d6b79" />
+<circle cx="757.41" cy="675.05" r="21.08" fill="#4d6b79" />
+<circle cx="1031.95" cy="660.55" r="21.08" fill="#8d5a47" />
+<circle cx="837.2" cy="627.27" r="17" fill="#8d5a47" />
+<circle cx="985" cy="318" r="17" fill="#2f7f74" />
+<circle cx="1112.17" cy="512.75" r="21.08" fill="#2f7f74" />
+<circle cx="790.25" cy="190.83" r="21.08" fill="#2f7f74" />
+<circle cx="917.42" cy="385.58" r="17" fill="#2f7f74" />
+<circle cx="911.36" cy="311.94" r="21.08" fill="#4d6b79" />
+<circle cx="1106.11" cy="196.89" r="17" fill="#4d6b79" />
+<circle cx="796.32" cy="506.68" r="17" fill="#4d6b79" />
+<circle cx="991.06" cy="391.64" r="21.08" fill="#4d6b79" />
+<circle cx="952.16" cy="223.27" r="17" fill="#4d6b79" />
+<circle cx="1017.44" cy="545.59" r="21.08" fill="#4d6b79" />
+<circle cx="1145.01" cy="418.02" r="21.08" fill="#4d6b79" />
+<circle cx="884.98" cy="157.99" r="21.08" fill="#4d6b79" />
+<circle cx="757.41" cy="285.56" r="21.08" fill="#4d6b79" />
+<circle cx="950.26" cy="480.31" r="17" fill="#4d6b79" />
+<circle cx="1079.73" cy="350.84" r="17" fill="#4d6b79" />
+<circle cx="822.69" cy="352.74" r="17" fill="#4d6b79" />
+<circle cx="1031.95" cy="271.05" r="21.08" fill="#8d5a47" />
+<circle cx="1065.22" cy="465.8" r="17" fill="#8d5a47" />
+<circle cx="837.2" cy="237.78" r="17" fill="#8d5a47" />
+<circle cx="870.48" cy="432.52" r="21.08" fill="#8d5a47" />
+<circle cx="1112.17" cy="123.25" r="21.08" fill="#2f7f74" />
+<circle cx="917.42" cy="-3.92" r="17" fill="#2f7f74" />
+<circle cx="796.32" cy="117.19" r="17" fill="#4d6b79" />
+<circle cx="991.06" cy="2.15" r="21.08" fill="#4d6b79" />
+<circle cx="1017.44" cy="156.1" r="21.08" fill="#4d6b79" />
+<circle cx="1145.01" cy="28.52" r="21.08" fill="#4d6b79" />
+<circle cx="950.26" cy="90.81" r="17" fill="#4d6b79" />
+<circle cx="1079.73" cy="-38.65" r="17" fill="#4d6b79" />
+<circle cx="822.69" cy="-36.76" r="17" fill="#4d6b79" />
+<circle cx="1065.22" cy="76.31" r="17" fill="#8d5a47" />
+<circle cx="870.48" cy="43.03" r="21.08" fill="#8d5a47" />
+<circle cx="1179.75" cy="580.32" r="21.08" fill="#2f7f74" />
+<circle cx="1274.48" cy="547.48" r="21.08" fill="#4d6b79" />
+<circle cx="1146.9" cy="675.05" r="21.08" fill="#4d6b79" />
+<circle cx="1226.69" cy="627.27" r="17" fill="#8d5a47" />
+<circle cx="1179.75" cy="190.83" r="21.08" fill="#2f7f74" />
+<circle cx="1306.92" cy="385.58" r="17" fill="#2f7f74" />
+<circle cx="1300.85" cy="311.94" r="21.08" fill="#4d6b79" />
+<circle cx="1185.81" cy="506.68" r="17" fill="#4d6b79" />
+<circle cx="1274.48" cy="157.99" r="21.08" fill="#4d6b79" />
+<circle cx="1146.9" cy="285.56" r="21.08" fill="#4d6b79" />
+<circle cx="1339.76" cy="480.31" r="17" fill="#4d6b79" />
+<circle cx="1212.19" cy="352.74" r="17" fill="#4d6b79" />
+<circle cx="1226.69" cy="237.78" r="17" fill="#8d5a47" />
+<circle cx="1259.97" cy="432.52" r="21.08" fill="#8d5a47" />
+<circle cx="1306.92" cy="-3.92" r="17" fill="#2f7f74" />
+<circle cx="1185.81" cy="117.19" r="17" fill="#4d6b79" />
+<circle cx="1339.76" cy="90.81" r="17" fill="#4d6b79" />
+<circle cx="1212.19" cy="-36.76" r="17" fill="#4d6b79" />
+<circle cx="1259.97" cy="43.03" r="21.08" fill="#8d5a47" />
+<rect x="0" y="0" width="1280" height="640" fill="url(#fade)" />
+<circle cx="985" cy="318" r="287" fill="url(#well)" />
+<line x1="985" y1="318" x2="1181.03" y2="302.47" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="848.82" y2="385.86" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="848.82" y2="271.71" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="911.23" y2="494.75" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="879.25" y2="155.48" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="1073.02" y2="261.32" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="1073.02" y2="147.17" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="1093" y2="473.3" stroke="#86aab0" stroke-width="7.7" />
+<line x1="985" y1="318" x2="1093" y2="359.15" stroke="#86aab0" stroke-width="7.7" />
+<circle cx="1073.02" cy="261.32" r="22.29" fill="url(#Pb)" />
+<circle cx="848.82" cy="385.86" r="23.37" fill="url(#Bi)" />
+<circle cx="1093" cy="473.3" r="24.13" fill="url(#Pb)" />
+<circle cx="879.25" cy="155.48" r="24.48" fill="url(#Pb)" />
+<circle cx="1181.03" cy="302.47" r="25.76" fill="url(#Pt)" />
+<circle cx="985" cy="318" r="39.2" fill="url(#Pt)" />
+<circle cx="911.23" cy="494.75" r="27.44" fill="url(#Pb)" />
+<circle cx="1073.02" cy="147.17" r="27.53" fill="url(#Pb)" />
+<circle cx="848.82" cy="271.71" r="28.61" fill="url(#Bi)" />
+<circle cx="1093" cy="359.15" r="29.38" fill="url(#Pb)" />
+<text x="72" y="176" fill="#fefff5" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', SimSun, serif" font-size="84" font-weight="700" text-anchor="start">晶格与证据</text>
+<text x="74" y="240" fill="#c8dedc" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', SimSun, serif" font-size="42" font-weight="400" text-anchor="start">Lattice &amp; Evidence</text>
+<text x="74" y="330" fill="#fefff5" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="29" font-weight="400" text-anchor="start">从一条超导预测，到一个结构家族</text>
+<text x="74" y="372" fill="#c8dedc" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="400" text-anchor="start">Auditing materials AI against measurements</text>
+<text x="74" y="500" fill="#fdac83" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="700" text-anchor="start">2.93 K</text>
+<text x="74" y="536" fill="#fefff5" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="400" text-anchor="start">论文预测</text>
+<text x="74" y="564" fill="#c8dedc" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" text-anchor="start">Published</text>
+<text x="270" y="500" fill="#7ee3c6" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="700" text-anchor="start">2.98 K</text>
+<text x="270" y="536" fill="#fefff5" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="400" text-anchor="start">样品实测</text>
+<text x="270" y="564" fill="#c8dedc" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" text-anchor="start">Measured</text>
+<text x="466" y="500" fill="#fdac83" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="42" font-weight="700" text-anchor="start">2.934 K</text>
+<text x="466" y="536" fill="#fefff5" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="21" font-weight="400" text-anchor="start">公开权重回算</text>
+<text x="466" y="564" fill="#c8dedc" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="400" text-anchor="start">Recomputed</text>
+</svg>

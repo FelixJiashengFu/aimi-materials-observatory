@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="36" viewBox="0 0 172 36" role="img" aria-labelledby="title">
+  <title id="title">Open the study site</title>
+  <rect x=".5" y=".5" width="171" height="35" rx="7" fill="#102c36" stroke="#9affd7" stroke-opacity=".64"/>
+  <g fill="none" stroke="#9affd7" stroke-width="1.5"><circle cx="21" cy="18" r="7.5"/><ellipse cx="21" cy="18" rx="3.2" ry="7.5"/><path d="M13.5 18h15"/></g>
+  <text x="100" y="23" text-anchor="middle" fill="#fff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Open the study site</text>
+</svg>
